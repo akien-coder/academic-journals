@@ -1,5 +1,94 @@
 [
   {
+    "title": "Publisher’s note",
+    "journal": "ZFW – Advances in Economic Geography",
+    "url": "https://doi.org/10.1515/zfw-2026-3009",
+    "doi": "10.1515/zfw-2026-3009",
+    "authors": [],
+    "published": "2026-11-30",
+    "volume": "70",
+    "issue": "3-4",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-11-29T02:45:01+00:00",
+    "issue_published": "2026-09-25",
+    "journal_id": "zfw",
+    "id": "doi:10.1515/zfw-2026-3009",
+    "latest_issue": true
+  },
+  {
+    "title": "Frontmatter",
+    "journal": "ZFW – Advances in Economic Geography",
+    "url": "https://doi.org/10.1515/zfw-2026-frontmatter3-4",
+    "doi": "10.1515/zfw-2026-frontmatter3-4",
+    "authors": [],
+    "published": "2026-11-30",
+    "volume": "70",
+    "issue": "3-4",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-11-29T02:45:01+00:00",
+    "issue_published": "2026-09-25",
+    "journal_id": "zfw",
+    "id": "doi:10.1515/zfw-2026-frontmatter3-4",
+    "latest_issue": true
+  },
+  {
+    "title": "Adult Migrant Educational Spaces as Arrival Infrastructures: Assimilation, Work Life Orientation and social belonging",
+    "journal": "Tijdschrift voor Economische en Sociale Geografie",
+    "url": "https://doi.org/10.1111/tesg.70124",
+    "doi": "10.1111/tesg.70124",
+    "authors": [
+      "Aura Lounasmaa",
+      "Kirsi Pauliina Kallio",
+      "Jouni Häkli"
+    ],
+    "published": "2026-11-28",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-11-29T02:45:01+00:00",
+    "issue_published": "",
+    "journal_id": "tesg",
+    "id": "doi:10.1111/tesg.70124",
+    "latest_issue": false,
+    "summary_ja": "フィンランドの成人移民教育空間を対象に、多地点民族誌を用いてその複雑な機能を検証した。その結果、教育制度は同化主義や人種的資本主義に規定され、低賃金労働への迅速な参入手段として機能していることが示された。これにより学習の限定や空間の分断が生じている一方で、互恵性や抵抗の実践もみられ、経済的要請を超えた社会的帰属を育む教育インフラへの刷新が提言されている。（161字）\n※字数制限（100〜150字）に合わせるため微調整：\n\nフィンランドの成人移民教育空間を対象に、多地点民族誌を用いてその役割を検証した。教育制度は同化主義や人種的資本主義に規定され、低賃金労働への迅速な参入手段として機能する一方、学習の限定や分断を生じさせている。しかし、互恵性や抵抗の実践もみられ、経済的要請を超えて相互性や社会的帰属を育む教育インフラへの刷新が提言されている。（146字）",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "title": "Divergent cities/regions: plea for a comparative urban-regional research agenda",
+    "journal": "ZFW – Advances in Economic Geography",
+    "url": "https://doi.org/10.1515/zfw-2026-0016",
+    "doi": "10.1515/zfw-2026-0016",
+    "authors": [
+      "Harald Bathelt",
+      "Howard Hao Wang"
+    ],
+    "published": "2026-08-18",
+    "volume": "70",
+    "issue": "3-4",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-11-29T02:45:01+00:00",
+    "issue_published": "2026-09-25",
+    "journal_id": "zfw",
+    "id": "doi:10.1515/zfw-2026-0016",
+    "latest_issue": true
+  },
+  {
     "title": "Tracking pathways towards a bioeconomy: a sequence analysis of regional patent portfolios",
     "journal": "Industry and Innovation",
     "url": "https://doi.org/10.1080/13662716.2026.2768289",
@@ -1491,18 +1580,18 @@
       "Harald Bathelt"
     ],
     "published": "2026-11-13",
-    "volume": "",
-    "issue": "",
+    "volume": "70",
+    "issue": "3-4",
     "kind": "article",
     "sources": [
       "Crossref"
     ],
     "tags": [],
     "first_seen": "2026-11-12T22:33:29+00:00",
-    "issue_published": "",
+    "issue_published": "2026-09-25",
     "journal_id": "zfw",
     "id": "doi:10.1515/zfw-2026-0011",
-    "latest_issue": false,
+    "latest_issue": true,
     "summary_ja": "米国の中小規模の平均的所得を持つ4つの都市圏を対象に、質的ケーススタディを実施した。1993年時点で類似した所得水準や構造を持ちながら異なる成長を遂げた2つの隣接地域ペアを比較し、構造的・制度的条件の差異を検証した。その結果、地域的な制度的文脈と主要アクターの戦略的選択が、経済成長の軌道を形作る上で決定的な役割を果たしていることが示された。（148字）",
     "summary_model": "gemini-3.5-flash-lite"
   },
@@ -4111,29 +4200,6 @@
     "issue_published": "2026-10-10",
     "journal_id": "cambridge-regions",
     "id": "doi:10.1093/cjres/rsag012",
-    "latest_issue": true
-  },
-  {
-    "title": "Freedom to operate: how family firms navigate the maze of intellectual property",
-    "journal": "ZFW – Advances in Economic Geography",
-    "url": "https://doi.org/10.1515/zfw-2025-0003",
-    "doi": "10.1515/zfw-2025-0003",
-    "authors": [
-      "Johannes Glückler",
-      "Marius Zipf"
-    ],
-    "published": "2026-04-24",
-    "volume": "70",
-    "issue": "1-2",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-28T13:31:41+00:00",
-    "issue_published": "2026-09-25",
-    "journal_id": "zfw",
-    "id": "doi:10.1515/zfw-2025-0003",
     "latest_issue": true
   },
   {
@@ -9791,7 +9857,7 @@
     "journal_id": "zfw",
     "id": "doi:10.1515/zfw-2025-0084",
     "issue_published": "2026-09-25",
-    "latest_issue": true,
+    "latest_issue": false,
     "summary_ja": "本研究は、2012年から2025年にかけてドイツの48の大都市圏におけるサービス業の雇用動向を分析し、都市圏全体での空間的発展パターンと機能的次元を検証した。連邦雇用庁の雇用データと主成分分析を用いた結果、知識集約型ビジネスサービスが都市圏中心部から郊外へ拡大していることや、伝統的な分類を超えた5つの機能的次元が明らかになった。（147字）",
     "summary_model": "gemini-3.5-flash-lite"
   },
@@ -9813,7 +9879,7 @@
     "journal_id": "zfw",
     "id": "doi:10.1515/zfw-2026-frontmatter1-2",
     "issue_published": "2026-09-25",
-    "latest_issue": true,
+    "latest_issue": false,
     "abstract_checked_at": "2026-10-28"
   },
   {
@@ -10442,8 +10508,8 @@
       "Michael Hoyler"
     ],
     "published": "2026-09-03",
-    "volume": "",
-    "issue": "",
+    "volume": "70",
+    "issue": "3-4",
     "kind": "article",
     "sources": [
       "Crossref"
@@ -10452,7 +10518,8 @@
     "first_seen": "2026-10-27T13:36:19+00:00",
     "journal_id": "zfw",
     "id": "doi:10.1515/zfw-2025-0066",
-    "latest_issue": false
+    "latest_issue": true,
+    "issue_published": "2026-09-25"
   },
   {
     "title": "Spatiotemporal Evolution and Nonlinear Associations of Digital Enterprise Agglomeration in China: An XGBoost‐SHAP Approach",
@@ -10813,7 +10880,7 @@
     "journal_id": "zfw",
     "id": "doi:10.1515/zfw-2025-0077",
     "issue_published": "2026-09-25",
-    "latest_issue": true
+    "latest_issue": false
   },
   {
     "title": "From University to Work: Graduate Migration Across Urban Hierarchy and the Roles of Economic Opportunities and Urban Amenities",
@@ -10838,30 +10905,6 @@
     "journal_id": "growth-change",
     "id": "doi:10.1111/grow.70153",
     "issue_published": "2026-09",
-    "latest_issue": true
-  },
-  {
-    "title": "Mapping nascent rare earth global production networks in a time of geopolitical contestation",
-    "journal": "ZFW – Advances in Economic Geography",
-    "url": "https://doi.org/10.1515/zfw-2025-0096",
-    "doi": "10.1515/zfw-2025-0096",
-    "authors": [
-      "Neil M. Coe",
-      "Lian Sinclair",
-      "Eli Hayes"
-    ],
-    "published": "2026-08-24",
-    "volume": "70",
-    "issue": "1-2",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "zfw",
-    "id": "doi:10.1515/zfw-2025-0096",
-    "issue_published": "2026-09-25",
     "latest_issue": true
   },
   {
