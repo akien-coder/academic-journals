@@ -1,5 +1,28 @@
 [
   {
+    "title": "Economic Growth and Urbanization: Understanding the Nexus and Impact on Environment in Armenia",
+    "journal": "Growth and Change",
+    "url": "https://doi.org/10.1111/grow.70166",
+    "doi": "10.1111/grow.70166",
+    "authors": [
+      "Madlena Igitkhanyan",
+      "Tatevik Danghyan"
+    ],
+    "published": "2026-11-28",
+    "volume": "57",
+    "issue": "4",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-11-30T03:03:06+00:00",
+    "issue_published": "2026-12",
+    "journal_id": "growth-change",
+    "id": "doi:10.1111/grow.70166",
+    "latest_issue": false
+  },
+  {
     "title": "Publisher’s note",
     "journal": "ZFW – Advances in Economic Geography",
     "url": "https://doi.org/10.1515/zfw-2026-3009",
@@ -10838,49 +10861,6 @@
     "id": "doi:10.1111/grow.70154",
     "issue_published": "2026-09",
     "latest_issue": true
-  },
-  {
-    "title": "Unequal returns to growth and decline across US regions and social classes",
-    "journal": "Cambridge Journal of Regions, Economy and Society",
-    "url": "https://doi.org/10.1093/cjres/rsag031",
-    "doi": "10.1093/cjres/rsag031",
-    "authors": [
-      "Clayton Adamson"
-    ],
-    "published": "2026-08-31",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "cambridge-regions",
-    "id": "doi:10.1093/cjres/rsag031",
-    "latest_issue": false
-  },
-  {
-    "title": "Strategic embedding? Regional governance and resilience in the beverage sector",
-    "journal": "ZFW – Advances in Economic Geography",
-    "url": "https://doi.org/10.1515/zfw-2025-0077",
-    "doi": "10.1515/zfw-2025-0077",
-    "authors": [
-      "Carola Sommer"
-    ],
-    "published": "2026-08-31",
-    "volume": "70",
-    "issue": "1-2",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "zfw",
-    "id": "doi:10.1515/zfw-2025-0077",
-    "issue_published": "2026-09-25",
-    "latest_issue": false
   },
   {
     "title": "From University to Work: Graduate Migration Across Urban Hierarchy and the Roles of Economic Opportunities and Urban Amenities",
