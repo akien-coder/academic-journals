@@ -1,5 +1,150 @@
 [
   {
+    "title": "Boston and the Making of a Global City",
+    "journal": "Economic Geography",
+    "url": "https://doi.org/10.1080/00130095.2026.2755043",
+    "doi": "10.1080/00130095.2026.2755043",
+    "authors": [
+      "Julian B. Hartman"
+    ],
+    "published": "2026-11-30",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-01T10:19:05+00:00",
+    "issue_published": "",
+    "journal_id": "economic-geography",
+    "id": "doi:10.1080/00130095.2026.2755043",
+    "latest_issue": false,
+    "abstract_checked_at": "2026-12-01"
+  },
+  {
+    "title": "Weaving regional texture? Micro-foundational processes, polycrisis and new regional futures",
+    "journal": "Cambridge Journal of Regions, Economy and Society",
+    "url": "https://doi.org/10.1093/cjres/rsag047",
+    "doi": "10.1093/cjres/rsag047",
+    "authors": [
+      "John R Bryson",
+      "Larysa Zomchak",
+      "Aksel Ersoy"
+    ],
+    "published": "2026-11-30",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-01T10:19:05+00:00",
+    "issue_published": "",
+    "journal_id": "cambridge-regions",
+    "id": "doi:10.1093/cjres/rsag047",
+    "latest_issue": false,
+    "summary_ja": "本論文は、スティーヴン・ペッパーの文脈主義理論を都市地域文献に対置し、都市地域がショックや危機に対応して再構築される過程を理解する「出来事と地域テクスチャの概念的枠組み」を構築する。ウクライナのリヴィウとオランダのランスタッドという対照的な2事例の分析から、文脈的制約下での行為主体のミクロ基礎的プロセスを通じて地域が新たな未来を構想する新しいアプローチを提供する。（148字）",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "title": "Imprisoned landscapes: On the scalar politics of plantation agriculture and the Philippines’ prison colonial state",
+    "journal": "Environment and Planning A: Economy and Space",
+    "url": "https://doi.org/10.1177/0308518x261493355",
+    "doi": "10.1177/0308518x261493355",
+    "authors": [
+      "Patrick E. R. Jaojoco"
+    ],
+    "published": "2026-11-30",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-01T10:19:05+00:00",
+    "issue_published": "",
+    "journal_id": "environment-planning-a",
+    "id": "doi:10.1177/0308518x261493355",
+    "latest_issue": false,
+    "summary_ja": "本論文は、米統治下からポスト植民地期に至るフィリピンの刑務所植民地（プランテーション）の歴史と地理を分析し、同国の国家形成と植民地支配の関わり を論じたものである。著者は、刑務所農場が国家権力の誇示と実験場として機能し、多国間資本主義の推進に寄与してきたことを示す「プリズン・コロニアル・ステート」という概念を提唱し、現代の政治経済を読み解く新たな枠組みを提示している。（175字）",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "title": "Making rules work: the making of Colorado’s legal cannabis market",
+    "journal": "Socio-Economic Review",
+    "url": "https://doi.org/10.1093/ser/mwag078",
+    "doi": "10.1093/ser/mwag078",
+    "authors": [
+      "Anne Philibert"
+    ],
+    "published": "2026-11-30",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-01T10:19:05+00:00",
+    "issue_published": "",
+    "journal_id": "socio-economic-review",
+    "id": "doi:10.1093/ser/mwag078",
+    "latest_issue": false,
+    "summary_ja": "コロラド州の大麻市場（2000〜2015年）に関する質的研究を通じ、既存の非公式市場がどのように正規化されるかを調査した。その結果、市場関係者に公式規則を定着させる共有意識の形成には、知識、信頼、正統性の3つの集合的作業が必要であり、それが市場インフラの構成要素となることを明らかにした。（140字）",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "title": "Price signals and credit penalties in the home insurance market",
+    "journal": "Socio-Economic Review",
+    "url": "https://doi.org/10.1093/ser/mwag079",
+    "doi": "10.1093/ser/mwag079",
+    "authors": [
+      "Nick Graetz"
+    ],
+    "published": "2026-11-30",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-01T10:19:05+00:00",
+    "issue_published": "",
+    "journal_id": "socio-economic-review",
+    "id": "doi:10.1093/ser/mwag079",
+    "latest_issue": false,
+    "summary_ja": "災害リスクに応じた保険価格設定がリスク低減のシグナルになるという経済学の理論を検証するため、2021〜2024年の標準化された火災保険の見積もりデータを使用し、クレジットスコアの影響を分析した。その結果、クレジットスコアの低い所有者は高い所有者よりも同一の保険料を2,005ドル（100％）多く支払っていることが判明した。この知見は、住宅保険市場における価格シグナルが気候変動の影響を効果的に緩和するという理論に疑問を投げかけるものである。（197文字）",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "title": "Growth begets growth? From brokered entrepreneurialism to conglomerate capture in two Philippine midsized cities",
+    "journal": "Environment and Planning A: Economy and Space",
+    "url": "https://doi.org/10.1177/0308518x261507008",
+    "doi": "10.1177/0308518x261507008",
+    "authors": [
+      "Justin D. Stern"
+    ],
+    "published": "2026-11-29",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-01T10:19:05+00:00",
+    "issue_published": "",
+    "journal_id": "environment-planning-a",
+    "id": "doi:10.1177/0308518x261507008",
+    "latest_issue": false,
+    "summary_ja": "2010年代にBPO産業の誘致を進めた比国の2都市バコロドとイロイロを対象に、47件のエリート面接や参加観察等を用いて、都市再生を可能にした制度的配置と空間戦略を検証した。その結果、初期は官民中間のICT協議会が起業主義を仲介したが、のちに全国的不動産財閥がその機能を吸収する財閥獲得へ移行したことが示された。",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
     "title": "Economic Growth and Urbanization: Understanding the Nexus and Impact on Environment in Armenia",
     "journal": "Growth and Change",
     "url": "https://doi.org/10.1111/grow.70166",
@@ -10684,26 +10829,6 @@
     "latest_issue": true
   },
   {
-    "title": "The RSA Awards 2026 Regional Studies",
-    "journal": "Regional Studies",
-    "url": "https://doi.org/10.1080/00343404.2026.2709242",
-    "doi": "10.1080/00343404.2026.2709242",
-    "authors": [],
-    "published": "2026-09-01",
-    "volume": "60",
-    "issue": "1",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "regional-studies",
-    "id": "doi:10.1080/00343404.2026.2709242",
-    "issue_published": "2026-12-31",
-    "latest_issue": false
-  },
-  {
     "title": "The climate crisis: in what sense an urban problem?",
     "journal": "Cambridge Journal of Regions, Economy and Society",
     "url": "https://doi.org/10.1093/cjres/rsag029",
@@ -10747,95 +10872,6 @@
     "id": "doi:10.1093/cjres/rsag032",
     "issue_published": "2026-10-10",
     "latest_issue": true
-  },
-  {
-    "title": "Architectural methods as operational drivers: from place-based knowledge to caring change",
-    "journal": "European Planning Studies",
-    "url": "https://doi.org/10.1080/09654313.2026.2725192",
-    "doi": "10.1080/09654313.2026.2725192",
-    "authors": [
-      "Kasper Albrektsen",
-      "Anne Mette Boye"
-    ],
-    "published": "2026-09-01",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "european-planning",
-    "id": "doi:10.1080/09654313.2026.2725192",
-    "latest_issue": false
-  },
-  {
-    "title": "Planning for shrinkage through municipal real estate management",
-    "journal": "European Planning Studies",
-    "url": "https://doi.org/10.1080/09654313.2026.2722269",
-    "doi": "10.1080/09654313.2026.2722269",
-    "authors": [
-      "Annamari Kiviaho"
-    ],
-    "published": "2026-09-01",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "european-planning",
-    "id": "doi:10.1080/09654313.2026.2722269",
-    "latest_issue": false
-  },
-  {
-    "title": "Small towns in transition? Potentials and limits of a national urban regeneration policy in France",
-    "journal": "European Planning Studies",
-    "url": "https://doi.org/10.1080/09654313.2026.2724136",
-    "doi": "10.1080/09654313.2026.2724136",
-    "authors": [
-      "Christophe Demazière",
-      "Hélène Mainet"
-    ],
-    "published": "2026-09-01",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "european-planning",
-    "id": "doi:10.1080/09654313.2026.2724136",
-    "latest_issue": false
-  },
-  {
-    "title": "Mapping justice in low-carbon experimentation: case of the projectified built environment planning in Finland",
-    "journal": "European Planning Studies",
-    "url": "https://doi.org/10.1080/09654313.2026.2723519",
-    "doi": "10.1080/09654313.2026.2723519",
-    "authors": [
-      "Jani Lukkarinen",
-      "Erkki-Jussi Nylén",
-      "Saija Mokkila",
-      "Anne Toppinen"
-    ],
-    "published": "2026-09-01",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "european-planning",
-    "id": "doi:10.1080/09654313.2026.2723519",
-    "latest_issue": false
   },
   {
     "title": "Social Capital or Financial Burden? Ritual Gift Expenditure and Income Growth in Rural China",
