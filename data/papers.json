@@ -1,5 +1,483 @@
 [
   {
+    "title": "“Isolated” women: peer effect of academic entrepreneurship",
+    "journal": "Industry and Innovation",
+    "url": "https://doi.org/10.1080/13662716.2026.2770618",
+    "doi": "10.1080/13662716.2026.2770618",
+    "authors": [
+      "Tiantian Shen",
+      "Cornelia Lawson",
+      "Qiang Chen"
+    ],
+    "published": "2026-12-02",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-02T17:09:16+00:00",
+    "issue_published": "",
+    "journal_id": "industry-innovation",
+    "id": "doi:10.1080/13662716.2026.2770618",
+    "latest_issue": false,
+    "abstract_checked_at": "2026-12-03"
+  },
+  {
+    "title": "Place-based innovation policies and supply chain spillovers: evidence from the national innovative city pilot in China",
+    "journal": "Industry and Innovation",
+    "url": "https://doi.org/10.1080/13662716.2026.2765840",
+    "doi": "10.1080/13662716.2026.2765840",
+    "authors": [
+      "Si Qin",
+      "Hao Shen",
+      "Wei Wang",
+      "Chunying Li"
+    ],
+    "published": "2026-12-02",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-02T17:09:16+00:00",
+    "issue_published": "",
+    "journal_id": "industry-innovation",
+    "id": "doi:10.1080/13662716.2026.2765840",
+    "latest_issue": false,
+    "abstract_checked_at": "2026-12-03"
+  },
+  {
+    "title": "Innovation and regional development: the impact of patenting on labor market outcomes",
+    "journal": "Journal of Economic Geography",
+    "url": "https://doi.org/10.1093/jeg/lbag084",
+    "doi": "10.1093/jeg/lbag084",
+    "authors": [
+      "Ali Sina Önder",
+      "Sascha Schweitzer",
+      "Olga Tcaci"
+    ],
+    "published": "2026-12-01",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-02T17:09:16+00:00",
+    "issue_published": "",
+    "journal_id": "journal-economic-geography",
+    "id": "doi:10.1093/jeg/lbag084",
+    "latest_issue": false,
+    "summary_ja": "社会経済パネルデータと欧州特許庁のデータ等を結びつけ、ドイツ東西間の共同特許による知識の補完性を外生的な変動として利用し、地域特許が労働市場に与える影響を検証した。その結果、東ドイツの知識を引き付けた西ドイツの住民の所得は約1.2%増加し、地域の特許ポートフォリオと一致する産業で働く個人は最大21%多く所得を得ており、地域イノベーションが経済パフォーマンスに因果的影響を与えることが示された。（188字）\n\n※文字数指定（100〜150字）に収まるよう調整した版は以下の通りです：\n\n社会経済パネルデータと欧州特許庁のデータ等を結合し、東西ドイツ間の共同特許を外生的な変動として、地域特許が労働市場に与える影響を検証した。その結果、東ドイツの知識を引き付けた西ドイツの住民の所得は約1.2%増加し、特許ポートフォリオと一致する産業の従事者は最大21%高い所得を得ており、地域イノベーションが経済パフ",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "title": "Timing Matters: How Does the Temporal Concentration of Land Supply Shape Cross‐Regional Capital Flows?",
+    "journal": "Growth and Change",
+    "url": "https://doi.org/10.1111/grow.70167",
+    "doi": "10.1111/grow.70167",
+    "authors": [
+      "Chi Zhang",
+      "Yong Qi",
+      "Xinhuan Huang"
+    ],
+    "published": "2026-12-01",
+    "volume": "57",
+    "issue": "4",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-02T17:09:16+00:00",
+    "issue_published": "2026-12",
+    "journal_id": "growth-change",
+    "id": "doi:10.1111/grow.70167",
+    "latest_issue": false
+  },
+  {
+    "title": "More faith than facts: configurations of inflated trust in interorganizational relationships",
+    "journal": "Socio-Economic Review",
+    "url": "https://doi.org/10.1093/ser/mwag074",
+    "doi": "10.1093/ser/mwag074",
+    "authors": [
+      "Anna Pikos",
+      "Dominika Latusek",
+      "Oliver Schilke"
+    ],
+    "published": "2026-12-01",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-02T17:09:16+00:00",
+    "issue_published": "",
+    "journal_id": "socio-economic-review",
+    "id": "doi:10.1093/ser/mwag074",
+    "latest_issue": false,
+    "summary_ja": "本研究は、組織間関係における宣言された信頼と知覚された業績の不整合である「過剰な信頼」に着目し、その発生要因を解明する。125社のポーランド企業を対象としたファジー集合定性比較分析と14件の質的インタビューを組み合わせた逐次混合研究法により、関係的特徴の組み合わせがどのように不整合をもたらすかを検証し、その背景にある構造的、認知的、関係的メカニズムを明らかにした。",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "title": "How evolving institutions shaped China’s economic geography",
+    "journal": "Journal of Economic Geography",
+    "url": "https://doi.org/10.1093/jeg/lbag055",
+    "doi": "10.1093/jeg/lbag055",
+    "authors": [
+      "Wen-Tai Hsu",
+      "Jing Li",
+      "Lin Ma"
+    ],
+    "published": "2026-08-29",
+    "volume": "26",
+    "issue": "6",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-02T17:09:16+00:00",
+    "issue_published": "2026-11-01",
+    "journal_id": "journal-economic-geography",
+    "id": "doi:10.1093/jeg/lbag055",
+    "latest_issue": true
+  },
+  {
+    "title": "Fiber broadband, geography of work, and digital premium gaps: evidence from housing market responses",
+    "journal": "Journal of Economic Geography",
+    "url": "https://doi.org/10.1093/jeg/lbag034",
+    "doi": "10.1093/jeg/lbag034",
+    "authors": [
+      "Pantelis Koutroumpis",
+      "Farshad Ravasan",
+      "Taheya Tarannum"
+    ],
+    "published": "2026-06-05",
+    "volume": "26",
+    "issue": "6",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-02T17:09:16+00:00",
+    "issue_published": "2026-11-01",
+    "journal_id": "journal-economic-geography",
+    "id": "doi:10.1093/jeg/lbag034",
+    "latest_issue": true
+  },
+  {
+    "title": "Ne me quitte pas! School closures and electoral outcomes in France",
+    "journal": "Journal of Economic Geography",
+    "url": "https://doi.org/10.1093/jeg/lbag030",
+    "doi": "10.1093/jeg/lbag030",
+    "authors": [
+      "Marli Fernandes",
+      "José Tavares"
+    ],
+    "published": "2026-06-01",
+    "volume": "26",
+    "issue": "6",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-02T17:09:16+00:00",
+    "issue_published": "2026-11-01",
+    "journal_id": "journal-economic-geography",
+    "id": "doi:10.1093/jeg/lbag030",
+    "latest_issue": true
+  },
+  {
+    "title": "Measuring firm activity from outer space",
+    "journal": "Journal of Economic Geography",
+    "url": "https://doi.org/10.1093/jeg/lbag021",
+    "doi": "10.1093/jeg/lbag021",
+    "authors": [
+      "Katarzyna Bilicka",
+      "André Seidel"
+    ],
+    "published": "2026-04-22",
+    "volume": "26",
+    "issue": "6",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-02T17:09:16+00:00",
+    "issue_published": "2026-11-01",
+    "journal_id": "journal-economic-geography",
+    "id": "doi:10.1093/jeg/lbag021",
+    "latest_issue": true
+  },
+  {
+    "title": "The effects of immigration restrictions on innovation: lessons from the age of mass migration in the USA",
+    "journal": "Journal of Economic Geography",
+    "url": "https://doi.org/10.1093/jeg/lbag014",
+    "doi": "10.1093/jeg/lbag014",
+    "authors": [
+      "Benjamín Cornejo-Costas",
+      "Andrea Morrison"
+    ],
+    "published": "2026-04-06",
+    "volume": "26",
+    "issue": "6",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-02T17:09:16+00:00",
+    "issue_published": "2026-11-01",
+    "journal_id": "journal-economic-geography",
+    "id": "doi:10.1093/jeg/lbag014",
+    "latest_issue": true
+  },
+  {
+    "title": "On resilience building for regional and local economies: What would it take?",
+    "journal": "Journal of Economic Geography",
+    "url": "https://doi.org/10.1093/jeg/lbag023",
+    "doi": "10.1093/jeg/lbag023",
+    "authors": [
+      "Ron Martin",
+      "Peter Sunley"
+    ],
+    "published": "2026-03-22",
+    "volume": "26",
+    "issue": "6",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-02T17:09:16+00:00",
+    "issue_published": "2026-11-01",
+    "journal_id": "journal-economic-geography",
+    "id": "doi:10.1093/jeg/lbag023",
+    "latest_issue": true
+  },
+  {
+    "title": "Don’t stand so close to me: foreign and domestic incumbents and new business births",
+    "journal": "Journal of Economic Geography",
+    "url": "https://doi.org/10.1093/jeg/lbag010",
+    "doi": "10.1093/jeg/lbag010",
+    "authors": [
+      "Seçil Hülya Danakol",
+      "Tomasz Mickiewicz",
+      "Tomasz Skica"
+    ],
+    "published": "2026-03-03",
+    "volume": "26",
+    "issue": "6",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-02T17:09:16+00:00",
+    "issue_published": "2026-11-01",
+    "journal_id": "journal-economic-geography",
+    "id": "doi:10.1093/jeg/lbag010",
+    "latest_issue": true
+  },
+  {
+    "title": "Analysing polycentricity: challenges and a roadmap",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2587810",
+    "doi": "10.1080/00343404.2025.2587810",
+    "authors": [
+      "Xiang Ao",
+      "Tim Schwanen",
+      "Dariusz Wójcik"
+    ],
+    "published": "2025-12-15",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-02T17:09:16+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2587810",
+    "latest_issue": true
+  },
+  {
+    "title": "The firm in 21st century economic geography: past insights and emerging agendas",
+    "journal": "Journal of Economic Geography",
+    "url": "https://doi.org/10.1093/jeg/lbaf061",
+    "doi": "10.1093/jeg/lbaf061",
+    "authors": [
+      "Crispian Fuller"
+    ],
+    "published": "2025-12-09",
+    "volume": "26",
+    "issue": "6",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-02T17:09:16+00:00",
+    "issue_published": "2026-11-01",
+    "journal_id": "journal-economic-geography",
+    "id": "doi:10.1093/jeg/lbaf061",
+    "latest_issue": true
+  },
+  {
+    "title": "Administrative capacity and speed of public spending",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2552865",
+    "doi": "10.1080/00343404.2025.2552865",
+    "authors": [
+      "Alfredo Del Monte",
+      "Alessandro De Iudicibus",
+      "Sara Moccia",
+      "Luca Pennacchio"
+    ],
+    "published": "2025-10-06",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-02T17:09:16+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2552865",
+    "latest_issue": true
+  },
+  {
+    "title": "Preparing for a rainy day: innovation performance above innovation aspirations and strategic alliance formation in the high-tech industry",
+    "journal": "Industry and Innovation",
+    "url": "https://doi.org/10.1080/13662716.2025.2569035",
+    "doi": "10.1080/13662716.2025.2569035",
+    "authors": [
+      "Weiwei Zheng",
+      "Liang Wu",
+      "Xi Zhong"
+    ],
+    "published": "2025-10-05",
+    "volume": "33",
+    "issue": "10",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-02T17:09:16+00:00",
+    "issue_published": "2026-11-26",
+    "journal_id": "industry-innovation",
+    "id": "doi:10.1080/13662716.2025.2569035",
+    "latest_issue": true
+  },
+  {
+    "title": "Internal migration, diversity, and innovation: new evidence from the relaxation of migration barriers in China",
+    "journal": "Industry and Innovation",
+    "url": "https://doi.org/10.1080/13662716.2025.2556822",
+    "doi": "10.1080/13662716.2025.2556822",
+    "authors": [
+      "Chenghua Guan",
+      "Wanting Xu"
+    ],
+    "published": "2025-09-19",
+    "volume": "33",
+    "issue": "10",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-02T17:09:16+00:00",
+    "issue_published": "2026-11-26",
+    "journal_id": "industry-innovation",
+    "id": "doi:10.1080/13662716.2025.2556822",
+    "latest_issue": true
+  },
+  {
+    "title": "The dynamics of a global innovation system: green methanol as a marine transportation fuel",
+    "journal": "Industry and Innovation",
+    "url": "https://doi.org/10.1080/13662716.2025.2549052",
+    "doi": "10.1080/13662716.2025.2549052",
+    "authors": [
+      "C. Snijders",
+      "A. van der Loos"
+    ],
+    "published": "2025-09-16",
+    "volume": "33",
+    "issue": "10",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-02T17:09:16+00:00",
+    "issue_published": "2026-11-26",
+    "journal_id": "industry-innovation",
+    "id": "doi:10.1080/13662716.2025.2549052",
+    "latest_issue": true
+  },
+  {
+    "title": "The more you have, the less you do: analyst coverage and innovation efficiency",
+    "journal": "Industry and Innovation",
+    "url": "https://doi.org/10.1080/13662716.2025.2551618",
+    "doi": "10.1080/13662716.2025.2551618",
+    "authors": [
+      "Xin Deng",
+      "Huma Javaid"
+    ],
+    "published": "2025-09-08",
+    "volume": "33",
+    "issue": "10",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-02T17:09:16+00:00",
+    "issue_published": "2026-11-26",
+    "journal_id": "industry-innovation",
+    "id": "doi:10.1080/13662716.2025.2551618",
+    "latest_issue": true
+  },
+  {
+    "title": "Divergent paths for green transition: regional disparities in technology diversification",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2024.2363327",
+    "doi": "10.1080/00343404.2024.2363327",
+    "authors": [
+      "Nils Grashof",
+      "Stefano Basilico"
+    ],
+    "published": "2024-06-28",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-02T17:09:16+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2024.2363327",
+    "latest_issue": true
+  },
+  {
     "title": "Boston and the Making of a Global City",
     "journal": "Economic Geography",
     "url": "https://doi.org/10.1080/00130095.2026.2755043",
@@ -3500,100 +3978,6 @@
     "summary_model": "gemini-3.5-flash-lite"
   },
   {
-    "title": "Do place-based policies shape the industrial diversification path in underdeveloped cities? Evidence from China’s development zone policy",
-    "journal": "Industry and Innovation",
-    "url": "https://doi.org/10.1080/13662716.2026.2662860",
-    "doi": "10.1080/13662716.2026.2662860",
-    "authors": [
-      "Zhiyuan Zhong",
-      "Qiang Wu"
-    ],
-    "published": "2026-04-23",
-    "volume": "33",
-    "issue": "9",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-11-02T22:28:25+00:00",
-    "issue_published": "2026-10-21",
-    "journal_id": "industry-innovation",
-    "id": "doi:10.1080/13662716.2026.2662860",
-    "latest_issue": true
-  },
-  {
-    "title": "Tax incentives and intra-group shifting of R&D activities",
-    "journal": "Industry and Innovation",
-    "url": "https://doi.org/10.1080/13662716.2026.2637185",
-    "doi": "10.1080/13662716.2026.2637185",
-    "authors": [
-      "Xiaoyong Dai",
-      "Mengqi Wang"
-    ],
-    "published": "2026-03-01",
-    "volume": "33",
-    "issue": "9",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-11-02T22:28:25+00:00",
-    "issue_published": "2026-10-21",
-    "journal_id": "industry-innovation",
-    "id": "doi:10.1080/13662716.2026.2637185",
-    "latest_issue": true
-  },
-  {
-    "title": "Government funding and firms’ non-funded innovation trajectory",
-    "journal": "Industry and Innovation",
-    "url": "https://doi.org/10.1080/13662716.2026.2630357",
-    "doi": "10.1080/13662716.2026.2630357",
-    "authors": [
-      "Zhiyuan Yu"
-    ],
-    "published": "2026-02-23",
-    "volume": "33",
-    "issue": "9",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-11-02T22:28:25+00:00",
-    "issue_published": "2026-10-21",
-    "journal_id": "industry-innovation",
-    "id": "doi:10.1080/13662716.2026.2630357",
-    "latest_issue": true
-  },
-  {
-    "title": "I am a champion: does China’s hidden champion policy increase firms’ innovation competence?",
-    "journal": "Industry and Innovation",
-    "url": "https://doi.org/10.1080/13662716.2025.2578856",
-    "doi": "10.1080/13662716.2025.2578856",
-    "authors": [
-      "Ren Lu",
-      "Ting Xia",
-      "Daguo Lv",
-      "Torger Reve",
-      "Mei Chen"
-    ],
-    "published": "2025-10-25",
-    "volume": "33",
-    "issue": "9",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-11-02T22:28:25+00:00",
-    "issue_published": "2026-10-21",
-    "journal_id": "industry-innovation",
-    "id": "doi:10.1080/13662716.2025.2578856",
-    "latest_issue": true
-  },
-  {
     "title": "Persistence and change in regional entrepreneurship performance: a three-economy comparison",
     "journal": "Regional Studies",
     "url": "https://doi.org/10.1080/00343404.2025.2474033",
@@ -3894,18 +4278,18 @@
       "Henry G Overman"
     ],
     "published": "2026-10-29",
-    "volume": "",
-    "issue": "",
+    "volume": "26",
+    "issue": "6",
     "kind": "article",
     "sources": [
       "Crossref"
     ],
     "tags": [],
     "first_seen": "2026-10-29T22:27:56+00:00",
-    "issue_published": "",
+    "issue_published": "2026-11-01",
     "journal_id": "journal-economic-geography",
     "id": "doi:10.1093/jeg/lbag078",
-    "latest_issue": false,
+    "latest_issue": true,
     "summary_ja": "多くの国で存在する賃金と生産性の空間的格差の要因と影響について、都市経済学の主要な視点である労働者の選別と都市密度の生産性効果を踏まえ、本論考は、選別の重要性には合意がある一方で、他の次元の格差解明は不十分であり、多くの方法論的課題が未解決であると主張する。（132文字）",
     "summary_model": "gemini-3.5-flash-lite"
   },
@@ -4371,28 +4755,6 @@
     "latest_issue": true
   },
   {
-    "title": "Illuminating the dark sides of innovation: toward an economic geography of controversial innovation",
-    "journal": "Journal of Economic Geography",
-    "url": "https://doi.org/10.1093/jeg/lbag026",
-    "doi": "10.1093/jeg/lbag026",
-    "authors": [
-      "Johannes Glückler"
-    ],
-    "published": "2026-04-20",
-    "volume": "26",
-    "issue": "5",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-28T13:31:41+00:00",
-    "issue_published": "2026-09-01",
-    "journal_id": "journal-economic-geography",
-    "id": "doi:10.1093/jeg/lbag026",
-    "latest_issue": true
-  },
-  {
     "title": "Where ideology matters: evidence from a global analysis of market intervention policies",
     "journal": "Socio-Economic Review",
     "url": "https://doi.org/10.1093/ser/mwag007",
@@ -4580,30 +4942,6 @@
     "issue_published": "2026-07-01",
     "journal_id": "socio-economic-review",
     "id": "doi:10.1093/ser/mwag010",
-    "latest_issue": true
-  },
-  {
-    "title": "The unintended consequences of special economic zones on crime",
-    "journal": "Journal of Economic Geography",
-    "url": "https://doi.org/10.1093/jeg/lbag008",
-    "doi": "10.1093/jeg/lbag008",
-    "authors": [
-      "Yufei Guo",
-      "Shimeng Liu",
-      "Weizeng Sun"
-    ],
-    "published": "2026-02-18",
-    "volume": "26",
-    "issue": "5",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-28T13:31:41+00:00",
-    "issue_published": "2026-09-01",
-    "journal_id": "journal-economic-geography",
-    "id": "doi:10.1093/jeg/lbag008",
     "latest_issue": true
   },
   {
@@ -6554,55 +6892,6 @@
     "id": "doi:10.1080/00343404.2023.2243984",
     "abstract_checked_at": "2026-10-28",
     "issue_published": "2025-12-31",
-    "latest_issue": true
-  },
-  {
-    "title": "Co-location of skill-related suppliers: advancing coagglomeration research using firm-to-firm network data",
-    "journal": "Journal of Economic Geography",
-    "url": "https://doi.org/10.1093/jeg/lbag006",
-    "doi": "10.1093/jeg/lbag006",
-    "authors": [
-      "Sándor Juhász",
-      "Zoltán Elekes",
-      "Virág Ilyés",
-      "Frank Neffke"
-    ],
-    "published": "2026-02-16",
-    "volume": "26",
-    "issue": "5",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T22:24:50+00:00",
-    "journal_id": "journal-economic-geography",
-    "id": "doi:10.1093/jeg/lbag006",
-    "issue_published": "2026-09-01",
-    "latest_issue": true
-  },
-  {
-    "title": "Cap-and-trade policies and regional environmental innovation: evidence from the EU Emissions Trading System",
-    "journal": "Journal of Economic Geography",
-    "url": "https://doi.org/10.1093/jeg/lbag002",
-    "doi": "10.1093/jeg/lbag002",
-    "authors": [
-      "Tim Becker",
-      "Sandro Montresor",
-      "Sebastian Losacker"
-    ],
-    "published": "2026-02-14",
-    "volume": "26",
-    "issue": "5",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T22:24:50+00:00",
-    "journal_id": "journal-economic-geography",
-    "id": "doi:10.1093/jeg/lbag002",
-    "issue_published": "2026-09-01",
     "latest_issue": true
   },
   {
@@ -8592,7 +8881,7 @@
     "first_seen": "2026-10-27T13:36:19+00:00",
     "journal_id": "industry-innovation",
     "id": "doi:10.1080/13662716.2026.2737780",
-    "latest_issue": true,
+    "latest_issue": false,
     "abstract_checked_at": "2026-10-28",
     "issue_published": "2026-10-21"
   },
@@ -9509,8 +9798,8 @@
       "Anne L. J. Ter Wal"
     ],
     "published": "2026-09-22",
-    "volume": "",
-    "issue": "",
+    "volume": "33",
+    "issue": "10",
     "kind": "article",
     "sources": [
       "Crossref"
@@ -9519,8 +9808,9 @@
     "first_seen": "2026-10-27T13:36:19+00:00",
     "journal_id": "industry-innovation",
     "id": "doi:10.1080/13662716.2026.2737194",
-    "latest_issue": false,
-    "abstract_checked_at": "2026-10-28"
+    "latest_issue": true,
+    "abstract_checked_at": "2026-10-28",
+    "issue_published": "2026-11-26"
   },
   {
     "title": "Cities and regions in transformation: subnational frontiers of transformative innovation policy",
@@ -9990,8 +10280,8 @@
       "Elisa Sabbadin"
     ],
     "published": "2026-09-14",
-    "volume": "",
-    "issue": "",
+    "volume": "33",
+    "issue": "10",
     "kind": "article",
     "sources": [
       "Crossref"
@@ -10000,8 +10290,9 @@
     "first_seen": "2026-10-27T13:36:19+00:00",
     "journal_id": "industry-innovation",
     "id": "doi:10.1080/13662716.2026.2734562",
-    "latest_issue": false,
-    "abstract_checked_at": "2026-10-28"
+    "latest_issue": true,
+    "abstract_checked_at": "2026-10-28",
+    "issue_published": "2026-11-26"
   },
   {
     "title": "Changing spatial patterns of the service industry in Germany: evidence on functional differentiation in the urban system",
@@ -10570,97 +10861,6 @@
     "latest_issue": false
   },
   {
-    "title": "Slowed by digitalization or by lack of absorptive capacity? Explaining local employment responses to digitalization",
-    "journal": "European Planning Studies",
-    "url": "https://doi.org/10.1080/09654313.2026.2723520",
-    "doi": "10.1080/09654313.2026.2723520",
-    "authors": [
-      "Dolores Añón Higón",
-      "Rafael Boix-Domènech",
-      "Francisco Requena-Silvente"
-    ],
-    "published": "2026-09-03",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "european-planning",
-    "id": "doi:10.1080/09654313.2026.2723520",
-    "latest_issue": false
-  },
-  {
-    "title": "Exploring the transnational-heritage assemblage: the Ara Pacis Museum and the historic city centre of Rome",
-    "journal": "European Planning Studies",
-    "url": "https://doi.org/10.1080/09654313.2026.2687122",
-    "doi": "10.1080/09654313.2026.2687122",
-    "authors": [
-      "Zachary M. Jones"
-    ],
-    "published": "2026-09-03",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "european-planning",
-    "id": "doi:10.1080/09654313.2026.2687122",
-    "latest_issue": false
-  },
-  {
-    "title": "Technological proximity and place-based innovation policy outcomes: university–industry alignment in Italian provinces (2000-2022)",
-    "journal": "European Planning Studies",
-    "url": "https://doi.org/10.1080/09654313.2026.2727517",
-    "doi": "10.1080/09654313.2026.2727517",
-    "authors": [
-      "Luca Giraldi",
-      "Luca Rossi",
-      "Matteo Landoni"
-    ],
-    "published": "2026-09-03",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "european-planning",
-    "id": "doi:10.1080/09654313.2026.2727517",
-    "latest_issue": false
-  },
-  {
-    "title": "The core-periphery structure of the global scientific/technological system",
-    "journal": "Industry and Innovation",
-    "url": "https://doi.org/10.1080/13662716.2026.2722661",
-    "doi": "10.1080/13662716.2026.2722661",
-    "authors": [
-      "Shengjun Zhu",
-      "Junyang Liu",
-      "Yan Xu",
-      "Canfei He"
-    ],
-    "published": "2026-09-03",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "industry-innovation",
-    "id": "doi:10.1080/13662716.2026.2722661",
-    "latest_issue": false
-  },
-  {
     "title": "An urban roller coaster? Shifting geographies of global urban connectivity, 2000–2024",
     "journal": "ZFW – Advances in Economic Geography",
     "url": "https://doi.org/10.1515/zfw-2025-0066",
@@ -10713,56 +10913,6 @@
     "latest_issue": true
   },
   {
-    "title": "Transition without transformation: net-zero industrial policy, green path diversification and creation",
-    "journal": "Regional Studies",
-    "url": "https://doi.org/10.1080/00343404.2026.2703746",
-    "doi": "10.1080/00343404.2026.2703746",
-    "authors": [
-      "Kyle S. Herman",
-      "Jeremy K. Hall",
-      "Benjamin K. Sovacool",
-      "Marfuga Iskandarova",
-      "Steven Griffiths"
-    ],
-    "published": "2026-09-02",
-    "volume": "60",
-    "issue": "1",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "regional-studies",
-    "id": "doi:10.1080/00343404.2026.2703746",
-    "issue_published": "2026-12-31",
-    "latest_issue": false
-  },
-  {
-    "title": "Mission-oriented innovation policies in practice: comparative regional responses to Germany’s high-tech strategies",
-    "journal": "Regional Studies",
-    "url": "https://doi.org/10.1080/00343404.2026.2702579",
-    "doi": "10.1080/00343404.2026.2702579",
-    "authors": [
-      "Linda Bandelow",
-      "Kashina Perlinger",
-      "Cindy Rentrop"
-    ],
-    "published": "2026-09-02",
-    "volume": "60",
-    "issue": "1",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "regional-studies",
-    "id": "doi:10.1080/00343404.2026.2702579",
-    "issue_published": "2026-12-31",
-    "latest_issue": false
-  },
-  {
     "title": "Correction to: Radicalising public services: a comparative analysis of two municipalist experiments in the Basque Country and Catalonia",
     "journal": "Cambridge Journal of Regions, Economy and Society",
     "url": "https://doi.org/10.1093/cjres/rsag035",
@@ -10781,28 +10931,6 @@
     "id": "doi:10.1093/cjres/rsag035",
     "issue_published": "2026-10-10",
     "latest_issue": true
-  },
-  {
-    "title": "Well-being under pressure: an extended capitals assessment of regional well-being governance in Wales",
-    "journal": "European Planning Studies",
-    "url": "https://doi.org/10.1080/09654313.2026.2725196",
-    "doi": "10.1080/09654313.2026.2725196",
-    "authors": [
-      "Thomas S. Avery",
-      "Annie Tubadji"
-    ],
-    "published": "2026-09-02",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "european-planning",
-    "id": "doi:10.1080/09654313.2026.2725196",
-    "latest_issue": false
   },
   {
     "title": "AI‐Related Hiring Expansion and Within‐City Occupational Demand Reallocation in China: Evidence From Listed‐Firm Job Postings",
@@ -11037,26 +11165,6 @@
     "journal_id": "growth-change",
     "id": "doi:10.1111/grow.70150",
     "issue_published": "2026-09",
-    "latest_issue": true
-  },
-  {
-    "title": "Correction to: Medium-run local economic effects of a major earthquake",
-    "journal": "Journal of Economic Geography",
-    "url": "https://doi.org/10.1093/jeg/lbag061",
-    "doi": "10.1093/jeg/lbag061",
-    "authors": [],
-    "published": "2026-08-12",
-    "volume": "26",
-    "issue": "5",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "journal-economic-geography",
-    "id": "doi:10.1093/jeg/lbag061",
-    "issue_published": "2026-09-01",
     "latest_issue": true
   },
   {
@@ -11337,28 +11445,6 @@
     "latest_issue": true
   },
   {
-    "title": "Care in economic geography: foundation and frontier",
-    "journal": "Journal of Economic Geography",
-    "url": "https://doi.org/10.1093/jeg/lbag047",
-    "doi": "10.1093/jeg/lbag047",
-    "authors": [
-      "Amy Horton"
-    ],
-    "published": "2026-07-06",
-    "volume": "26",
-    "issue": "5",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "journal-economic-geography",
-    "id": "doi:10.1093/jeg/lbag047",
-    "issue_published": "2026-09-01",
-    "latest_issue": true
-  },
-  {
     "title": "Chinese climate statecraft: governing low-carbon transitions through state campaigns, local adaptation and market-making",
     "journal": "Cambridge Journal of Regions, Economy and Society",
     "url": "https://doi.org/10.1093/cjres/rsag021",
@@ -11504,28 +11590,6 @@
     "latest_issue": true
   },
   {
-    "title": "Planetary boundaries as spatial constraints: rethinking regional development under ecological limits",
-    "journal": "Journal of Economic Geography",
-    "url": "https://doi.org/10.1093/jeg/lbag041",
-    "doi": "10.1093/jeg/lbag041",
-    "authors": [
-      "Xuefeng Hu"
-    ],
-    "published": "2026-06-05",
-    "volume": "26",
-    "issue": "5",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "journal-economic-geography",
-    "id": "doi:10.1093/jeg/lbag041",
-    "issue_published": "2026-09-01",
-    "latest_issue": true
-  },
-  {
     "title": "How “just” is the “just transition”? A regional analysis of climate finance in the European Union",
     "journal": "Cambridge Journal of Regions, Economy and Society",
     "url": "https://doi.org/10.1093/cjres/rsag016",
@@ -11548,28 +11612,6 @@
     "journal_id": "cambridge-regions",
     "id": "doi:10.1093/cjres/rsag016",
     "issue_published": "2026-10-10",
-    "latest_issue": true
-  },
-  {
-    "title": "Innovation and its enduring relevance in (the Journal of ) Economic Geography : shifting perspectives on the semantics, actors, and spaces of entrepreneurial practices",
-    "journal": "Journal of Economic Geography",
-    "url": "https://doi.org/10.1093/jeg/lbag036",
-    "doi": "10.1093/jeg/lbag036",
-    "authors": [
-      "Oliver Ibert"
-    ],
-    "published": "2026-06-01",
-    "volume": "26",
-    "issue": "5",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "journal-economic-geography",
-    "id": "doi:10.1093/jeg/lbag036",
-    "issue_published": "2026-09-01",
     "latest_issue": true
   },
   {
@@ -11751,30 +11793,6 @@
     "journal_id": "socio-economic-review",
     "id": "doi:10.1093/ser/mwag022",
     "issue_published": "2026-07-01",
-    "latest_issue": true
-  },
-  {
-    "title": "Structural change and spatial concentration of high-income earners: evidence from French regions since 1960",
-    "journal": "Journal of Economic Geography",
-    "url": "https://doi.org/10.1093/jeg/lbag012",
-    "doi": "10.1093/jeg/lbag012",
-    "authors": [
-      "Florian Bonnet",
-      "Hippolyte d’Albis",
-      "Aurélie Sotura"
-    ],
-    "published": "2026-05-14",
-    "volume": "26",
-    "issue": "5",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "journal-economic-geography",
-    "id": "doi:10.1093/jeg/lbag012",
-    "issue_published": "2026-09-01",
     "latest_issue": true
   },
   {
