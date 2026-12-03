@@ -1,5 +1,153 @@
 [
   {
+    "title": "A decade after regional rail investment: local perspectives on public transport change",
+    "journal": "European Planning Studies",
+    "url": "https://doi.org/10.1080/09654313.2026.2768991",
+    "doi": "10.1080/09654313.2026.2768991",
+    "authors": [
+      "Vanessa Stjernborg"
+    ],
+    "published": "2026-12-03",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-03T21:16:43+00:00",
+    "issue_published": "",
+    "journal_id": "european-planning",
+    "id": "doi:10.1080/09654313.2026.2768991",
+    "latest_issue": false,
+    "abstract_checked_at": "2026-12-04"
+  },
+  {
+    "title": "Beyond formal support: cross-layer knowledge spillovers and localized learning in science and technology parks",
+    "journal": "European Planning Studies",
+    "url": "https://doi.org/10.1080/09654313.2026.2771924",
+    "doi": "10.1080/09654313.2026.2771924",
+    "authors": [
+      "George Papamichail"
+    ],
+    "published": "2026-12-03",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-03T21:16:43+00:00",
+    "issue_published": "",
+    "journal_id": "european-planning",
+    "id": "doi:10.1080/09654313.2026.2771924",
+    "latest_issue": false,
+    "abstract_checked_at": "2026-12-04"
+  },
+  {
+    "title": "Meeting in the middle: the Paris ‘bioclimatic’ plan between planning and design",
+    "journal": "European Planning Studies",
+    "url": "https://doi.org/10.1080/09654313.2026.2767693",
+    "doi": "10.1080/09654313.2026.2767693",
+    "authors": [
+      "Marco Cremaschi"
+    ],
+    "published": "2026-12-03",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-03T21:16:43+00:00",
+    "issue_published": "",
+    "journal_id": "european-planning",
+    "id": "doi:10.1080/09654313.2026.2767693",
+    "latest_issue": false,
+    "abstract_checked_at": "2026-12-04"
+  },
+  {
+    "title": "Sustainable digital frontiers in low-density regions, territorial governance and design thinking in the twin transition",
+    "journal": "European Planning Studies",
+    "url": "https://doi.org/10.1080/09654313.2026.2764512",
+    "doi": "10.1080/09654313.2026.2764512",
+    "authors": [
+      "Lucilia Ribeiro",
+      "Ana Vieira Martins",
+      "Isabel Barbosa",
+      "Elizabeth Real de Oliveira"
+    ],
+    "published": "2026-12-03",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-03T21:16:43+00:00",
+    "issue_published": "",
+    "journal_id": "european-planning",
+    "id": "doi:10.1080/09654313.2026.2764512",
+    "latest_issue": false,
+    "abstract_checked_at": "2026-12-04"
+  },
+  {
+    "title": "Regional growth coalitions and the making of Germany’s innovation economy",
+    "journal": "Socio-Economic Review",
+    "url": "https://doi.org/10.1093/ser/mwag081",
+    "doi": "10.1093/ser/mwag081",
+    "authors": [
+      "Frieder Mitsch",
+      "Anke Hassel",
+      "David Soskice"
+    ],
+    "published": "2026-12-02",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-03T21:16:43+00:00",
+    "issue_published": "",
+    "journal_id": "socio-economic-review",
+    "id": "doi:10.1093/ser/mwag081",
+    "latest_issue": false,
+    "summary_ja": "同一国内の地域間で経済高度化の能力に差が生じる理由を解明するため、企業、公的機関、労働者が地域的制度を形成する「地域成長連合（RGC）」概念を提唱する。バーデン＝ヴュルテンベルク州とバイエルン州を比較し、ノルトライン＝ヴェストファーレン州を対照例として分析を行った。その結果、産業構造の継承だけでなく、企業主導の圧力が連合プロセスを通じて地域制度にいかに変換されるかが、地域間格差を生むことを示した。（148字）",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "title": "Nature recovery and regional development: an emerging agenda for England’s rural–periphery and regional studies",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2582636",
+    "doi": "10.1080/00343404.2025.2582636",
+    "authors": [
+      "Jack Reed",
+      "Jane Wills",
+      "Joanie Willett",
+      "Georgina Treloar",
+      "Ian Bateman",
+      "Juliet Osborne"
+    ],
+    "published": "2025-11-28",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-03T21:16:43+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2582636",
+    "latest_issue": true
+  },
+  {
     "title": "“Isolated” women: peer effect of academic entrepreneurship",
     "journal": "Industry and Innovation",
     "url": "https://doi.org/10.1080/13662716.2026.2770618",
@@ -10835,29 +10983,6 @@
     "first_seen": "2026-10-27T13:36:19+00:00",
     "journal_id": "environment-planning-a",
     "id": "doi:10.1177/0308518x261478920",
-    "latest_issue": false
-  },
-  {
-    "title": "Bringing manufacturing back? Implementation of Taiwan Semiconductor Manufacturing Company’s investment in Arizona",
-    "journal": "Regional Studies",
-    "url": "https://doi.org/10.1080/00343404.2026.2716799",
-    "doi": "10.1080/00343404.2026.2716799",
-    "authors": [
-      "Qingfang Wang",
-      "Fengchun Fan"
-    ],
-    "published": "2026-09-04",
-    "volume": "60",
-    "issue": "1",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "regional-studies",
-    "id": "doi:10.1080/00343404.2026.2716799",
-    "issue_published": "2026-12-31",
     "latest_issue": false
   },
   {
