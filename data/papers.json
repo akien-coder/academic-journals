@@ -1,5 +1,30 @@
 [
   {
+    "title": "From emergency to precedent: Relocation, cost and justice in Grindavík, Iceland",
+    "journal": "Fennia – International Journal of Geography",
+    "url": "https://doi.org/10.11143/fennia.187257",
+    "doi": "10.11143/fennia.187257",
+    "authors": [
+      "Matthias Kokorsch",
+      "Jóhanna Gísladóttir"
+    ],
+    "published": "2026-11-19",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-04T10:53:00+00:00",
+    "issue_published": "",
+    "journal_id": "fennia",
+    "id": "doi:10.11143/fennia.187257",
+    "latest_issue": false,
+    "summary_ja": "アイスランド・グリンダヴィークの避難と部分移転を対象に、危機対応の経緯と公式費用等に基づくコスト試算を組み合わせ、ガバナンスの課題を考察した。その結果、事後的な移転は社会的・政治的に可能である一方、巨額の費用を要し、公平性や前例、将来の補償に関する課題が残ることが示された。（140文字）",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
     "title": "A decade after regional rail investment: local perspectives on public transport change",
     "journal": "European Planning Studies",
     "url": "https://doi.org/10.1080/09654313.2026.2768991",

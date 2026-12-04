@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-03T21:16:43+00:00",
+  "updated_at": "2026-12-04T10:53:00+00:00",
   "sources": {
     "crossref:regional-studies": {
       "ok": true,
-      "count": 370
+      "count": 385
     },
     "crossref:journal-economic-geography": {
       "ok": true,
-      "count": 288
+      "count": 289
     },
     "crossref:economic-geography": {
       "ok": true,
-      "count": 238
+      "count": 240
     },
     "crossref:cambridge-regions": {
       "ok": true,
-      "count": 260
+      "count": 257
     },
     "crossref:european-planning": {
       "ok": true,
-      "count": 314
+      "count": 326
     },
     "jstage:jaeg": {
       "ok": true,
@@ -43,7 +43,7 @@
     },
     "crossref:fennia": {
       "ok": true,
-      "count": 203
+      "count": 205
     },
     "crossref:geoforum": {
       "ok": false,
@@ -51,15 +51,15 @@
     },
     "crossref:tesg": {
       "ok": true,
-      "count": 227
+      "count": 236
     },
     "crossref:industry-innovation": {
       "ok": true,
-      "count": 244
+      "count": 249
     },
     "crossref:zfw": {
       "ok": true,
-      "count": 98
+      "count": 99
     },
     "crossref:growth-change": {
       "ok": true,
@@ -71,28 +71,28 @@
     },
     "crossref:environment-planning-a": {
       "ok": true,
-      "count": 407
+      "count": 428
     },
     "crossref:socio-economic-review": {
       "ok": true,
-      "count": 270
+      "count": 277
     },
     "repec:peeg": {
       "ok": true,
       "count": 120
     }
   },
-  "total_before": 495,
+  "total_before": 500,
   "removed_keyword_only": 0,
   "retention_days": 90,
-  "removed_out_of_window": 3080,
+  "removed_out_of_window": 3137,
   "latest_issues_observed": 12,
   "online_first_top": 30,
   "latest_issue_top": 30,
   "summaries": {
     "enabled": true,
     "generated": 1,
-    "abstract_not_found": 4,
+    "abstract_not_found": 0,
     "failed": 0,
     "model": "gemini-3.5-flash-lite",
     "max_per_run": 30,
@@ -104,6 +104,6 @@
     "pending": 0,
     "attempted": 1
   },
-  "total_after": 500,
-  "new_papers": 0
+  "total_after": 501,
+  "new_papers": 1
 }
