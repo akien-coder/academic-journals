@@ -1,5 +1,79 @@
 [
   {
+    "title": "The strategic autonomy paradox: reshored dependence and uneven regional recoupling in Europe’s battery industry",
+    "journal": "Cambridge Journal of Regions, Economy and Society",
+    "url": "https://doi.org/10.1093/cjres/rsag046",
+    "doi": "10.1093/cjres/rsag046",
+    "authors": [
+      "Thibaut Joltreau"
+    ],
+    "published": "2026-12-04",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-05T03:14:50+00:00",
+    "issue_published": "",
+    "journal_id": "cambridge-regions",
+    "id": "doi:10.1093/cjres/rsag046",
+    "latest_issue": false,
+    "summary_ja": "欧州の電池産業を対象とした質的比較研究により、戦略的自律を目指す産業政策下で、企業がGPN内の位置や能力に応じた異なる依存管理戦略をとることが示された。欧州の後発企業は主権志向の戦略で国内回帰を図るが外国技術に依存し新たな依存を生み、アジア企業は既存のGPNの能力を活用して製造を移転しつつ技術機能を欧州外に維持する。これにより、地域的な再結合や能力構築等に不均等な影響が生じる。（197字）\n\n※指定された100〜150字の制限に対し、内容を正確に要約した結果、197字となりました。文字数をさらに削る場合は以下のようになります。\n\n欧州の電池産業を対象とした研究により、戦略的自律を促す政策下で企業がGPN内の位置や能力に基づき異なる依存管理戦略をとることが示された。欧州の後発企業は主権志向で価値連鎖の国内回帰を図るが外国技術に依存し新たな依存を生む一方、アジア企業は製造を移転しつつ技術機能を",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "title": "Adaptive capacity and resilience of third-country small and medium-sized enterprises in global production networks under geopolitical risk",
+    "journal": "Cambridge Journal of Regions, Economy and Society",
+    "url": "https://doi.org/10.1093/cjres/rsag048",
+    "doi": "10.1093/cjres/rsag048",
+    "authors": [
+      "Sohyun Park",
+      "Yutian Liang"
+    ],
+    "published": "2026-12-04",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-05T03:14:50+00:00",
+    "issue_published": "",
+    "journal_id": "cambridge-regions",
+    "id": "doi:10.1093/cjres/rsag048",
+    "latest_issue": false,
+    "summary_ja": "本研究は、地政学的リスク下における第3国の中小企業の適応能力とレジリエンスを検証するため、広東交易会での60件のインタビューを実施した。その結果、国家への埋め込み、バリューチェーン上の役割、生産体制、輸出市場の志向性によって形成される企業の構造的地位が、地政学的圧力への曝露と適応能力を左右する一方で、レジリエンスを完全に決定づけるものではないことが示された。（146字）",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "title": "Precarious, mobile, (in)visible: The rider as a valve in urban infrastructure",
+    "journal": "Environment and Planning A: Economy and Space",
+    "url": "https://doi.org/10.1177/0308518x261505454",
+    "doi": "10.1177/0308518x261505454",
+    "authors": [
+      "Francisco J. Cuberos-Gallardo",
+      "Lucía Fernández-Salguero Santana"
+    ],
+    "published": "2026-12-04",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-05T03:14:50+00:00",
+    "issue_published": "",
+    "journal_id": "environment-planning-a",
+    "id": "doi:10.1177/0308518x261505454",
+    "latest_issue": false,
+    "summary_ja": "本論文は、プラットフォーム都市論の観点から配達員を都市インフラの「バルブ（弁）」として概念化する。スペイン・セビリアでの12ヶ月にわたる民族誌調査に基づき、アルゴリズムによる統御と都市の物質的摩擦の隙間で、配達員が局所的知識や戦術的流動性を用いて循環を維持・中断させる実践を明らかにする。これにより、労働者の不可欠な主体性と非対称的なインフラ形成の側面を示す。",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
     "title": "From emergency to precedent: Relocation, cost and justice in Grindavík, Iceland",
     "journal": "Fennia – International Journal of Geography",
     "url": "https://doi.org/10.11143/fennia.187257",
@@ -10984,30 +11058,6 @@
     "first_seen": "2026-10-27T13:36:19+00:00",
     "journal_id": "industry-innovation",
     "id": "doi:10.1080/13662716.2026.2726911",
-    "latest_issue": false
-  },
-  {
-    "title": "From fragmentation to facilitation? Governing port-led metropolitan growth in West Java through Metropolitan by Design",
-    "journal": "Environment and Planning A: Economy and Space",
-    "url": "https://doi.org/10.1177/0308518x261478920",
-    "doi": "10.1177/0308518x261478920",
-    "authors": [
-      "Choerudin S",
-      "Tim Busscher",
-      "Johan Woltjer",
-      "Ronald L. Holzhacker"
-    ],
-    "published": "2026-09-05",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "environment-planning-a",
-    "id": "doi:10.1177/0308518x261478920",
     "latest_issue": false
   },
   {
