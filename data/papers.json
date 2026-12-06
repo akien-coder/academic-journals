@@ -1,5 +1,55 @@
 [
   {
+    "title": "Budget mapping: Examining the distributive flows and contested values of public budgets",
+    "journal": "Environment and Planning A: Economy and Space",
+    "url": "https://doi.org/10.1177/0308518x261505225",
+    "doi": "10.1177/0308518x261505225",
+    "authors": [
+      "Emily Barrett"
+    ],
+    "published": "2026-12-05",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-06T02:53:57+00:00",
+    "issue_published": "",
+    "journal_id": "environment-planning-a",
+    "id": "doi:10.1177/0308518x261505225",
+    "latest_issue": false,
+    "summary_ja": "本論文は、自治体予算を道徳的・空間的プロジェクトとして可視化・検証する混合手法「バジェット・マッピング」を提案する。流れ図作成と文書分析を用い、固定資産税の徴収から都市インフラへの資本支出に至る公的資源の空間的流動を追跡する。テネシー州ナッシュビルの事例研究を通じ、分配の偏りや、どのような未来がどこで選択されるかを組織する価値体系を分析し、予算神話を解体する手法を示す。（148字）",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "title": "Frictive processes: Informality and the production of governance in a Guatemalan municipal market",
+    "journal": "Environment and Planning A: Economy and Space",
+    "url": "https://doi.org/10.1177/0308518x261509098",
+    "doi": "10.1177/0308518x261509098",
+    "authors": [
+      "Tina Hilgers",
+      "Audrey-Anne Doyle",
+      "Annele Aceves Bernal"
+    ],
+    "published": "2026-12-04",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-06T02:53:57+00:00",
+    "issue_published": "",
+    "journal_id": "environment-planning-a",
+    "id": "doi:10.1177/0308518x261509098",
+    "latest_issue": false,
+    "summary_ja": "本論文は、グアテマラの市場における先住民族女性商人の伝記的民族誌を通じ、日常の生業実践が規制と摩擦を起こしながら統治の生産に関与するプロセスを論じる。公式・非公式・違法を横断する個別実践の蓄積が政治経済的秩序の再生産や再構築をもたらす仕組みを解明し、生業の維持と統治が不均衡な都市発展の中で相互に構成されることを示す。（148字）",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
     "title": "The strategic autonomy paradox: reshored dependence and uneven regional recoupling in Europe’s battery industry",
     "journal": "Cambridge Journal of Regions, Economy and Society",
     "url": "https://doi.org/10.1093/cjres/rsag046",
@@ -11033,31 +11083,6 @@
     "first_seen": "2026-10-27T13:36:19+00:00",
     "journal_id": "european-planning",
     "id": "doi:10.1080/09654313.2026.2724141",
-    "latest_issue": false
-  },
-  {
-    "title": "TIS subsystems and modes of innovation: the case of hydrogen-powered aviation",
-    "journal": "Industry and Innovation",
-    "url": "https://doi.org/10.1080/13662716.2026.2726911",
-    "doi": "10.1080/13662716.2026.2726911",
-    "authors": [
-      "Lennart Gruen",
-      "Richard Hanke-Rauschenbach",
-      "Julian Hoelzen",
-      "Ingo Liefner",
-      "Sebastian Losacker"
-    ],
-    "published": "2026-09-06",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "industry-innovation",
-    "id": "doi:10.1080/13662716.2026.2726911",
     "latest_issue": false
   },
   {
