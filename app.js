@@ -58,7 +58,6 @@ function paperItem(p){
  const card=el('article','paper'),body=el('div','paper-main'),top=el('div','paper-top');
  if(isNew(p))top.append(badge('NEW','new'));
  if(p.kind==='working-paper')top.append(badge('WORKING PAPER','wp'));
- if(state.view==='latest'&&isIssueCandidate(p))top.append(badge('刊行未確認・巻号候補',''));
  top.append(el('span','',state.view==='latest'&&p.issue_release?`最新号刊行 ${formatDate(p.issue_release)}`:`オンライン公開 ${formatDate(p.published)}`));
  body.append(top,link(p.title,p.url,'title-link'));
  const meta=el('div','paper-meta');const j=el('strong','',p.journal||'掲載媒体不明');meta.append(j);
@@ -70,7 +69,14 @@ function paperItem(p){
  if(state.view==='latest'&&validUrl(p.issue_source_url)){meta.append(document.createTextNode(' · '));meta.append(link('出版社の最新号',p.issue_source_url));}
  body.append(meta);
  if(p.summary_ja){const sum=el('p','summary-ja',p.summary_ja);body.append(sum);}
- else{body.append(el('p','summary-unavailable','日本語要約なし（抄録未取得・未処理）'));}
+ else{
+  // Do not conflate a publisher's available abstract with whether our metadata API
+  // has returned it, or whether the article is eligible for automatic summarization.
+  const explanation=p.abstract_checked_at
+    ?'日本語要約なし（連携データベースから抄録を取得できませんでした）'
+    :'日本語要約なし（各欄の上位30本から順次生成）';
+  body.append(el('p','summary-unavailable',explanation));
+ }
  const star=el('button','star',state.saved.has(p.id)?'★':'☆');star.type='button';star.title=state.saved.has(p.id)?'一時保存を解除':'あとで見るために一時保存';star.setAttribute('aria-label',star.title);star.setAttribute('aria-pressed',String(state.saved.has(p.id)));
  star.disabled=sync.busy;
  star.addEventListener('click',()=>{
@@ -123,9 +129,8 @@ function render(){
  $('confirm').hidden=!(state.view==='online'||state.view==='latest')||!unseen; $('confirm').disabled=sync.busy;
  $('papers').replaceChildren();$('empty').hidden=true;
  const list=selectedPapers();const headline=(state.view==='online'||state.view==='latest');
- const limit=headline?30:state.visible;
- const pending=state.view==='latest'?list.filter(isIssueCandidate).length:0;
- $('result-count').textContent=state.view==='latest'&&pending?` 最大30本（公式確認 ${list.length-pending}件／巻号候補・未確認 ${pending}件）`:headline?` 最新30本（該当 ${list.length.toLocaleString('ja-JP')}件）`:` ${list.length.toLocaleString('ja-JP')}件`;
+ const limit=headline?100:state.visible;
+ $('result-count').textContent=headline?` 最新100本（該当 ${list.length.toLocaleString('ja-JP')}件）`:` ${list.length.toLocaleString('ja-JP')}件`;
  $('sort').disabled=headline;
  for(const p of list.slice(0,limit))$('papers').append(paperItem(p));
  $('more').hidden=headline||list.length<=state.visible;
