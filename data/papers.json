@@ -1,5 +1,103 @@
 [
   {
+    "title": "Economic Geography in China: Historic Threads, National Imprints, and Global Engagement",
+    "journal": "Economic Geography",
+    "url": "https://doi.org/10.1080/00130095.2026.2756435",
+    "doi": "10.1080/00130095.2026.2756435",
+    "authors": [
+      "Fenghua Pan",
+      "Bo Niu"
+    ],
+    "published": "2026-12-07",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-08T07:21:52+00:00",
+    "issue_published": "",
+    "journal_id": "economic-geography",
+    "id": "doi:10.1080/00130095.2026.2756435",
+    "latest_issue": false,
+    "abstract_checked_at": "2026-12-08"
+  },
+  {
+    "title": "The Gritty Door: Hustling the Asset Economy from Below",
+    "journal": "Economic Geography",
+    "url": "https://doi.org/10.1080/00130095.2026.2766141",
+    "doi": "10.1080/00130095.2026.2766141",
+    "authors": [
+      "Sarah Klosterkamp"
+    ],
+    "published": "2026-12-07",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-08T07:21:52+00:00",
+    "issue_published": "",
+    "journal_id": "economic-geography",
+    "id": "doi:10.1080/00130095.2026.2766141",
+    "latest_issue": false,
+    "abstract_checked_at": "2026-12-08"
+  },
+  {
+    "title": "Envisioning alternative futures: a practice perspective on rural development processes",
+    "journal": "Cambridge Journal of Regions, Economy and Society",
+    "url": "https://doi.org/10.1093/cjres/rsag045",
+    "doi": "10.1093/cjres/rsag045",
+    "authors": [
+      "Franziska Lengerer",
+      "Gesine Tuitjer"
+    ],
+    "published": "2026-12-07",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-08T07:21:52+00:00",
+    "issue_published": "",
+    "journal_id": "cambridge-regions",
+    "id": "doi:10.1093/cjres/rsag045",
+    "latest_issue": false,
+    "summary_ja": "ドイツのヴェンドランド地域を対象に、実践理論を用いて、核廃棄物処分場計画への反対運動から持続可能な地域への変容プロセスを分析した。住民によるボトムアップの変容や、芸術・文化が果たした中心的な役割、そして代替的な未来像を共有し実現する実践の重要性を明らかにした。（137字）",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "title": "Global governance and the prospect of a post-neoliberal order",
+    "journal": "Socio-Economic Review",
+    "url": "https://doi.org/10.1093/ser/mwag082",
+    "doi": "10.1093/ser/mwag082",
+    "authors": [
+      "Alexandros Kentikelenis",
+      "Quinn Slobodian",
+      "Christy Thornton"
+    ],
+    "published": "2026-12-07",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-08T07:21:52+00:00",
+    "issue_published": "",
+    "journal_id": "socio-economic-review",
+    "id": "doi:10.1093/ser/mwag082",
+    "latest_issue": false,
+    "summary_ja": "産業政策の復活や地政学的競争に伴うポスト新自由主義秩序の台頭を巡り、本研究は国際機関や法制度などのグローバルガバナンスに着目した。諸論文の分析から、新自由主義の規範に挑む制度的ブリコラージュによる不均等な秩序の再編成を確認した。その結果、政策空間の拡大が私的権力や不平等の存続と共存しており、変容は進行中であるものの、一貫した平等な後継秩序には至っていないと結論づけた。（150字）",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
     "title": "Budget mapping: Examining the distributive flows and contested values of public budgets",
     "journal": "Environment and Planning A: Economy and Space",
     "url": "https://doi.org/10.1177/0308518x261505225",
@@ -4978,29 +5076,6 @@
     "issue_published": "2026-12-31",
     "journal_id": "regional-studies",
     "id": "doi:10.1080/00343404.2026.2718334",
-    "latest_issue": false,
-    "abstract_checked_at": "2026-10-28"
-  },
-  {
-    "title": "European Cohesion Policy in mitigating development traps: the role of R&D intensity",
-    "journal": "Regional Studies",
-    "url": "https://doi.org/10.1080/00343404.2026.2718333",
-    "doi": "10.1080/00343404.2026.2718333",
-    "authors": [
-      "Lubica Stiblarova"
-    ],
-    "published": "2026-09-08",
-    "volume": "60",
-    "issue": "1",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-28T13:31:41+00:00",
-    "issue_published": "2026-12-31",
-    "journal_id": "regional-studies",
-    "id": "doi:10.1080/00343404.2026.2718333",
     "latest_issue": false,
     "abstract_checked_at": "2026-10-28"
   },
@@ -10923,121 +10998,6 @@
     "first_seen": "2026-10-27T13:36:19+00:00",
     "journal_id": "socio-economic-review",
     "id": "doi:10.1093/ser/mwag048",
-    "latest_issue": false
-  },
-  {
-    "title": "Beyond agglomeration: putting the ‘place’ back in place-based policy for ‘left behind’ regions",
-    "journal": "Regional Studies",
-    "url": "https://doi.org/10.1080/00343404.2026.2718331",
-    "doi": "10.1080/00343404.2026.2718331",
-    "authors": [
-      "Grete Gansauer",
-      "Stefania Fiorentino"
-    ],
-    "published": "2026-09-08",
-    "volume": "60",
-    "issue": "1",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "regional-studies",
-    "id": "doi:10.1080/00343404.2026.2718331",
-    "issue_published": "2026-12-31",
-    "latest_issue": false
-  },
-  {
-    "title": "The impact of the revitalization on the prices of real estate housing in the secondary market in the city center of Łódź",
-    "journal": "European Planning Studies",
-    "url": "https://doi.org/10.1080/09654313.2026.2718227",
-    "doi": "10.1080/09654313.2026.2718227",
-    "authors": [
-      "Andrii Polishchuk",
-      "Andrzej Torój",
-      "Monika Maria Cysek-Pawlak",
-      "Sylwia Krzysztofik"
-    ],
-    "published": "2026-09-08",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "european-planning",
-    "id": "doi:10.1080/09654313.2026.2718227",
-    "latest_issue": false
-  },
-  {
-    "title": "Territorial injustice and wellbeing infrastructures: active green space inequalities in left-behind metropolitan districts of Istanbul",
-    "journal": "European Planning Studies",
-    "url": "https://doi.org/10.1080/09654313.2026.2729515",
-    "doi": "10.1080/09654313.2026.2729515",
-    "authors": [
-      "Yıldız Aksoy"
-    ],
-    "published": "2026-09-08",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "european-planning",
-    "id": "doi:10.1080/09654313.2026.2729515",
-    "latest_issue": false
-  },
-  {
-    "title": "The squeeze play: carbon market-induced structural shift towards core climate innovation",
-    "journal": "Industry and Innovation",
-    "url": "https://doi.org/10.1080/13662716.2026.2729365",
-    "doi": "10.1080/13662716.2026.2729365",
-    "authors": [
-      "Qiuyu Tang",
-      "Xinxin Guo",
-      "Weijie Tan",
-      "Yuxuan Xia"
-    ],
-    "published": "2026-09-08",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "industry-innovation",
-    "id": "doi:10.1080/13662716.2026.2729365",
-    "latest_issue": false
-  },
-  {
-    "title": "Taking maps seriously in economic geography",
-    "journal": "Environment and Planning A: Economy and Space",
-    "url": "https://doi.org/10.1177/0308518x261475494",
-    "doi": "10.1177/0308518x261475494",
-    "authors": [
-      "Dariusz Wójcik",
-      "Matthew Sim"
-    ],
-    "published": "2026-09-08",
-    "volume": "58",
-    "issue": "7",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "environment-planning-a",
-    "id": "doi:10.1177/0308518x261475494",
-    "issue_published": "2026-10",
     "latest_issue": false
   },
   {
