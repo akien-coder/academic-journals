@@ -1,5 +1,2140 @@
 [
   {
+    "title": "Knowledge-intensive business service networks and the commercialisation of circular business model innovation",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2026.2751524",
+    "doi": "10.1080/00343404.2026.2751524",
+    "authors": [
+      "Jianhua Zhang",
+      "Hauke Ward",
+      "Milad Abbasiharofteh"
+    ],
+    "published": "2026-12-08",
+    "volume": "60",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2026-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2026.2751524",
+    "latest_issue": false
+  },
+  {
+    "title": "Policy fragmentation and NEET outcomes in England: temporal dynamics, place and institutional boundaries",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2026.2751525",
+    "doi": "10.1080/00343404.2026.2751525",
+    "authors": [
+      "Carolina Guinesi Mattos Borges",
+      "Maria Abreu"
+    ],
+    "published": "2026-12-08",
+    "volume": "60",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2026-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2026.2751525",
+    "latest_issue": false
+  },
+  {
+    "title": "Mission-oriented industrial policy: between ambition, implementation and regional development",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2026.2754144",
+    "doi": "10.1080/00343404.2026.2754144",
+    "authors": [
+      "Francesco Cappellano",
+      "Benedikt Walker",
+      "Robert Hassink"
+    ],
+    "published": "2026-12-08",
+    "volume": "60",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2026-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2026.2754144",
+    "latest_issue": false
+  },
+  {
+    "title": "Artificial intelligence: A driver of inclusive development and shared prosperity for the Global South",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2026.2766008",
+    "doi": "10.1080/00343404.2026.2766008",
+    "authors": [
+      "Ikpe Justice Akpan"
+    ],
+    "published": "2026-12-08",
+    "volume": "60",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2026-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2026.2766008",
+    "latest_issue": false
+  },
+  {
+    "title": "Collaboration costs and distal research: evidence from deregulation",
+    "journal": "Journal of Economic Geography",
+    "url": "https://doi.org/10.1093/jeg/lbag087",
+    "doi": "10.1093/jeg/lbag087",
+    "authors": [
+      "Walter Melnik",
+      "Andrew Smyth"
+    ],
+    "published": "2026-12-08",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "",
+    "journal_id": "journal-economic-geography",
+    "id": "doi:10.1093/jeg/lbag087",
+    "latest_issue": false,
+    "summary_ja": "1980年代後半から1990年代初頭の電話および航空の規制緩和による遠隔通信・移動コストの低下が、遠隔地間特許共同研究に与えた影響を検証した。その結果、電話料金の低下と遠隔地間特許共同研究の間には有意な逆相関関係があり、この関係は距離や特許技術の種類によって異なり、協力コストの低下が遠隔共同研究の科学的品質を高めたことが示唆された。（146字）",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "title": "Can more housing supply improve affordability? A subnational perspective from Portugal",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2582638",
+    "doi": "10.1080/00343404.2025.2582638",
+    "authors": [
+      "Diogo Ribeiro",
+      "Hugo de Almeida Vilares",
+      "Luís Carvalho"
+    ],
+    "published": "2025-12-10",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2582638",
+    "latest_issue": true
+  },
+  {
+    "title": "Not only big techs matter: digital platformisation and regional structural changes",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2586751",
+    "doi": "10.1080/00343404.2025.2586751",
+    "authors": [
+      "Jérôme Vicente",
+      "Joan Crespo"
+    ],
+    "published": "2025-12-10",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2586751",
+    "latest_issue": true
+  },
+  {
+    "title": "Local food and sustainable regional development",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2581127",
+    "doi": "10.1080/00343404.2025.2581127",
+    "authors": [
+      "Sara Westerdahl",
+      "Rhiannon Pugh",
+      "Helena Nordström Källström",
+      "Lena Krautscheid"
+    ],
+    "published": "2025-12-01",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2581127",
+    "latest_issue": true
+  },
+  {
+    "title": "A map of discontent: economic distress or public service deprivation?",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2577920",
+    "doi": "10.1080/00343404.2025.2577920",
+    "authors": [
+      "Marco Fregoni",
+      "Marco Leonardi"
+    ],
+    "published": "2025-11-24",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2577920",
+    "latest_issue": true
+  },
+  {
+    "title": "Which banks contribute to poverty reduction? Regional evidence for Italy",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2568675",
+    "doi": "10.1080/00343404.2025.2568675",
+    "authors": [
+      "Cristian Barra",
+      "Nazzareno Ruggiero"
+    ],
+    "published": "2025-11-13",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2568675",
+    "latest_issue": true
+  },
+  {
+    "title": "How the nature of technologies influences their cross-city inflows: empirical evidence from China, 2001–2020",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2572710",
+    "doi": "10.1080/00343404.2025.2572710",
+    "authors": [
+      "Kang Sun",
+      "Yingcheng Li"
+    ],
+    "published": "2025-11-13",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2572710",
+    "latest_issue": true
+  },
+  {
+    "title": "Entrepreneurship at the edge: Arctic entrepreneurs in Iqaluit, Nunavut Territory, Canada",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2568680",
+    "doi": "10.1080/00343404.2025.2568680",
+    "authors": [
+      "Prescott C. Ensign",
+      "Christopher J. McCluskey"
+    ],
+    "published": "2025-11-12",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2568680",
+    "latest_issue": true
+  },
+  {
+    "title": "Shifts in graduate mobility between Chinese cities during COVID-19: evidence from mobile phone data",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2564849",
+    "doi": "10.1080/00343404.2025.2564849",
+    "authors": [
+      "Lu Hao",
+      "Frank van der Wouden",
+      "Yueqi Zhang",
+      "Xuyang Wang",
+      "Peng Gong"
+    ],
+    "published": "2025-11-04",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2564849",
+    "latest_issue": true
+  },
+  {
+    "title": "Territorial governance of just transition? – A case study of Just Transition Fund (JTF) process in Finland",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2559711",
+    "doi": "10.1080/00343404.2025.2559711",
+    "authors": [
+      "Mikko Weckroth",
+      "Michael Kull",
+      "Hanna Lempinen"
+    ],
+    "published": "2025-10-28",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2559711",
+    "latest_issue": true
+  },
+  {
+    "title": "Breaking boundaries: how China’s science and technology innovation corridors are shaping urban industry",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2551149",
+    "doi": "10.1080/00343404.2025.2551149",
+    "authors": [
+      "Jingjing Zeng",
+      "Wenqing Tao"
+    ],
+    "published": "2025-09-29",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2551149",
+    "latest_issue": true
+  },
+  {
+    "title": "Employment effects of investment grants and firm heterogeneity",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2549799",
+    "doi": "10.1080/00343404.2025.2549799",
+    "authors": [
+      "Eva Dettmann",
+      "Antje Weyh",
+      "Mirko Titze"
+    ],
+    "published": "2025-09-24",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2549799",
+    "latest_issue": true
+  },
+  {
+    "title": "Transformative and cooperative leadership in city-regional development: conceptualising the early stages of place-based leadership",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2546979",
+    "doi": "10.1080/00343404.2025.2546979",
+    "authors": [
+      "Łukasz Mikuła",
+      "Tomasz Kaczmarek"
+    ],
+    "published": "2025-09-23",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2546979",
+    "latest_issue": true
+  },
+  {
+    "title": "Can territorial cooperation improve regional development? Evidence from Zhejiang’s Mountain-Sea Cooperation",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2549591",
+    "doi": "10.1080/00343404.2025.2549591",
+    "authors": [
+      "Xuewen Li",
+      "Yanxia Wang",
+      "Cong Zhang",
+      "Hang Yang"
+    ],
+    "published": "2025-09-23",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2549591",
+    "latest_issue": true
+  },
+  {
+    "title": "Technology transfer, knowledge spillover and industrial green transformation from the perspective of externalities",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2532580",
+    "doi": "10.1080/00343404.2025.2532580",
+    "authors": [
+      "Jialu You",
+      "Chenghui Tang",
+      "Xu Han",
+      "Luxi Li"
+    ],
+    "published": "2025-09-10",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2532580",
+    "latest_issue": true
+  },
+  {
+    "title": "Higher education institutions and innovative entrepreneurship: a regional analysis",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2542347",
+    "doi": "10.1080/00343404.2025.2542347",
+    "authors": [
+      "Piero Esposito",
+      "Francesco Ferrante",
+      "Sergio Scicchitano"
+    ],
+    "published": "2025-09-04",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2542347",
+    "latest_issue": true
+  },
+  {
+    "title": "A fall into the pit, a gain in your wit: pandemics, cognitive path dependence and regional economic resilience in China",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2546972",
+    "doi": "10.1080/00343404.2025.2546972",
+    "authors": [
+      "Zuge Xing",
+      "Canfei He",
+      "Xiaomian Dai",
+      "Hantian Sheng",
+      "Yuxin Pan"
+    ],
+    "published": "2025-09-03",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2546972",
+    "latest_issue": true
+  },
+  {
+    "title": "Unravelling heterogeneities in taxable agglomeration rents: a lens through location elasticity",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2537702",
+    "doi": "10.1080/00343404.2025.2537702",
+    "authors": [
+      "Jesus Lopez-Rodriguez",
+      "Brais Pociña-Sanchez"
+    ],
+    "published": "2025-09-01",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2537702",
+    "latest_issue": true
+  },
+  {
+    "title": "Unveiling subnational social investment: a composite indicators approach",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2527306",
+    "doi": "10.1080/00343404.2025.2527306",
+    "authors": [
+      "Jurgena Myftiu",
+      "Gemma Scalise"
+    ],
+    "published": "2025-08-26",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2527306",
+    "latest_issue": true
+  },
+  {
+    "title": "The measure of progress: Counting what really matters",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2536930",
+    "doi": "10.1080/00343404.2025.2536930",
+    "authors": [
+      "Amitrajeet A. Batabyal"
+    ],
+    "published": "2025-08-22",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2536930",
+    "latest_issue": true
+  },
+  {
+    "title": "The Routledge handbook on livelihoods in the Global South",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2540188",
+    "doi": "10.1080/00343404.2025.2540188",
+    "authors": [
+      "Ida Musiałkowska"
+    ],
+    "published": "2025-08-22",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2540188",
+    "latest_issue": true
+  },
+  {
+    "title": "Territorial development in Latin America: Cultural, economic and environmental dimensions",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2536436",
+    "doi": "10.1080/00343404.2025.2536436",
+    "authors": [
+      "Sam Halvorsen"
+    ],
+    "published": "2025-08-22",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2536436",
+    "latest_issue": true
+  },
+  {
+    "title": "Work, places and industries in the post-COVID-19 economy",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2524578",
+    "doi": "10.1080/00343404.2025.2524578",
+    "authors": [
+      "Mariachiara Barzotto",
+      "Carlo Corradini",
+      "Sandrine Labory"
+    ],
+    "published": "2025-08-21",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2524578",
+    "latest_issue": true
+  },
+  {
+    "title": "Connecting geographies of innovation and polycentric urban regions through anchoring and mobility",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2525987",
+    "doi": "10.1080/00343404.2025.2525987",
+    "authors": [
+      "Jiaying Xue",
+      "Michael Hoyler",
+      "John Harrison"
+    ],
+    "published": "2025-08-08",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2525987",
+    "latest_issue": true
+  },
+  {
+    "title": "Community food initiatives: A critical reparative approach",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2525722",
+    "doi": "10.1080/00343404.2025.2525722",
+    "authors": [
+      "Renata Lizzi"
+    ],
+    "published": "2025-08-06",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2525722",
+    "latest_issue": true
+  },
+  {
+    "title": "EU Cohesion Policy: A multidisciplinary approach",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2530276",
+    "doi": "10.1080/00343404.2025.2530276",
+    "authors": [
+      "Maria Prezioso"
+    ],
+    "published": "2025-08-06",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2530276",
+    "latest_issue": true
+  },
+  {
+    "title": "Correction",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2526237",
+    "doi": "10.1080/00343404.2025.2526237",
+    "authors": [],
+    "published": "2025-07-03",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2526237",
+    "latest_issue": true
+  },
+  {
+    "title": "Changing the perception of time: railroads, inventor access and innovation in 19th-century France",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2511710",
+    "doi": "10.1080/00343404.2025.2511710",
+    "authors": [
+      "Georgios Tsiachtsiras"
+    ],
+    "published": "2025-07-03",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2511710",
+    "latest_issue": true
+  },
+  {
+    "title": "Unemployment as a driver of entrepreneurship in Eastern and Western Germany",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2511713",
+    "doi": "10.1080/00343404.2025.2511713",
+    "authors": [
+      "Christian Bergholz",
+      "Rolf Sternberg",
+      "Lennard Stolz",
+      "Johannes Bersch"
+    ],
+    "published": "2025-07-02",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2511713",
+    "latest_issue": true
+  },
+  {
+    "title": "Working remotely in the city? Regional embeddedness of online platform workers in Indonesia’s secondary cities",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2506603",
+    "doi": "10.1080/00343404.2025.2506603",
+    "authors": [
+      "Muhammad Yorga Permana"
+    ],
+    "published": "2025-06-18",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2506603",
+    "latest_issue": true
+  },
+  {
+    "title": "Regional Studies",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2500863",
+    "doi": "10.1080/00343404.2025.2500863",
+    "authors": [],
+    "published": "2025-06-10",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2500863",
+    "latest_issue": true
+  },
+  {
+    "title": "Regional unemployment, welfare state and the rise of populism in European Union regions",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2500398",
+    "doi": "10.1080/00343404.2025.2500398",
+    "authors": [
+      "Antonis Adam",
+      "Stamatia Ftergioti"
+    ],
+    "published": "2025-06-10",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2500398",
+    "latest_issue": true
+  },
+  {
+    "title": "Social infrastructure and ‘left behind places’",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2500868",
+    "doi": "10.1080/00343404.2025.2500868",
+    "authors": [
+      "Borys Cieślak",
+      "Arianna Giovannini"
+    ],
+    "published": "2025-06-10",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2500868",
+    "latest_issue": true
+  },
+  {
+    "title": "Expanding the doughnut? Spatial changes in housing demand since the rise of remote work",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2503968",
+    "doi": "10.1080/00343404.2025.2503968",
+    "authors": [
+      "Rudiger Ahrend",
+      "Alexandre Banquet",
+      "Manuel Bétin",
+      "Maria Paula Caldas",
+      "Boris Cournède",
+      "Marcos Díaz Ramírez",
+      "Pierre Alain Pionnier",
+      "Daniel Sanchez-Serra",
+      "Paolo Veneri",
+      "Volker Ziemann"
+    ],
+    "published": "2025-06-10",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2503968",
+    "latest_issue": true
+  },
+  {
+    "title": "Correction",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2510773",
+    "doi": "10.1080/00343404.2025.2510773",
+    "authors": [],
+    "published": "2025-05-28",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2510773",
+    "latest_issue": true
+  },
+  {
+    "title": "The effect of R&D co-location on innovation activities in Great Britain",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2496416",
+    "doi": "10.1080/00343404.2025.2496416",
+    "authors": [
+      "Richard Harris",
+      "John Moffat"
+    ],
+    "published": "2025-05-23",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2496416",
+    "latest_issue": true
+  },
+  {
+    "title": "Socio-economic impacts of different categories of state expenditure in urban and rural regions",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2495323",
+    "doi": "10.1080/00343404.2025.2495323",
+    "authors": [
+      "Teemu Makkonen",
+      "Olli Lehtonen",
+      "Tommi Inkinen",
+      "Hilkka Vihinen",
+      "Olli Voutilainen"
+    ],
+    "published": "2025-05-22",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2495323",
+    "latest_issue": true
+  },
+  {
+    "title": "Reframing creativity in the city: on the emergence of contemporary township creativity",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2495797",
+    "doi": "10.1080/00343404.2025.2495797",
+    "authors": [
+      "Irma Booyens"
+    ],
+    "published": "2025-05-22",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2495797",
+    "latest_issue": true
+  },
+  {
+    "title": "Correction",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2506955",
+    "doi": "10.1080/00343404.2025.2506955",
+    "authors": [],
+    "published": "2025-05-19",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2506955",
+    "latest_issue": true
+  },
+  {
+    "title": "Mind the gap: gender, geography and the effects of the COVID-19 pandemic on publication in Regional Studies Association (RSA) journals",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2485131",
+    "doi": "10.1080/00343404.2025.2485131",
+    "authors": [
+      "Gainbi Park",
+      "Rachel Franklin",
+      "Sally Hardy",
+      "Simona Iammarino",
+      "Jessie P. H. Poon"
+    ],
+    "published": "2025-05-12",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2485131",
+    "latest_issue": true
+  },
+  {
+    "title": "Environmental regulation promotes green technological diversification: evidence from Chinese cities",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2488207",
+    "doi": "10.1080/00343404.2025.2488207",
+    "authors": [
+      "Zhaoyingzi Dong",
+      "Siqi Sun",
+      "Pierre-Alexandre Balland",
+      "Weiwen Zhang"
+    ],
+    "published": "2025-05-12",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2488207",
+    "latest_issue": true
+  },
+  {
+    "title": "City-level institutions and perceived entrepreneurial ecosystem’s growth orientation",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2478066",
+    "doi": "10.1080/00343404.2025.2478066",
+    "authors": [
+      "David Audretsch",
+      "Maksim Belitski",
+      "Georg Maximilian Eichler",
+      "Tomasz Mickiewicz",
+      "Erich Schwarz"
+    ],
+    "published": "2025-04-10",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2478066",
+    "latest_issue": true
+  },
+  {
+    "title": "National and foreign trade elasticities: a spatial econometrics approach",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2469608",
+    "doi": "10.1080/00343404.2025.2469608",
+    "authors": [
+      "José L. Zofío",
+      "Javier Barbero",
+      "Jorge Díaz-Lanchas",
+      "Damiaan Persyn"
+    ],
+    "published": "2025-03-27",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2469608",
+    "latest_issue": true
+  },
+  {
+    "title": "Going beyond city size: agency and multiscalarity in the transformation of industrial towns in Slovenia and Switzerland",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2462714",
+    "doi": "10.1080/00343404.2025.2462714",
+    "authors": [
+      "Heike Mayer",
+      "David Bole",
+      "Arnault Morisson",
+      "Ottavia Cima",
+      "Maruša Goluža",
+      "Jani Kozina"
+    ],
+    "published": "2025-03-25",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2462714",
+    "latest_issue": true
+  },
+  {
+    "title": "The impact of cluster policy on academic knowledge creation and regional innovation: geography of university–industry collaboration in Japan",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2467407",
+    "doi": "10.1080/00343404.2025.2467407",
+    "authors": [
+      "Hiroyuki Okamuro",
+      "Kenta Ikeuchi",
+      "Fumi Kitagawa"
+    ],
+    "published": "2025-03-24",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2467407",
+    "latest_issue": true
+  },
+  {
+    "title": "Trading borders: the importance of interregional integration and economy size for the impact of secession",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2461756",
+    "doi": "10.1080/00343404.2025.2461756",
+    "authors": [
+      "Gioele Figus",
+      "Peter McGregor",
+      "Stuart McIntyre",
+      "Graeme Roy"
+    ],
+    "published": "2025-03-13",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2461756",
+    "latest_issue": true
+  },
+  {
+    "title": "The local economic impact of the Swedish higher education system",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2462712",
+    "doi": "10.1080/00343404.2025.2462712",
+    "authors": [
+      "Andrés Rodríguez-Pose",
+      "Han Wang"
+    ],
+    "published": "2025-03-07",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2462712",
+    "latest_issue": true
+  },
+  {
+    "title": "Disentangling urban network externalities: the juxtaposition of central place theory and central flow theory",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2461753",
+    "doi": "10.1080/00343404.2025.2461753",
+    "authors": [
+      "Hongming Zhang",
+      "Tieshan Sun"
+    ],
+    "published": "2025-03-06",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2461753",
+    "latest_issue": true
+  },
+  {
+    "title": "From strugglers to superstars: assessing the roles of European regions in knowledge flows",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2451307",
+    "doi": "10.1080/00343404.2025.2451307",
+    "authors": [
+      "Rodrigo Viseu Cardoso",
+      "Constance Uyttebrouck",
+      "Marcin Dąbrowski"
+    ],
+    "published": "2025-02-19",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2451307",
+    "latest_issue": true
+  },
+  {
+    "title": "Shuffling the deck? Multiple transitions and the new spatiality of places and workspaces in the polycrisis post-COVID economy",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2451308",
+    "doi": "10.1080/00343404.2025.2451308",
+    "authors": [
+      "Mariachiara Barzotto",
+      "Carlo Corradini",
+      "Sandrine Labory"
+    ],
+    "published": "2025-02-19",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2451308",
+    "latest_issue": true
+  },
+  {
+    "title": "Does regional decentralisation preserve the spirit of federal polity in India?",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2024.2441222",
+    "doi": "10.1080/00343404.2024.2441222",
+    "authors": [
+      "Richa Singh",
+      "Sankalpa Bhattacharjee",
+      "Amarendu Nandy"
+    ],
+    "published": "2025-02-03",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2024.2441222",
+    "latest_issue": true
+  },
+  {
+    "title": "The effect of unemployment, housing tenure and commuting distance on interregional migration in the Netherlands",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2024.2442500",
+    "doi": "10.1080/00343404.2024.2442500",
+    "authors": [
+      "Cindy Biesenbeek"
+    ],
+    "published": "2025-01-30",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2024.2442500",
+    "latest_issue": true
+  },
+  {
+    "title": "Decentralisation and the governance of extreme events",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2024.2438328",
+    "doi": "10.1080/00343404.2024.2438328",
+    "authors": [
+      "Santiago Lago-Peñas",
+      "Ignacio Lago",
+      "Jorge Martínez-Vázquez"
+    ],
+    "published": "2025-01-13",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2024.2438328",
+    "latest_issue": true
+  },
+  {
+    "title": "Smart Specialisation or smart following? A study of policy mimicry in priority domain selection",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2024.2429626",
+    "doi": "10.1080/00343404.2024.2429626",
+    "authors": [
+      "Korneliusz Pylak",
+      "Jason Deegan",
+      "Tom Broekel"
+    ],
+    "published": "2025-01-08",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2024.2429626",
+    "latest_issue": true
+  },
+  {
+    "title": "Using archetypal analysis to derive a typology of knowledge networks in European bioclusters",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2024.2430354",
+    "doi": "10.1080/00343404.2024.2430354",
+    "authors": [
+      "Milad Abbasiharofteh",
+      "Frans Hermans"
+    ],
+    "published": "2025-01-02",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2024.2430354",
+    "latest_issue": true
+  },
+  {
+    "title": "Money and migration: a regional perspective from China",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2024.2418883",
+    "doi": "10.1080/00343404.2024.2418883",
+    "authors": [
+      "Yu Cai",
+      "Qing Wang"
+    ],
+    "published": "2024-11-27",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2024.2418883",
+    "latest_issue": true
+  },
+  {
+    "title": "Early labour market outcomes of Ukrainian immigrants: regional insights into mass migration",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2024.2418887",
+    "doi": "10.1080/00343404.2024.2418887",
+    "authors": [
+      "Katarzyna Kochaniak",
+      "Agnieszka Huterska"
+    ],
+    "published": "2024-11-22",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2024.2418887",
+    "latest_issue": true
+  },
+  {
+    "title": "Talking about practice: agency and its structural context in regional healthcare practice change",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2024.2409907",
+    "doi": "10.1080/00343404.2024.2409907",
+    "authors": [
+      "Stefan Philipp",
+      "Anestis Amanatidis"
+    ],
+    "published": "2024-10-28",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2024.2409907",
+    "latest_issue": true
+  },
+  {
+    "title": "Subnational leadership in response to environment and climate change",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2024.2399264",
+    "doi": "10.1080/00343404.2024.2399264",
+    "authors": [
+      "Lummina G. Horlings",
+      "Jane Wills"
+    ],
+    "published": "2024-09-25",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2024.2399264",
+    "latest_issue": true
+  },
+  {
+    "title": "Analysis of multiple gravitational influences on interregional population migration in South Korea",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2024.2385560",
+    "doi": "10.1080/00343404.2024.2385560",
+    "authors": [
+      "Woosik Kim",
+      "Jindo Jeong",
+      "D. K. Yoon"
+    ],
+    "published": "2024-09-09",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2024.2385560",
+    "latest_issue": true
+  },
+  {
+    "title": "Evaluating the spatial mismatch between population and factor endowments: The case of the European Union",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2024.2387811",
+    "doi": "10.1080/00343404.2024.2387811",
+    "authors": [
+      "Luisa Alamá-Sabater",
+      "Yolanda de Llanos",
+      "Miguel Á. Márquez",
+      "Emili Tortosa-Ausina"
+    ],
+    "published": "2024-09-02",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2024.2387811",
+    "latest_issue": true
+  },
+  {
+    "title": "Learning from place-based flood prevention policies: a realist approach",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2024.2387140",
+    "doi": "10.1080/00343404.2024.2387140",
+    "authors": [
+      "Erica Melloni"
+    ],
+    "published": "2024-08-27",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2024.2387140",
+    "latest_issue": true
+  },
+  {
+    "title": "What are the impacts of Cohesion Policy on the trade-off between employment and productivity?",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2024.2379444",
+    "doi": "10.1080/00343404.2024.2379444",
+    "authors": [
+      "Sebastien Bourdin",
+      "Sergio Destefanis",
+      "Gianluigi Coppola",
+      "Maria Kubara"
+    ],
+    "published": "2024-08-19",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2024.2379444",
+    "latest_issue": true
+  },
+  {
+    "title": "Should fiscal equalisation and regional policy goals and tools be disentangled?",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2024.2371146",
+    "doi": "10.1080/00343404.2024.2371146",
+    "authors": [
+      "Julio López-Laborda",
+      "Andoni Montes-Nebreda",
+      "Jorge Onrubia"
+    ],
+    "published": "2024-07-29",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2024.2371146",
+    "latest_issue": true
+  },
+  {
+    "title": "Sustainable Development Goals in a regional context: conceptualising, measuring and managing residents’ perceptions",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2024.2373871",
+    "doi": "10.1080/00343404.2024.2373871",
+    "authors": [
+      "Pantea Foroudi",
+      "Reza Marvi",
+      "Maria Teresa Cuomo",
+      "Antonio D’Amato"
+    ],
+    "published": "2024-07-18",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2024.2373871",
+    "latest_issue": true
+  },
+  {
+    "title": "Has the geography of collaborative spaces been affected by the pandemic? France as a case study",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2024.2366293",
+    "doi": "10.1080/00343404.2024.2366293",
+    "authors": [
+      "Sébastien Bourdin",
+      "Guy Baudelle",
+      "Clément Marinos",
+      "Louis-Thibault Buron"
+    ],
+    "published": "2024-07-17",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2024.2366293",
+    "latest_issue": true
+  },
+  {
+    "title": "Exploring the misalignment between HEIs’ educational offerings and the local economy in low(er) income regions",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2024.2358827",
+    "doi": "10.1080/00343404.2024.2358827",
+    "authors": [
+      "William Addessi",
+      "Bianca Biagi",
+      "Laura Ciucci",
+      "Claudio Detotto",
+      "Manuela Pulina"
+    ],
+    "published": "2024-06-28",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2024.2358827",
+    "latest_issue": true
+  },
+  {
+    "title": "Does digitalisation affect the adoption of electric vehicles? New regional-level evidence from Google Trends data",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2024.2358829",
+    "doi": "10.1080/00343404.2024.2358829",
+    "authors": [
+      "Fulvio Castellacci",
+      "Artur Santoalha"
+    ],
+    "published": "2024-06-28",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2024.2358829",
+    "latest_issue": true
+  },
+  {
+    "title": "Generalised morality and contemporary fertility dynamics across European regions",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2024.2361126",
+    "doi": "10.1080/00343404.2024.2361126",
+    "authors": [
+      "Arnstein Aassve",
+      "Pierluigi Conzo",
+      "Francesca Luppi",
+      "Letizia Mencarini"
+    ],
+    "published": "2024-06-28",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2024.2361126",
+    "latest_issue": true
+  },
+  {
+    "title": "In the flexible working era: the micro-location choices of co-working spaces",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2024.2352525",
+    "doi": "10.1080/00343404.2024.2352525",
+    "authors": [
+      "Katiuscia Lavoratori",
+      "Yi Wu",
+      "Fangchen Zhang"
+    ],
+    "published": "2024-06-10",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2024.2352525",
+    "latest_issue": true
+  },
+  {
+    "title": "Intra- and interregional flows of business angel investment: mapping the winners and losers across UK regions and core urban economies",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2024.2355990",
+    "doi": "10.1080/00343404.2024.2355990",
+    "authors": [
+      "Marc Cowling",
+      "Ross Brown"
+    ],
+    "published": "2024-06-10",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2024.2355990",
+    "latest_issue": true
+  },
+  {
+    "title": "Community capitals and economic resilience: insights from the Great Lakes Region post-Great Recession",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2024.2355987",
+    "doi": "10.1080/00343404.2024.2355987",
+    "authors": [
+      "Lisa L. Losada-Rojas",
+      "Indraneel Kumar",
+      "Annie Cruz-Porter",
+      "Yue Ke",
+      "Andrey Zhalnin",
+      "Benjamin St. Germain",
+      "Konstantina Gkritza",
+      "Lionel J. Beaulieu"
+    ],
+    "published": "2024-06-07",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2024.2355987",
+    "latest_issue": true
+  },
+  {
+    "title": "Beyond GDP: assessing the impact of the 2007–13 EU Cohesion Policy",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2024.2352532",
+    "doi": "10.1080/00343404.2024.2352532",
+    "authors": [
+      "Giuseppe Albanese",
+      "Vincenzo Carrieri",
+      "Antonella Rita Ferrara",
+      "Maria Maddalena Speziali"
+    ],
+    "published": "2024-06-03",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2024.2352532",
+    "latest_issue": true
+  },
+  {
+    "title": "Political decentralisation and the spatial distribution of infant mortality in less developed nations",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2024.2348587",
+    "doi": "10.1080/00343404.2024.2348587",
+    "authors": [
+      "Pablo Beramendi",
+      "Soomin Oh",
+      "Melissa Rogers"
+    ],
+    "published": "2024-05-20",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2024.2348587",
+    "latest_issue": true
+  },
+  {
+    "title": "Women in innovative start-ups and regional inclusiveness: ‘green’ and socially-responsible companies",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2024.2340999",
+    "doi": "10.1080/00343404.2024.2340999",
+    "authors": [
+      "Alessandra Colombelli",
+      "Anna D’Ambrosio",
+      "Chiara Ravetti"
+    ],
+    "published": "2024-05-13",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2024.2340999",
+    "latest_issue": true
+  },
+  {
+    "title": "Extreme events, decentralisation and the effective number of parties",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2024.2311739",
+    "doi": "10.1080/00343404.2024.2311739",
+    "authors": [
+      "David Lublin"
+    ],
+    "published": "2024-02-23",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2024.2311739",
+    "latest_issue": true
+  },
+  {
+    "title": "How much do cluster institutions drive a firm’s green innovation? A multi-level analysis",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2023.2298317",
+    "doi": "10.1080/00343404.2023.2298317",
+    "authors": [
+      "Jose-Antonio Belso",
+      "Isabel Díez-Vial",
+      "Gregorio Martín-de Castro",
+      "Jose-Luis Hervas-Oliver"
+    ],
+    "published": "2024-01-25",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2023.2298317",
+    "latest_issue": true
+  },
+  {
+    "title": "Extreme events and the resilience of decentralised governance",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2023.2255627",
+    "doi": "10.1080/00343404.2023.2255627",
+    "authors": [
+      "María Cadaval-Sampedro",
+      "Ana Herrero-Alcalde",
+      "Santiago Lago-Peñas",
+      "Jorge Martinez-Vazquez"
+    ],
+    "published": "2023-09-27",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2023.2255627",
+    "latest_issue": true
+  },
+  {
+    "title": "Coping with extreme events: on solving decentralised budgetary crises",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2023.2247016",
+    "doi": "10.1080/00343404.2023.2247016",
+    "authors": [
+      "Timothy J. Goodspeed"
+    ],
+    "published": "2023-09-20",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2023.2247016",
+    "latest_issue": true
+  },
+  {
+    "title": "Go Home! Beyond the urban–rural divide in France: an analysis of how ‘mental proximity’ benefits territorial development",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2023.2206867",
+    "doi": "10.1080/00343404.2023.2206867",
+    "authors": [
+      "Paul-Mathieu Caitucoli",
+      "Valérie Guillard",
+      "Fabrice Larceneux"
+    ],
+    "published": "2023-07-21",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2023.2206867",
+    "latest_issue": true
+  },
+  {
+    "title": "Floods, terrorist attacks and the COVID-19 pandemic: the relationship between the (de)centralisation of power and the rally around the flag",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2023.2224836",
+    "doi": "10.1080/00343404.2023.2224836",
+    "authors": [
+      "Ignacio Lago",
+      "André Blais"
+    ],
+    "published": "2023-07-13",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2023.2224836",
+    "latest_issue": true
+  },
+  {
+    "title": "Decentralization and rural development policies effectiveness: a quasi-experimental evaluation of the LEADER programme",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2022.2129606",
+    "doi": "10.1080/00343404.2022.2129606",
+    "authors": [
+      "Francis Aubert",
+      "Quentin Frère",
+      "Denis Lépicier",
+      "Lionel Védrine"
+    ],
+    "published": "2022-11-04",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2022.2129606",
+    "latest_issue": true
+  },
+  {
+    "title": "Local currencies for territorial development: lessons from a national survey in France",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2022.2120974",
+    "doi": "10.1080/00343404.2022.2120974",
+    "authors": [
+      "Jérôme Blanc",
+      "Marie Fare",
+      "Oriane Lafuente-Sampietro"
+    ],
+    "published": "2022-10-13",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2022.2120974",
+    "latest_issue": true
+  },
+  {
+    "title": "Structural change and agency in territorial development: the case of mature industrial districts",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2022.2107190",
+    "doi": "10.1080/00343404.2022.2107190",
+    "authors": [
+      "Marco Bellandi",
+      "Dimitri Storai"
+    ],
+    "published": "2022-09-13",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2022.2107190",
+    "latest_issue": true
+  },
+  {
+    "title": "The dark side of innovation in financial centres: legal designs and territorialities of law",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2022.2107629",
+    "doi": "10.1080/00343404.2022.2107629",
+    "authors": [
+      "Sabine Dörry"
+    ],
+    "published": "2022-09-04",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2022.2107629",
+    "latest_issue": true
+  },
+  {
+    "title": "Split realities – dilemmas for rural/gastro tourism in territorial development",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2022.2084059",
+    "doi": "10.1080/00343404.2022.2084059",
+    "authors": [
+      "Gusztáv Nemes",
+      "Kyra Tomay"
+    ],
+    "published": "2022-07-07",
+    "volume": "59",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-09T06:18:12+00:00",
+    "issue_published": "2025-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2022.2084059",
+    "latest_issue": true
+  },
+  {
     "title": "Economic Geography in China: Historic Threads, National Imprints, and Global Engagement",
     "journal": "Economic Geography",
     "url": "https://doi.org/10.1080/00130095.2026.2756435",
@@ -7356,7 +9491,8 @@
     "first_seen": "2026-10-27T22:24:50+00:00",
     "journal_id": "regional-studies",
     "id": "doi:10.1080/00343404.2025.2516095",
-    "latest_issue": true
+    "latest_issue": true,
+    "issue_published": "2025-12-31"
   },
   {
     "title": "Environmental sustainability in polycentric urban regions: an urban resilience perspective",
@@ -7402,7 +9538,8 @@
     "first_seen": "2026-10-27T22:24:50+00:00",
     "journal_id": "regional-studies",
     "id": "doi:10.1080/00343404.2025.2481080",
-    "latest_issue": true
+    "latest_issue": true,
+    "issue_published": "2025-12-31"
   },
   {
     "title": "Brain gain versus brain drain: the effects of universities’ mobile students on territorial inequalities",
@@ -10888,117 +13025,6 @@
     "latest_issue": false,
     "summary_ja": "グローバル・サウスにおける石炭火力発電所の廃止措置の制約を法インフラの観点から検証するため、アジア開発 Bankのエネルギー移行メカニズム（ETM）を事例に分析した。その結果、投資家への補償や資金不足などに対応する複雑な法的・金融的修正が試みられているが、資産形成に刻まれた権力関係によってその妥当性が揺らいでいることが示された。（150字）",
     "summary_model": "gemini-3.5-flash-lite"
-  },
-  {
-    "title": "The unlawful rent gap: How landlords close rent gaps despite rent regulation",
-    "journal": "Environment and Planning A: Economy and Space",
-    "url": "https://doi.org/10.1177/0308518x261478922",
-    "doi": "10.1177/0308518x261478922",
-    "authors": [
-      "Justin Kadi"
-    ],
-    "published": "2026-09-09",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "environment-planning-a",
-    "id": "doi:10.1177/0308518x261478922",
-    "latest_issue": false,
-    "summary_ja": "家主が家賃規制に違反してレント・ギャップを埋める「違法なレント・ギャップ」の存在を主張し、ウィーンの裁判記録の分析を通じてその規模や地理的特徴、影響を受ける社会集団、リスクを検証する。この違法なギャップは、複雑な規制や弱い罰則、住宅需要の高さによって促進され、借家人が裁判で争えるため不安定であり、法制度が動態形成に重要な役割を持つと論じる。（148字）",
-    "summary_model": "gemini-3.5-flash-lite"
-  },
-  {
-    "title": "From regions to neighborhoods: Algorithmic lending and the rescaling of racial inequality in U.S. mortgage markets",
-    "journal": "Environment and Planning A: Economy and Space",
-    "url": "https://doi.org/10.1177/0308518x261480112",
-    "doi": "10.1177/0308518x261480112",
-    "authors": [
-      "Tyler Haupert"
-    ],
-    "published": "2026-09-09",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "environment-planning-a",
-    "id": "doi:10.1177/0308518x261480112",
-    "latest_issue": false,
-    "summary_ja": "米国における住宅ローン融資のアルゴリズム導入が、人種間格差の空間的分布に与える影響を検証した。2018〜2020年のデータを用いたマルチレベル分析の結果、フィンテック融資は伝統的融資に比べ、大都市圏間の人種間格差を大幅に縮小させる一方、承認率格差においては大都市圏内でより大きな近隣レベルの不均一性を示し、人種不平等の再規模化が起きていることが示された。",
-    "summary_model": "gemini-3.5-flash-lite"
-  },
-  {
-    "title": "From financialization to financial reproduction: Territorialized care and life insurance in retirement communities",
-    "journal": "Environment and Planning A: Economy and Space",
-    "url": "https://doi.org/10.1177/0308518x261480527",
-    "doi": "10.1177/0308518x261480527",
-    "authors": [
-      "Xuanyi Nie"
-    ],
-    "published": "2026-09-09",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "environment-planning-a",
-    "id": "doi:10.1177/0308518x261480527",
-    "latest_issue": false
-  },
-  {
-    "title": "Border region economies: The role of proximity",
-    "journal": "Environment and Planning A: Economy and Space",
-    "url": "https://doi.org/10.1177/0308518x261483621",
-    "doi": "10.1177/0308518x261483621",
-    "authors": [
-      "Tobias Chilla",
-      "Hannah Paul",
-      "Carola Sommer"
-    ],
-    "published": "2026-09-09",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "environment-planning-a",
-    "id": "doi:10.1177/0308518x261483621",
-    "latest_issue": false
-  },
-  {
-    "title": "From carbon pricing to green industrial policy: new moment, old dilemmas, and divergent pathways",
-    "journal": "Socio-Economic Review",
-    "url": "https://doi.org/10.1093/ser/mwag048",
-    "doi": "10.1093/ser/mwag048",
-    "authors": [
-      "Basak Kus"
-    ],
-    "published": "2026-09-09",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "socio-economic-review",
-    "id": "doi:10.1093/ser/mwag048",
-    "latest_issue": false
   },
   {
     "title": "An urban roller coaster? Shifting geographies of global urban connectivity, 2000–2024",
