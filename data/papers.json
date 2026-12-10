@@ -1,5 +1,78 @@
 [
   {
+    "title": "Import competition and domestic transport costs",
+    "journal": "Journal of Economic Geography",
+    "url": "https://doi.org/10.1093/jeg/lbag081",
+    "doi": "10.1093/jeg/lbag081",
+    "authors": [
+      "Andrea Caragliu",
+      "Michiel Gerritse"
+    ],
+    "published": "2026-12-09",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-10T10:04:50+00:00",
+    "issue_published": "",
+    "journal_id": "journal-economic-geography",
+    "id": "doi:10.1093/jeg/lbag081",
+    "latest_issue": false,
+    "summary_ja": "国内輸送コストがグローバル化から地域労働市場を保護する仕組みを検証するため、中国のWTO加盟後の米国港湾インフラと輸入競争が雇用等に与える影響を分析した。その結果、輸送コストを考慮するとモデルの予測力が向上し、製造業の雇用減少は輸入港の近隣で最大となり、従来の想定とは異なる場所でも生じていることが明らかになった。（147字）",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "title": "Connected but not merged: a practice theory analysis of university-industry collaboration between small firms and researchers",
+    "journal": "Industry and Innovation",
+    "url": "https://doi.org/10.1080/13662716.2026.2775362",
+    "doi": "10.1080/13662716.2026.2775362",
+    "authors": [
+      "Petter B. Forsberg"
+    ],
+    "published": "2026-12-09",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-10T10:04:50+00:00",
+    "issue_published": "",
+    "journal_id": "industry-innovation",
+    "id": "doi:10.1080/13662716.2026.2775362",
+    "latest_issue": false,
+    "abstract_checked_at": "2026-12-10"
+  },
+  {
+    "title": "Peculiarities of Domestic Wastewater Advanced Treatment in Small Settlements of Armenia",
+    "journal": "Growth and Change",
+    "url": "https://doi.org/10.1111/grow.70165",
+    "doi": "10.1111/grow.70165",
+    "authors": [
+      "Varuzhan L. Shamyan",
+      "Aram A. Sahakyan",
+      "Gor G. Poghosyan",
+      "Armenuhi S. Minasyan"
+    ],
+    "published": "2026-12-09",
+    "volume": "57",
+    "issue": "4",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-10T10:04:50+00:00",
+    "issue_published": "2026-12",
+    "journal_id": "growth-change",
+    "id": "doi:10.1111/grow.70165",
+    "latest_issue": false
+  },
+  {
     "title": "Knowledge-intensive business service networks and the commercialisation of circular business model innovation",
     "journal": "Regional Studies",
     "url": "https://doi.org/10.1080/00343404.2026.2751524",
