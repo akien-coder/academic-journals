@@ -1,5 +1,32 @@
 [
   {
+    "title": "Infrastructure complementarities and local economic growth: evidence from electrification and highway construction in Brazil",
+    "journal": "Journal of Economic Geography",
+    "url": "https://doi.org/10.1093/jeg/lbag080",
+    "doi": "10.1093/jeg/lbag080",
+    "authors": [
+      "Harris Selod",
+      "Jevgenijs Steinbuks",
+      "Ian Trotter",
+      "Brian Blankespoor"
+    ],
+    "published": "2026-12-10",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-11T11:16:51+00:00",
+    "issue_published": "",
+    "journal_id": "journal-economic-geography",
+    "id": "doi:10.1093/jeg/lbag080",
+    "latest_issue": false,
+    "summary_ja": "本研究は、ブラジルの自治体データを用いて、道路と電化インフラが地域経済活動に与える影響を検証した。二重差分法を用いた分析の結果、道路と電化が揃った場合には一人当たり総付加価値に強い同時的効果が示されたが、単独では影響がなかった。また、両インフラは産業生産シェアの持続的な成長を促し、構造的変革効果をもたらした。（149字）",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
     "title": "Import competition and domestic transport costs",
     "journal": "Journal of Economic Geography",
     "url": "https://doi.org/10.1093/jeg/lbag081",
@@ -7263,31 +7290,6 @@
     "latest_issue": true
   },
   {
-    "title": "When and where does entrepreneurship contribute to local resilience?",
-    "journal": "Regional Studies",
-    "url": "https://doi.org/10.1080/00343404.2026.2718334",
-    "doi": "10.1080/00343404.2026.2718334",
-    "authors": [
-      "Abdoulaye Kané",
-      "Nadine Levratto",
-      "Marcus Dejardin"
-    ],
-    "published": "2026-09-11",
-    "volume": "60",
-    "issue": "1",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-28T13:31:41+00:00",
-    "issue_published": "2026-12-31",
-    "journal_id": "regional-studies",
-    "id": "doi:10.1080/00343404.2026.2718334",
-    "latest_issue": false,
-    "abstract_checked_at": "2026-10-28"
-  },
-  {
     "title": "Green with anger: polarised environmental mobilisation and the knowledge economy",
     "journal": "Cambridge Journal of Regions, Economy and Society",
     "url": "https://doi.org/10.1093/cjres/rsag009",
@@ -12949,109 +12951,6 @@
     "summary_model": "gemini-3.5-flash-lite"
   },
   {
-    "title": "Cross-border mobility, multicultural capital and entrepreneurial propensity: international graduates as agents of regional knowledge circulation",
-    "journal": "Regional Studies",
-    "url": "https://doi.org/10.1080/00343404.2026.2721345",
-    "doi": "10.1080/00343404.2026.2721345",
-    "authors": [
-      "Shiri M. Breznitz",
-      "Qiantao Zhang"
-    ],
-    "published": "2026-09-11",
-    "volume": "60",
-    "issue": "1",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "regional-studies",
-    "id": "doi:10.1080/00343404.2026.2721345",
-    "issue_published": "2026-12-31",
-    "latest_issue": false,
-    "abstract_checked_at": "2026-10-28"
-  },
-  {
-    "title": "Local environmental gains from green Cohesion Policy: a study of air pollution reduction in Italian municipalities",
-    "journal": "Regional Studies",
-    "url": "https://doi.org/10.1080/00343404.2026.2723297",
-    "doi": "10.1080/00343404.2026.2723297",
-    "authors": [
-      "Francesco Scotti",
-      "Giovanni Bonaccorsi",
-      "Alessandro Buongiorno",
-      "Andrea Gilardi",
-      "Mario Intini",
-      "Valeria Maria Urbano",
-      "Andrea Flori",
-      "Angela Stefania Bergantino"
-    ],
-    "published": "2026-09-11",
-    "volume": "60",
-    "issue": "1",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "regional-studies",
-    "id": "doi:10.1080/00343404.2026.2723297",
-    "issue_published": "2026-12-31",
-    "latest_issue": false,
-    "abstract_checked_at": "2026-10-28"
-  },
-  {
-    "title": "Imaginaries as prospective structures: towards a typology of regional development",
-    "journal": "Cambridge Journal of Regions, Economy and Society",
-    "url": "https://doi.org/10.1093/cjres/rsag034",
-    "doi": "10.1093/cjres/rsag034",
-    "authors": [
-      "Huiwen Gong",
-      "Johan Miörner"
-    ],
-    "published": "2026-09-11",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "cambridge-regions",
-    "id": "doi:10.1093/cjres/rsag034",
-    "latest_issue": false,
-    "summary_ja": "本論文は、構造・想像・主体性の配置という観点から地域発展を概念化し、社会科学の知見をもとに4つの類型学を構築する。そして、想像が構造と主体の力関係を仲介する将来的な構造として機能し、地域発展の軌道を形作ることを事例を通じて示し、不確実性下での地域発展を理解する新たな分析視角を提供する。",
-    "summary_model": "gemini-3.5-flash-lite"
-  },
-  {
-    "title": "Local development and decolonial futures: building blocks for people- and place-based development",
-    "journal": "Cambridge Journal of Regions, Economy and Society",
-    "url": "https://doi.org/10.1093/cjres/rsag037",
-    "doi": "10.1093/cjres/rsag037",
-    "authors": [
-      "Evans Korang Adjei",
-      "Laura Pinzon-Cardona",
-      "Diana Morales"
-    ],
-    "published": "2026-09-11",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "cambridge-regions",
-    "id": "doi:10.1093/cjres/rsag037",
-    "latest_issue": false,
-    "summary_ja": "経済中心の開発モデルの限界に対処するため、脱植民地化思考とケイパビリティ・アプローチに着想を得た代替的アプローチを提案する。コロンビア・カルダス州の市民組織の経験を基に、都市計画への異議申し立てや教育・参加促進といった実践が、地域主体の開発や公正・持続可能な解決策の構築に果たす役割を明らかにし、主体性と多元的価値の重要性を示す。",
-    "summary_model": "gemini-3.5-flash-lite"
-  },
-  {
     "title": "Ontario and Mexico in North America's Automotive Production Network: A Subnational Test of Stratified Regional Integration",
     "journal": "Growth and Change",
     "url": "https://doi.org/10.1111/grow.70156",
@@ -13074,29 +12973,6 @@
     "issue_published": "2026-09",
     "latest_issue": true,
     "summary_ja": "オンタリオ州の自動車生産がメキシコの製造業ショックにどう影響されるかを検証するため、カナダ10州と米国12州のパネルデータを用い、グレンジャー因果性検定等を実施した。結果、メキシコのショックは米国を介さずオンタリオ州を直接予測することが示された。この結果は、メキシコを上流としオンタリオと米中西部を下流とする三角関係のネットワークを示唆している。（149文字）",
-    "summary_model": "gemini-3.5-flash-lite"
-  },
-  {
-    "title": "The spectre of de-assetization: legal infrastructures and fragile fixes in fossil decommissioning",
-    "journal": "Socio-Economic Review",
-    "url": "https://doi.org/10.1093/ser/mwag052",
-    "doi": "10.1093/ser/mwag052",
-    "authors": [
-      "Lukas Bogner"
-    ],
-    "published": "2026-09-11",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "socio-economic-review",
-    "id": "doi:10.1093/ser/mwag052",
-    "latest_issue": false,
-    "summary_ja": "グローバル・サウスにおける石炭火力発電所の廃止措置の制約を法インフラの観点から検証するため、アジア開発 Bankのエネルギー移行メカニズム（ETM）を事例に分析した。その結果、投資家への補償や資金不足などに対応する複雑な法的・金融的修正が試みられているが、資産形成に刻まれた権力関係によってその妥当性が揺らいでいることが示された。（150字）",
     "summary_model": "gemini-3.5-flash-lite"
   },
   {
