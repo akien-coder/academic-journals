@@ -1,5 +1,192 @@
 [
   {
+    "title": "Embedding heterodox development models into mainstream economic policymaking",
+    "journal": "Cambridge Journal of Regions, Economy and Society",
+    "url": "https://doi.org/10.1093/cjres/rsag050",
+    "doi": "10.1093/cjres/rsag050",
+    "authors": [
+      "Teis Hansen"
+    ],
+    "published": "2026-12-12",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-12T11:38:59+00:00",
+    "issue_published": "",
+    "journal_id": "cambridge-regions",
+    "id": "doi:10.1093/cjres/rsag050",
+    "latest_issue": false,
+    "summary_ja": "本論考は、現代の多重危機に対し、学術界で議論される非主流派の開発モデルを主流の経済政策に組み込むための実用的なアプローチを提案する。具体的には、競争力の概念拡張、グリーン産業政策への条件付与、および社会的サービス向上に焦点を当てた「プロビジョニング・ミッション」への移行という3つの介入策を挙げ、地域・自治体がその運営において中心的な役割を果たすと論じている。（148字）",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "title": "Diversification of China’s incumbent energy firms amid geopolitical risks: prioritising energy security in the reconfiguration of global production networks",
+    "journal": "Cambridge Journal of Regions, Economy and Society",
+    "url": "https://doi.org/10.1093/cjres/rsag051",
+    "doi": "10.1093/cjres/rsag051",
+    "authors": [
+      "Yue Guo",
+      "Yiming Song"
+    ],
+    "published": "2026-12-12",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-12T11:38:59+00:00",
+    "issue_published": "",
+    "journal_id": "cambridge-regions",
+    "id": "doi:10.1093/cjres/rsag051",
+    "latest_issue": false,
+    "summary_ja": "本研究は、地政学リスク下における中国の国有石油企業の地理的・ポートフォリオ多様化と、それが持続可能なエネルギー転換期の世界生産ネットワークに与える影響を調査した。マルチスケーラーアプローチを用い、海外供給拡大や国家の緊急レジリエンスを分析した結果、エネルギー安全保障がネットワーク再編の主要な原動力であり、国家と企業の相互関係が多様化と再編を主導していることが示された。（148字）",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "title": "Correction to: Outsider orbit: segmentation of employment trajectories and feminisation of outsiders in South Korea",
+    "journal": "Socio-Economic Review",
+    "url": "https://doi.org/10.1093/ser/mwag077",
+    "doi": "10.1093/ser/mwag077",
+    "authors": [],
+    "published": "2026-12-11",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-12T11:38:59+00:00",
+    "issue_published": "",
+    "journal_id": "socio-economic-review",
+    "id": "doi:10.1093/ser/mwag077",
+    "latest_issue": false,
+    "abstract_checked_at": "2026-12-12"
+  },
+  {
+    "title": "Frontmatter",
+    "journal": "ZFW – Advances in Economic Geography",
+    "url": "https://doi.org/10.1515/zfw-2025-frontmatter4",
+    "doi": "10.1515/zfw-2025-frontmatter4",
+    "authors": [],
+    "published": "2025-12-25",
+    "volume": "69",
+    "issue": "4",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-12T11:38:59+00:00",
+    "issue_published": "2025-12-19",
+    "journal_id": "zfw",
+    "id": "doi:10.1515/zfw-2025-frontmatter4",
+    "latest_issue": true
+  },
+  {
+    "title": "Unpacking revaluation in regional restructuring: the case of post-carbon Lusatia",
+    "journal": "ZFW – Advances in Economic Geography",
+    "url": "https://doi.org/10.1515/zfw-2025-2002",
+    "doi": "10.1515/zfw-2025-2002",
+    "authors": [
+      "Bastian Lange",
+      "Hans-Joachim Bürkner"
+    ],
+    "published": "2025-12-11",
+    "volume": "69",
+    "issue": "4",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-12T11:38:59+00:00",
+    "issue_published": "2026-12-19",
+    "journal_id": "zfw",
+    "id": "doi:10.1515/zfw-2025-2002",
+    "latest_issue": true
+  },
+  {
+    "title": "The origins of urban agglomeration: social externalities and city leapfrogging in early Tel Aviv",
+    "journal": "ZFW – Advances in Economic Geography",
+    "url": "https://doi.org/10.1515/zfw-2025-0049",
+    "doi": "10.1515/zfw-2025-0049",
+    "authors": [
+      "Michael Beenstock",
+      "Daniel Felsenstein"
+    ],
+    "published": "2025-12-11",
+    "volume": "69",
+    "issue": "4",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-12T11:38:59+00:00",
+    "issue_published": "2025-12-19",
+    "journal_id": "zfw",
+    "id": "doi:10.1515/zfw-2025-0049",
+    "latest_issue": true
+  },
+  {
+    "title": "Persistent peripheralization. How adverse conditions affect the scope of policies for regional development in Saxony-Anhalt, Germany",
+    "journal": "ZFW – Advances in Economic Geography",
+    "url": "https://doi.org/10.1515/zfw-2025-2001",
+    "doi": "10.1515/zfw-2025-2001",
+    "authors": [
+      "Jenny Kunhardt"
+    ],
+    "published": "2025-12-08",
+    "volume": "69",
+    "issue": "4",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-12T11:38:59+00:00",
+    "issue_published": "2025-12-19",
+    "journal_id": "zfw",
+    "id": "doi:10.1515/zfw-2025-2001",
+    "latest_issue": true
+  },
+  {
+    "title": "Identifying trajectories of regional ‘left-behindness’ in the EU15 from 1982 to 2017",
+    "journal": "ZFW – Advances in Economic Geography",
+    "url": "https://doi.org/10.1515/zfw-2023-0068",
+    "doi": "10.1515/zfw-2023-0068",
+    "authors": [
+      "Mehdi Le Petit-Guerin",
+      "Sanne Velthuis",
+      "Jeroen Royer",
+      "Nicolas Cauchi-Duval",
+      "Rachel Franklin",
+      "Tim Leibert",
+      "Danny MacKinnon",
+      "Andy Pike"
+    ],
+    "published": "2025-03-19",
+    "volume": "69",
+    "issue": "4",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-12T11:38:59+00:00",
+    "issue_published": "2025-12-19",
+    "journal_id": "zfw",
+    "id": "doi:10.1515/zfw-2023-0068",
+    "latest_issue": true
+  },
+  {
     "title": "Infrastructure complementarities and local economic growth: evidence from electrification and highway construction in Brazil",
     "journal": "Journal of Economic Geography",
     "url": "https://doi.org/10.1093/jeg/lbag080",
@@ -3293,7 +3480,7 @@
     "issue_published": "2026-09-25",
     "journal_id": "zfw",
     "id": "doi:10.1515/zfw-2026-3009",
-    "latest_issue": true
+    "latest_issue": false
   },
   {
     "title": "Frontmatter",
@@ -3313,7 +3500,7 @@
     "issue_published": "2026-09-25",
     "journal_id": "zfw",
     "id": "doi:10.1515/zfw-2026-frontmatter3-4",
-    "latest_issue": true
+    "latest_issue": false
   },
   {
     "title": "Adult Migrant Educational Spaces as Arrival Infrastructures: Assimilation, Work Life Orientation and social belonging",
@@ -3340,29 +3527,6 @@
     "latest_issue": false,
     "summary_ja": "フィンランドの成人移民教育空間を対象に、多地点民族誌を用いてその複雑な機能を検証した。その結果、教育制度は同化主義や人種的資本主義に規定され、低賃金労働への迅速な参入手段として機能していることが示された。これにより学習の限定や空間の分断が生じている一方で、互恵性や抵抗の実践もみられ、経済的要請を超えた社会的帰属を育む教育インフラへの刷新が提言されている。（161字）\n※字数制限（100〜150字）に合わせるため微調整：\n\nフィンランドの成人移民教育空間を対象に、多地点民族誌を用いてその役割を検証した。教育制度は同化主義や人種的資本主義に規定され、低賃金労働への迅速な参入手段として機能する一方、学習の限定や分断を生じさせている。しかし、互恵性や抵抗の実践もみられ、経済的要請を超えて相互性や社会的帰属を育む教育インフラへの刷新が提言されている。（146字）",
     "summary_model": "gemini-3.5-flash-lite"
-  },
-  {
-    "title": "Divergent cities/regions: plea for a comparative urban-regional research agenda",
-    "journal": "ZFW – Advances in Economic Geography",
-    "url": "https://doi.org/10.1515/zfw-2026-0016",
-    "doi": "10.1515/zfw-2026-0016",
-    "authors": [
-      "Harald Bathelt",
-      "Howard Hao Wang"
-    ],
-    "published": "2026-08-18",
-    "volume": "70",
-    "issue": "3-4",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-11-29T02:45:01+00:00",
-    "issue_published": "2026-09-25",
-    "journal_id": "zfw",
-    "id": "doi:10.1515/zfw-2026-0016",
-    "latest_issue": true
   },
   {
     "title": "Tracking pathways towards a bioeconomy: a sequence analysis of regional patent portfolios",
@@ -4867,7 +5031,7 @@
     "issue_published": "2026-09-25",
     "journal_id": "zfw",
     "id": "doi:10.1515/zfw-2026-0011",
-    "latest_issue": true,
+    "latest_issue": false,
     "summary_ja": "米国の中小規模の平均的所得を持つ4つの都市圏を対象に、質的ケーススタディを実施した。1993年時点で類似した所得水準や構造を持ちながら異なる成長を遂げた2つの隣接地域ペアを比較し、構造的・制度的条件の差異を検証した。その結果、地域的な制度的文脈と主要アクターの戦略的選択が、経済成長の軌道を形作る上で決定的な役割を果たしていることが示された。（148字）",
     "summary_model": "gemini-3.5-flash-lite"
   },
@@ -12926,31 +13090,6 @@
     "abstract_checked_at": "2026-10-28"
   },
   {
-    "title": "Flood risk information, housing markets, and spatial inequality",
-    "journal": "Journal of Economic Geography",
-    "url": "https://doi.org/10.1093/jeg/lbag064",
-    "doi": "10.1093/jeg/lbag064",
-    "authors": [
-      "Allan Beltran",
-      "Karlygash Kuralbayeva",
-      "Eileen Tipoe"
-    ],
-    "published": "2026-09-12",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "journal-economic-geography",
-    "id": "doi:10.1093/jeg/lbag064",
-    "latest_issue": false,
-    "summary_ja": "2010年から2018年のイングランドを対象に、直接被害を受けない近隣の洪水に対する住宅市場の反応と、地域の経済的剥奪度の違いによる影響を検証した。すべての地域で売り出し期間が長引く一方、価格への影響は異なり、剥奪度の高い地域では価格が下落したのに対し、低い地域ではおおむね安定していた。短期的なリスク情報割引は、剥奪度の高い地域で約3.8%、低い地域で約1.2%であった。（149文字）",
-    "summary_model": "gemini-3.5-flash-lite"
-  },
-  {
     "title": "Ontario and Mexico in North America's Automotive Production Network: A Subnational Test of Stratified Regional Integration",
     "journal": "Growth and Change",
     "url": "https://doi.org/10.1111/grow.70156",
@@ -12974,35 +13113,6 @@
     "latest_issue": true,
     "summary_ja": "オンタリオ州の自動車生産がメキシコの製造業ショックにどう影響されるかを検証するため、カナダ10州と米国12州のパネルデータを用い、グレンジャー因果性検定等を実施した。結果、メキシコのショックは米国を介さずオンタリオ州を直接予測することが示された。この結果は、メキシコを上流としオンタリオと米中西部を下流とする三角関係のネットワークを示唆している。（149文字）",
     "summary_model": "gemini-3.5-flash-lite"
-  },
-  {
-    "title": "An urban roller coaster? Shifting geographies of global urban connectivity, 2000–2024",
-    "journal": "ZFW – Advances in Economic Geography",
-    "url": "https://doi.org/10.1515/zfw-2025-0066",
-    "doi": "10.1515/zfw-2025-0066",
-    "authors": [
-      "Xueqing Liu",
-      "Ben Derudder",
-      "Xiang Feng",
-      "Fan Zhang",
-      "Jiayi Lu",
-      "Wei Shen",
-      "Peter J. Taylor",
-      "Michael Hoyler"
-    ],
-    "published": "2026-09-03",
-    "volume": "70",
-    "issue": "3-4",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "zfw",
-    "id": "doi:10.1515/zfw-2025-0066",
-    "latest_issue": true,
-    "issue_published": "2026-09-25"
   },
   {
     "title": "Spatiotemporal Evolution and Nonlinear Associations of Digital Enterprise Agglomeration in China: An XGBoost‐SHAP Approach",
