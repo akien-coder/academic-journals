@@ -1,5 +1,31 @@
 [
   {
+    "title": "Austerity and sexual violence: insights from England and Wales",
+    "journal": "Journal of Economic Geography",
+    "url": "https://doi.org/10.1093/jeg/lbag088",
+    "doi": "10.1093/jeg/lbag088",
+    "authors": [
+      "María Camila Jiménez Amaya",
+      "Daria Denti",
+      "Alessandra Faggian"
+    ],
+    "published": "2026-12-12",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-13T09:22:54+00:00",
+    "issue_published": "",
+    "journal_id": "journal-economic-geography",
+    "id": "doi:10.1093/jeg/lbag088",
+    "latest_issue": false,
+    "summary_ja": "イングランドとウェールズを対象に、緊縮財政による福祉削減と性暴力の関係を調査した。政府の支出データから独自に作成した指標を用い、二重差分法等で分析を行った。その結果、福祉削減への曝露増加は性暴力の通報増加をもたらしたが、暴力の発生率自体の増加ではなく、被害者の支援要請行動の変化を反映していることが示された。",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
     "title": "Embedding heterodox development models into mainstream economic policymaking",
     "journal": "Cambridge Journal of Regions, Economy and Society",
     "url": "https://doi.org/10.1093/cjres/rsag050",
