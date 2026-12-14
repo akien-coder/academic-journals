@@ -1,5 +1,52 @@
 [
   {
+    "title": "Cultural economy competitiveness index: case of EU11",
+    "journal": "European Planning Studies",
+    "url": "https://doi.org/10.1080/09654313.2026.2775114",
+    "doi": "10.1080/09654313.2026.2775114",
+    "authors": [
+      "Kristina Astike",
+      "Viktorija Skvarciany"
+    ],
+    "published": "2026-12-13",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-14T09:46:49+00:00",
+    "issue_published": "",
+    "journal_id": "european-planning",
+    "id": "doi:10.1080/09654313.2026.2775114",
+    "latest_issue": false,
+    "abstract_checked_at": "2026-12-14"
+  },
+  {
+    "title": "Resisting racial capitalism: Platforms, private hire drivers and class struggle in the gig-economy",
+    "journal": "Environment and Planning A: Economy and Space",
+    "url": "https://doi.org/10.1177/0308518x261503814",
+    "doi": "10.1177/0308518x261503814",
+    "authors": [
+      "Joe Kearsey",
+      "Nick Clare"
+    ],
+    "published": "2026-12-13",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-14T09:46:49+00:00",
+    "issue_published": "",
+    "journal_id": "environment-planning-a",
+    "id": "doi:10.1177/0308518x261503814",
+    "latest_issue": false
+  },
+  {
     "title": "Austerity and sexual violence: insights from England and Wales",
     "journal": "Journal of Economic Geography",
     "url": "https://doi.org/10.1093/jeg/lbag088",
@@ -13067,53 +13114,6 @@
     "latest_issue": true,
     "abstract_checked_at": "2026-10-28",
     "issue_published": "2026-11-26"
-  },
-  {
-    "title": "Changing spatial patterns of the service industry in Germany: evidence on functional differentiation in the urban system",
-    "journal": "ZFW – Advances in Economic Geography",
-    "url": "https://doi.org/10.1515/zfw-2025-0084",
-    "doi": "10.1515/zfw-2025-0084",
-    "authors": [
-      "Madeleine Wagner",
-      "Anna Growe",
-      "Lukas Häfner"
-    ],
-    "published": "2026-09-14",
-    "volume": "70",
-    "issue": "1-2",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "zfw",
-    "id": "doi:10.1515/zfw-2025-0084",
-    "issue_published": "2026-09-25",
-    "latest_issue": false,
-    "summary_ja": "本研究は、2012年から2025年にかけてドイツの48の大都市圏におけるサービス業の雇用動向を分析し、都市圏全体での空間的発展パターンと機能的次元を検証した。連邦雇用庁の雇用データと主成分分析を用いた結果、知識集約型ビジネスサービスが都市圏中心部から郊外へ拡大していることや、伝統的な分類を超えた5つの機能的次元が明らかになった。（147字）",
-    "summary_model": "gemini-3.5-flash-lite"
-  },
-  {
-    "title": "Frontmatter",
-    "journal": "ZFW – Advances in Economic Geography",
-    "url": "https://doi.org/10.1515/zfw-2026-frontmatter1-2",
-    "doi": "10.1515/zfw-2026-frontmatter1-2",
-    "authors": [],
-    "published": "2026-09-14",
-    "volume": "70",
-    "issue": "1-2",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "zfw",
-    "id": "doi:10.1515/zfw-2026-frontmatter1-2",
-    "issue_published": "2026-09-25",
-    "latest_issue": false,
-    "abstract_checked_at": "2026-10-28"
   },
   {
     "title": "Ontario and Mexico in North America's Automotive Production Network: A Subnational Test of Stratified Regional Integration",
