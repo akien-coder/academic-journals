@@ -1,5 +1,125 @@
 [
   {
+    "title": "This must be the place: negotiating sustainability through land allocation competitions in Swedish municipalities",
+    "journal": "European Planning Studies",
+    "url": "https://doi.org/10.1080/09654313.2026.2773661",
+    "doi": "10.1080/09654313.2026.2773661",
+    "authors": [
+      "Johan Niskanen",
+      "Dick Magnusson"
+    ],
+    "published": "2026-12-15",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-15T15:52:34+00:00",
+    "issue_published": "",
+    "journal_id": "european-planning",
+    "id": "doi:10.1080/09654313.2026.2773661",
+    "latest_issue": false,
+    "abstract_checked_at": "2026-12-16"
+  },
+  {
+    "title": "Mission-oriented industrial policy for regional development: the potential for industrial coworking spaces?",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2026.2744216",
+    "doi": "10.1080/00343404.2026.2744216",
+    "authors": [
+      "Jack Laurie Harris"
+    ],
+    "published": "2026-12-14",
+    "volume": "60",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-15T15:52:34+00:00",
+    "issue_published": "2026-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2026.2744216",
+    "latest_issue": false
+  },
+  {
+    "title": "How policymakers navigate the interplay between directionality and subsidiarity in mission-oriented innovation policy",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2026.2754150",
+    "doi": "10.1080/00343404.2026.2754150",
+    "authors": [
+      "Christina Dienhart",
+      "Elisa Villani",
+      "David Antons",
+      "Bastian Kindermann",
+      "Torsten-Oliver Salge"
+    ],
+    "published": "2026-12-14",
+    "volume": "60",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-15T15:52:34+00:00",
+    "issue_published": "2026-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2026.2754150",
+    "latest_issue": false
+  },
+  {
+    "title": "Strategic autonomy not for me: the structural misalignment between the EU’s territorial cohesion and economic sovereignty objectives",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2026.2758144",
+    "doi": "10.1080/00343404.2026.2758144",
+    "authors": [
+      "Vassilis Monastiriotis",
+      "Tea Gamtkitsulashvili"
+    ],
+    "published": "2026-12-14",
+    "volume": "60",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-15T15:52:34+00:00",
+    "issue_published": "2026-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2026.2758144",
+    "latest_issue": false
+  },
+  {
+    "title": "Platformed into debt: critical perspectives on the economic geographies of FinTech, work, and social reproduction",
+    "journal": "Journal of Economic Geography",
+    "url": "https://doi.org/10.1093/jeg/lbag089",
+    "doi": "10.1093/jeg/lbag089",
+    "authors": [
+      "Vincent Guermond",
+      "Sofia Negri"
+    ],
+    "published": "2026-12-14",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-15T15:52:34+00:00",
+    "issue_published": "",
+    "journal_id": "journal-economic-geography",
+    "id": "doi:10.1093/jeg/lbag089",
+    "latest_issue": false,
+    "summary_ja": "本論文は、ギグエコノミーを視点に、インド、ケニア、英国の事例を用いて、労働者がデジタル統合型金融の対象となる実態を検討する。収入の変動性や伝統的金融からの排除、労働プラットフォームへの経済的依存を背景に、労働者が金融商品に組み込まれる現状を示す。さらに、その社会的影響や抵抗戦略を地理的文脈から探る経済地理学の研究課題を提案する。",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
     "title": "Cultural economy competitiveness index: case of EU11",
     "journal": "European Planning Studies",
     "url": "https://doi.org/10.1080/09654313.2026.2775114",
@@ -44,7 +164,9 @@
     "issue_published": "",
     "journal_id": "environment-planning-a",
     "id": "doi:10.1177/0308518x261503814",
-    "latest_issue": false
+    "latest_issue": false,
+    "summary_ja": "ギグエコノミーにおける人種化 された労働者の搾取と人種差別に焦点を当て、ロンドンのプラットフォーム型ハイヤー運転手の事例研究から、人種化が労働者階級を構造化し階級闘争に影響を与える過程を明らかにする。その上で、プラットフォーム労働者の組織化における反人種差別闘争の不可欠な役割を特定し、労働者階級の抵抗が人種的資本主義の輪郭を形作る様子を浮き彫りにする。（144文字）",
+    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "title": "Austerity and sexual violence: insights from England and Wales",
@@ -12867,82 +12989,6 @@
     "issue_published": "2026-12"
   },
   {
-    "title": "Silent deindustrialisation: a qualitative account of regional industrial decline in Gongju, South Korea",
-    "journal": "Regional Studies",
-    "url": "https://doi.org/10.1080/00343404.2026.2723299",
-    "doi": "10.1080/00343404.2026.2723299",
-    "authors": [
-      "Dongsuk Huh",
-      "Byung Taek Choi"
-    ],
-    "published": "2026-09-16",
-    "volume": "60",
-    "issue": "1",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "regional-studies",
-    "id": "doi:10.1080/00343404.2026.2723299",
-    "issue_published": "2026-12-31",
-    "latest_issue": false,
-    "abstract_checked_at": "2026-10-28"
-  },
-  {
-    "title": "Business families and rural social entrepreneurship: an institutional logics perspective",
-    "journal": "Regional Studies",
-    "url": "https://doi.org/10.1080/00343404.2026.2721338",
-    "doi": "10.1080/00343404.2026.2721338",
-    "authors": [
-      "Michael Christofi",
-      "Elias Hadjielias",
-      "Nadia Zahoor",
-      "Shlomo Tarba"
-    ],
-    "published": "2026-09-16",
-    "volume": "60",
-    "issue": "1",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "regional-studies",
-    "id": "doi:10.1080/00343404.2026.2721338",
-    "issue_published": "2026-12-31",
-    "latest_issue": false,
-    "abstract_checked_at": "2026-10-28"
-  },
-  {
-    "title": "The geographical and entrepreneurial outcomes of borrower discouragement",
-    "journal": "Regional Studies",
-    "url": "https://doi.org/10.1080/00343404.2026.2723293",
-    "doi": "10.1080/00343404.2026.2723293",
-    "authors": [
-      "Marc Cowling",
-      "Ross Brown",
-      "Weixi Liu",
-      "Huan Yang"
-    ],
-    "published": "2026-09-16",
-    "volume": "60",
-    "issue": "1",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "regional-studies",
-    "id": "doi:10.1080/00343404.2026.2723293",
-    "issue_published": "2026-12-31",
-    "latest_issue": false,
-    "abstract_checked_at": "2026-10-28"
-  },
-  {
     "title": "Analysing the Valencian DANA through interregional trade linkages",
     "journal": "Cambridge Journal of Regions, Economy and Society",
     "url": "https://doi.org/10.1093/cjres/rsag030",
@@ -12968,104 +13014,6 @@
     "latest_issue": true,
     "summary_ja": "バレンシア州で甚大な被害をもたらした2024年10月の洪水について、地域間・産業間モデルと独自の貿易・観光データを用い、スペイン全域および欧州への経済的影響を評価した。その結果、スペイン全体の付加価値はベースラインシナリオで0.13%減少、バレンシア州では0.92%減少すると推計され、シナリオにより変動することを示した。（149字）",
     "summary_model": "gemini-3.5-flash-lite"
-  },
-  {
-    "title": "The role of regional and local good life indicator initiatives in shaping regional futures for sustainability",
-    "journal": "Cambridge Journal of Regions, Economy and Society",
-    "url": "https://doi.org/10.1093/cjres/rsag033",
-    "doi": "10.1093/cjres/rsag033",
-    "authors": [
-      "Fiona Ottaviani",
-      "Hélène L’Huillier",
-      "Fanny Argoud"
-    ],
-    "published": "2026-09-16",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "cambridge-regions",
-    "id": "doi:10.1093/cjres/rsag033",
-    "latest_issue": false,
-    "summary_ja": "本研究は、地域における「良い生活」指標の取り組みに着目し、社会的・生態的持続可能性の将来ビジョンをいかに形作るかを検討した。欧州の12事例に関する文書調査、インタビュー、フォーカスグループによる比較分析から、成長や衰退を超え、「良い生活」と「足るを知ること（サフィシェンシー）」を結びつけ、既存の社会生態的関係の再評価に基づく地域の持続可能な未来への移行経路を示した。（162字）\n\n※指定文字数（100〜150字）に収まるよう調整した修正版：\n\n本研究は、地域における「良い生活」指標の取り組みに着目し、持続可能性の将来ビジョンをいかに形作るかを検討した。欧州の12事例に関する文書調査、インタビュー等の比較分析から、成長や衰退を超え、「良い生活」と足るを知ることを結びつけ、既存の社会生態的関係の再評価に基づく地域の持続可能な未来への移行経路を示した。（145字）",
-    "summary_model": "gemini-3.5-flash-lite"
-  },
-  {
-    "title": "Performing economic imaginaries of regional transformation: an ethnography of stakeholder events on structural change in Lusatia",
-    "journal": "Cambridge Journal of Regions, Economy and Society",
-    "url": "https://doi.org/10.1093/cjres/rsag036",
-    "doi": "10.1093/cjres/rsag036",
-    "authors": [
-      "Tim Rottleb",
-      "Johannes Staemmler"
-    ],
-    "published": "2026-09-16",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "cambridge-regions",
-    "id": "doi:10.1093/cjres/rsag036",
-    "latest_issue": false,
-    "summary_ja": "ドイツ・ルサチア地方の脱石炭に伴う地域変革において、緑の知識基盤経済という構想がどのように地域発展を方向づけるかを、利害関係者イベント等の民族誌調査を通じて検証した。この経済的想像の演出・定着プロセスが、政治経済的な権力闘争を過小評価しつつ、特定の未来像を正当化して代替案を抑圧するヘゲモニープロジェクトを形成することを明らかにした。（149字）",
-    "summary_model": "gemini-3.5-flash-lite"
-  },
-  {
-    "title": "Reconceptualizing well-being: from possession to uncaptured values",
-    "journal": "European Planning Studies",
-    "url": "https://doi.org/10.1080/09654313.2026.2729518",
-    "doi": "10.1080/09654313.2026.2729518",
-    "authors": [
-      "Giuseppe Calignano",
-      "Giulia Urso",
-      "Suyash Jolly"
-    ],
-    "published": "2026-09-15",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "european-planning",
-    "id": "doi:10.1080/09654313.2026.2729518",
-    "latest_issue": false,
-    "abstract_checked_at": "2026-10-28"
-  },
-  {
-    "title": "The contested nature of public value capture for capping the ring road in Antwerp, Belgium",
-    "journal": "European Planning Studies",
-    "url": "https://doi.org/10.1080/09654313.2026.2729521",
-    "doi": "10.1080/09654313.2026.2729521",
-    "authors": [
-      "Axelle Vincent",
-      "Chris Den Heijer",
-      "Tine Compernolle",
-      "Tom Coppens"
-    ],
-    "published": "2026-09-15",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "european-planning",
-    "id": "doi:10.1080/09654313.2026.2729521",
-    "latest_issue": false,
-    "abstract_checked_at": "2026-10-28"
   },
   {
     "title": "Same, Same, but Different: Geographical Labor Mobility of Older Workers in Sweden",
