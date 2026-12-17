@@ -1,5 +1,29 @@
 [
   {
+    "title": "The finance-energy-carbon trading nexus: from physical to financial assets",
+    "journal": "Socio-Economic Review",
+    "url": "https://doi.org/10.1093/ser/mwag083",
+    "doi": "10.1093/ser/mwag083",
+    "authors": [
+      "Christine Trampusch"
+    ],
+    "published": "2026-12-16",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-17T01:59:28+00:00",
+    "issue_published": "",
+    "journal_id": "socio-economic-review",
+    "id": "doi:10.1093/ser/mwag083",
+    "latest_issue": false,
+    "summary_ja": "本研究は市場社会学的視点からドイツを対象に、エネルギーセクターの自由化と排出量取引の台頭を分析し、金融・エネルギー・炭素取引の連関の出現を明らかにした。その結果、専門知識を持つ主体がインフラや商品を通じて、電力市場への金融取引導入と排出量市場の創出を主導したこと、また排出量取引が内生的な変化プロセスを経て発展したことが示された。（147字）",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
     "title": "Artificial intelligence, cognitive complexity and organizational- and system-level agency in regional intermediary organizations",
     "journal": "European Planning Studies",
     "url": "https://doi.org/10.1080/09654313.2026.2776169",
@@ -2896,18 +2920,18 @@
       "Jóhanna Gísladóttir"
     ],
     "published": "2026-11-19",
-    "volume": "",
-    "issue": "",
+    "volume": "204",
+    "issue": "2",
     "kind": "article",
     "sources": [
       "Crossref"
     ],
     "tags": [],
     "first_seen": "2026-12-04T10:53:00+00:00",
-    "issue_published": "",
+    "issue_published": "2026-12-16",
     "journal_id": "fennia",
     "id": "doi:10.11143/fennia.187257",
-    "latest_issue": false,
+    "latest_issue": true,
     "summary_ja": "アイスランド・グリンダヴィークの避難と部分移転を対象に、危機対応の経緯と公式費用等に基づくコスト試算を組み合わせ、ガバナンスの課題を考察した。その結果、事後的な移転は社会的・政治的に可能である一方、巨額の費用を要し、公平性や前例、将来の補償に関する課題が残ることが示された。（140文字）",
     "summary_model": "gemini-3.5-flash-lite"
   },
@@ -7448,255 +7472,6 @@
     "latest_issue": true
   },
   {
-    "title": "Lectio praecursoria: Fire, peat, and power: governing socio-environmental change in Indonesia’s oil palm frontier",
-    "journal": "Fennia – International Journal of Geography",
-    "url": "https://doi.org/10.11143/fennia.181641",
-    "doi": "10.11143/fennia.181641",
-    "authors": [
-      "Rijal Ramdani"
-    ],
-    "published": "2026-06-16",
-    "volume": "204",
-    "issue": "1",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-28T14:37:36+00:00",
-    "issue_published": "2026-06-16",
-    "journal_id": "fennia",
-    "id": "doi:10.11143/fennia.181641",
-    "latest_issue": true
-  },
-  {
-    "title": "Pursuing just landscapes: Review of Michael Jones, Amy Strecker, Gunhild Setten &amp; Don Mitchell’s (eds.) Landscape, Law and Justice—20 Years",
-    "journal": "Fennia – International Journal of Geography",
-    "url": "https://doi.org/10.11143/fennia.163496",
-    "doi": "10.11143/fennia.163496",
-    "authors": [
-      "Stephen Przybylinski"
-    ],
-    "published": "2026-06-16",
-    "volume": "204",
-    "issue": "1",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-28T14:37:36+00:00",
-    "issue_published": "2026-06-16",
-    "journal_id": "fennia",
-    "id": "doi:10.11143/fennia.163496",
-    "latest_issue": true
-  },
-  {
-    "title": "Mobile ideas of economic science: the coming of Keynes’s general theory to Finland",
-    "journal": "Fennia – International Journal of Geography",
-    "url": "https://doi.org/10.11143/fennia.163680",
-    "doi": "10.11143/fennia.163680",
-    "authors": [
-      "Jussi Anton Johannes Ahokas"
-    ],
-    "published": "2026-06-16",
-    "volume": "204",
-    "issue": "1",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-28T14:37:36+00:00",
-    "issue_published": "2026-06-16",
-    "journal_id": "fennia",
-    "id": "doi:10.11143/fennia.163680",
-    "latest_issue": true
-  },
-  {
-    "title": "The importance of spatial attachments among older adults — commentary to Landby and Godtman Kling",
-    "journal": "Fennia – International Journal of Geography",
-    "url": "https://doi.org/10.11143/fennia.179456",
-    "doi": "10.11143/fennia.179456",
-    "authors": [
-      "Ella Mustakangas",
-      "Antti Wallin"
-    ],
-    "published": "2026-06-16",
-    "volume": "204",
-    "issue": "1",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-28T14:37:36+00:00",
-    "issue_published": "2026-06-16",
-    "journal_id": "fennia",
-    "id": "doi:10.11143/fennia.179456",
-    "latest_issue": true
-  },
-  {
-    "title": "The limits to psychoanalysis: a response to Hannah, Philo, Secor, and Swyngedouw",
-    "journal": "Fennia – International Journal of Geography",
-    "url": "https://doi.org/10.11143/fennia.181158",
-    "doi": "10.11143/fennia.181158",
-    "authors": [
-      "Erik Hansson"
-    ],
-    "published": "2026-06-16",
-    "volume": "204",
-    "issue": "1",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-28T14:37:36+00:00",
-    "issue_published": "2026-06-16",
-    "journal_id": "fennia",
-    "id": "doi:10.11143/fennia.181158",
-    "latest_issue": true
-  },
-  {
-    "title": "From psychoanalysis to the psychoanalytical act: Review of Erik Hansson’s The Begging Question: Sweden’s Social Responses to the Roma Destitute",
-    "journal": "Fennia – International Journal of Geography",
-    "url": "https://doi.org/10.11143/fennia.177199",
-    "doi": "10.11143/fennia.177199",
-    "authors": [
-      "Erik Swyngedouw"
-    ],
-    "published": "2026-06-16",
-    "volume": "204",
-    "issue": "1",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-28T14:37:36+00:00",
-    "issue_published": "2026-06-16",
-    "journal_id": "fennia",
-    "id": "doi:10.11143/fennia.177199",
-    "latest_issue": true
-  },
-  {
-    "title": "Beforemaths: an agenda for research on wars to come",
-    "journal": "Fennia – International Journal of Geography",
-    "url": "https://doi.org/10.11143/fennia.185565",
-    "doi": "10.11143/fennia.185565",
-    "authors": [
-      "Mark Griffiths",
-      "Kali Rubaii",
-      "Kirsi Pauliina Kallio",
-      "James Riding"
-    ],
-    "published": "2026-06-16",
-    "volume": "204",
-    "issue": "1",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-28T14:37:36+00:00",
-    "issue_published": "2026-06-16",
-    "journal_id": "fennia",
-    "id": "doi:10.11143/fennia.185565",
-    "latest_issue": true
-  },
-  {
-    "title": "The pet transition: towards a new regime of anthropozoological relations",
-    "journal": "Fennia – International Journal of Geography",
-    "url": "https://doi.org/10.11143/fennia.163028",
-    "doi": "10.11143/fennia.163028",
-    "authors": [
-      "Jean Estebanez",
-      "Alice Franck",
-      "Jean Gardin",
-      "Sophie Moreau"
-    ],
-    "published": "2026-06-16",
-    "volume": "204",
-    "issue": "1",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-28T14:37:36+00:00",
-    "issue_published": "2026-06-16",
-    "journal_id": "fennia",
-    "id": "doi:10.11143/fennia.163028",
-    "latest_issue": true
-  },
-  {
-    "title": "‘A beggar’s banquet of unsavoury things’: Review of Erik Hansson’s The Begging Question: Sweden’s Social Response to the Roma Destitute",
-    "journal": "Fennia – International Journal of Geography",
-    "url": "https://doi.org/10.11143/fennia.180975",
-    "doi": "10.11143/fennia.180975",
-    "authors": [
-      "Chris Philo"
-    ],
-    "published": "2026-06-16",
-    "volume": "204",
-    "issue": "1",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-28T14:37:36+00:00",
-    "issue_published": "2026-06-16",
-    "journal_id": "fennia",
-    "id": "doi:10.11143/fennia.180975",
-    "latest_issue": true
-  },
-  {
-    "title": "Explorations on a topological map of hegemony: Review of Erik Hansson’s The Begging Question: Sweden’s Social Responses to the Roma Destitute",
-    "journal": "Fennia – International Journal of Geography",
-    "url": "https://doi.org/10.11143/fennia.164319",
-    "doi": "10.11143/fennia.164319",
-    "authors": [
-      "Anna Secor"
-    ],
-    "published": "2026-06-16",
-    "volume": "204",
-    "issue": "1",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-28T14:37:36+00:00",
-    "issue_published": "2026-06-16",
-    "journal_id": "fennia",
-    "id": "doi:10.11143/fennia.164319",
-    "latest_issue": true
-  },
-  {
-    "title": "Framing planetary geographies: a geographical reading of Sagan's Pale Blue Dot",
-    "journal": "Fennia – International Journal of Geography",
-    "url": "https://doi.org/10.11143/fennia.179300",
-    "doi": "10.11143/fennia.179300",
-    "authors": [
-      "Per Göransson"
-    ],
-    "published": "2026-06-16",
-    "volume": "204",
-    "issue": "1",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-28T14:37:36+00:00",
-    "issue_published": "2026-06-16",
-    "journal_id": "fennia",
-    "id": "doi:10.11143/fennia.179300",
-    "latest_issue": true
-  },
-  {
     "title": "Green with anger: polarised environmental mobilisation and the knowledge economy",
     "journal": "Cambridge Journal of Regions, Economy and Society",
     "url": "https://doi.org/10.1093/cjres/rsag009",
@@ -12073,8 +11848,8 @@
       "Camilla Eriksson"
     ],
     "published": "2026-09-29",
-    "volume": "",
-    "issue": "",
+    "volume": "204",
+    "issue": "2",
     "kind": "article",
     "sources": [
       "Crossref"
@@ -12083,9 +11858,10 @@
     "first_seen": "2026-10-27T13:36:19+00:00",
     "journal_id": "fennia",
     "id": "doi:10.11143/fennia.163347",
-    "latest_issue": false,
+    "latest_issue": true,
     "summary_ja": "本研究は、持続的生計アプローチ（SLF）をグローバル・ノースの文脈であるスウェーデンの農村世帯に適用し、その有効性と課題を検証した。3地域の農家への詳細なインタビュー調査に基づき分析を行った結果、農家視点の理解や政策との乖離把握にSLFが有用であること、またスウェーデンの状況に合わせてフレームワークを修正・拡張する必要があることが示された。（147字）",
-    "summary_model": "gemini-3.5-flash-lite"
+    "summary_model": "gemini-3.5-flash-lite",
+    "issue_published": "2026-12-16"
   },
   {
     "title": "Mapping Religious Racism: Territorial Exclusion of Afro-Brazilian Religions in Natal, Brazil",
@@ -12097,8 +11873,8 @@
       "Karine Sanches"
     ],
     "published": "2026-09-29",
-    "volume": "",
-    "issue": "",
+    "volume": "204",
+    "issue": "2",
     "kind": "article",
     "sources": [
       "Crossref"
@@ -12107,9 +11883,10 @@
     "first_seen": "2026-10-27T13:36:19+00:00",
     "journal_id": "fennia",
     "id": "doi:10.11143/fennia.181058",
-    "latest_issue": false,
+    "latest_issue": true,
     "summary_ja": "ブラジルのナタル都市圏におけるアフロ・ブラジル系宗教の空間分布を、121の礼拝所のジオコーディングや国勢調査データ等を用いて調査した。空間分析の結果、テレイロは低所得かつ黒人や混血の多い周縁部に集中し、経済的価値の高い中心部では限定的であることが判明した。このことは、宗教的空間の立地が社会空間的不平等のダイナミクスと深く関連していることを示している。（150字）",
-    "summary_model": "gemini-3.5-flash-lite"
+    "summary_model": "gemini-3.5-flash-lite",
+    "issue_published": "2026-12-16"
   },
   {
     "title": "Natural disasters and the two dimensions of redistributive demands: evidence from a major earthquake",
@@ -13008,33 +12785,6 @@
     "latest_issue": true,
     "abstract_checked_at": "2026-10-28",
     "issue_published": "2026-07-04"
-  },
-  {
-    "title": "Refining Transit‐Oriented Development Assessment: Ecological Conditions as a Critical Supplement",
-    "journal": "Tijdschrift voor Economische en Sociale Geografie",
-    "url": "https://doi.org/10.1111/tesg.70108",
-    "doi": "10.1111/tesg.70108",
-    "authors": [
-      "Lingwei Zheng",
-      "Mei‐Po Kwan",
-      "Ru Yuan",
-      "Ziyue Feng"
-    ],
-    "published": "2026-09-17",
-    "volume": "117",
-    "issue": "5",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "tesg",
-    "id": "doi:10.1111/tesg.70108",
-    "latest_issue": false,
-    "summary_ja": "香港の92駅周辺を対象に、従来のTOD評価指標に多次元の生態学的要素を統合した「NPDE診断」を開発し分析した。4つの駅プロファイルは交通や歩行者設計等の異なる組み合わせを示し、生態系は中心部から離れるほど改善する一方、交通網で重要な駅ほど生態スコアが低い傾向が明らかになった。（147字）",
-    "summary_model": "gemini-3.5-flash-lite",
-    "issue_published": "2026-12"
   },
   {
     "title": "Analysing the Valencian DANA through interregional trade linkages",
