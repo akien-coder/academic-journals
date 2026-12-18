@@ -1,5 +1,324 @@
 [
   {
+    "title": "AI in service of sustainable academic publishing",
+    "journal": "Fennia – International Journal of Geography",
+    "url": "https://doi.org/10.11143/fennia.196164",
+    "doi": "10.11143/fennia.196164",
+    "authors": [
+      "Kirsi Pauliina Kallio",
+      "Henrik Nielsen",
+      "Marianne Blidon",
+      "Jouni Häkli",
+      "James Riding"
+    ],
+    "published": "2026-12-16",
+    "volume": "204",
+    "issue": "2",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-18T01:06:10+00:00",
+    "issue_published": "2026-12-16",
+    "journal_id": "fennia",
+    "id": "doi:10.11143/fennia.196164",
+    "latest_issue": true,
+    "summary_ja": "学術雑誌『Fennia』の編集方針として、AIが学術出版や知識生産に及ぼす影響を検討した。AIは言語の壁を越えた知識の民主化に貢献する一方で、思考からの執筆の乖離や検証の自動化などの懸念もある。このため同誌は、AI利用に関する原則を導入し、コミュニティの継続的な省察に基づいた実践の発展を提案している。（141字）",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "title": "On Social Change and Ecological Necessity: The Ecological Political Economy of Green Transition Attempts in the European Union",
+    "journal": "Fennia – International Journal of Geography",
+    "url": "https://doi.org/10.11143/fennia.189339",
+    "doi": "10.11143/fennia.189339",
+    "authors": [
+      "Rubén Vezzoni"
+    ],
+    "published": "2026-12-16",
+    "volume": "204",
+    "issue": "2",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-18T01:06:10+00:00",
+    "issue_published": "2026-12-16",
+    "journal_id": "fennia",
+    "id": "doi:10.11143/fennia.189339",
+    "latest_issue": true,
+    "summary_ja": "本研究は、EUのグリーン成長戦略の論理と影響を生態学的政治経済学の視点から調査するため、31件の専門家インタビューや文書等を用いて分析した。その結果、資本蓄積を追求する世界経済において、EUのエネルギー転換は既存の抽出型産業を置換せず補完しており、資源消費の削減や脱炭素よりも成長と安全保障を優先する偏った移行戦略になっていることが示された。（149字）",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "title": "Place and densification: an ontology of reversibility in phenomenological geography",
+    "journal": "Fennia – International Journal of Geography",
+    "url": "https://doi.org/10.11143/fennia.188696",
+    "doi": "10.11143/fennia.188696",
+    "authors": [
+      "Leandro Buzzo Mourão Guimarães"
+    ],
+    "published": "2026-12-16",
+    "volume": "204",
+    "issue": "2",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-18T01:06:10+00:00",
+    "issue_published": "2026-12-16",
+    "journal_id": "fennia",
+    "id": "doi:10.11143/fennia.188696",
+    "latest_issue": true,
+    "summary_ja": "本論文は、メルロ＝ポンティの後期存在論における可逆性を手掛かりに、場所の構成原理として「高密度化（densification）」の概念を提案する。現代の場所理論と批判的現象学を読み解きながら、その動態を厚み化、制度化、希薄化、再高密度化の4つの運動として記述・検証する。そして、この概念が空間的密度の不均等な生産や権力の働きを記述する語彙を批判的現象学にもたらすと結論づける。（150字）",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "title": "Accessibility and its many dimensions: why geographical accessibility should be named explicitly",
+    "journal": "Fennia – International Journal of Geography",
+    "url": "https://doi.org/10.11143/fennia.188670",
+    "doi": "10.11143/fennia.188670",
+    "authors": [
+      "Petteri Muukkonen"
+    ],
+    "published": "2026-12-16",
+    "volume": "204",
+    "issue": "2",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-18T01:06:10+00:00",
+    "issue_published": "2026-12-16",
+    "journal_id": "fennia",
+    "id": "doi:10.11143/fennia.188670",
+    "latest_issue": true,
+    "summary_ja": "地理学や交通研究においてアクセシビリティが地理的側面の短縮形として使われがちな現状を検討し、社会的や時間的など10の側面を持つモデルを用いて地理的アクセシビリティを位置づけ直すレビュー。地理的測定は不可欠だがそれだけでは不十分であり、実際の利用を形作る多様な条件の明記が必要であると主張する。（146字）",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "title": "Borders as a guarantee of security? Culture, belonging, and the limits of territorial protection",
+    "journal": "Fennia – International Journal of Geography",
+    "url": "https://doi.org/10.11143/fennia.188665",
+    "doi": "10.11143/fennia.188665",
+    "authors": [
+      "Jussi P. Laine"
+    ],
+    "published": "2026-12-16",
+    "volume": "204",
+    "issue": "2",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-18T01:06:10+00:00",
+    "issue_published": "2026-12-16",
+    "journal_id": "fennia",
+    "id": "doi:10.11143/fennia.188665",
+    "latest_issue": true,
+    "summary_ja": "フィンランド・ロシア国境等を事例に、領域的境界管理が社会的安全保障を保証するかを文化的・空間的側面から考察した。その結果、境界政策は国家の可視化で安心感を生む一方、安全保障は信頼や帰属意識等の文化的条件にも依存するため、国境管理だけでは安全を保証できず、どのような社会を守るかが課題であると示した。（146字）",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "title": "The political production of imageability: Water, memory and uneven protection in Srinagar",
+    "journal": "Fennia – International Journal of Geography",
+    "url": "https://doi.org/10.11143/fennia.188613",
+    "doi": "10.11143/fennia.188613",
+    "authors": [
+      "Qazi Shadman Qureshi"
+    ],
+    "published": "2026-12-16",
+    "volume": "204",
+    "issue": "2",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-18T01:06:10+00:00",
+    "issue_published": "2026-12-16",
+    "journal_id": "fennia",
+    "id": "doi:10.11143/fennia.188613",
+    "latest_issue": true,
+    "summary_ja": "ケビン・リンチの都市の視認性概念を拡張し、カシミールのスリナガルを対象に、都市景観の維持が形と知覚だけでなく観光や政治、経済的関心によって決定されることを論じた。ダール湖周辺が保護される一方で周辺湿地が縮小し洪水リスクが増大した事例から、都市の視認性には知覚的側面と政治的側面があり、後者が何が保護され何が消えるかを形作っていると示す。（149字）",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "title": "On the geographicity of communities",
+    "journal": "Fennia – International Journal of Geography",
+    "url": "https://doi.org/10.11143/fennia.187096",
+    "doi": "10.11143/fennia.187096",
+    "authors": [
+      "Timothy Tambassi"
+    ],
+    "published": "2026-12-16",
+    "volume": "204",
+    "issue": "2",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-18T01:06:10+00:00",
+    "issue_published": "2026-12-16",
+    "journal_id": "fennia",
+    "id": "doi:10.11143/fennia.187096",
+    "latest_issue": true,
+    "summary_ja": "地理的オントロジーの構築には対象の地理性を区別する説明が不可欠である。王立地理学会雑誌の分析から、地理的実体は定義されず分類の不一致は異なる理解に起因することが判明した。コンセンサスの要求や無条件の受容では解決せず、分類基準や権限の明確化が必要であると論じている。（133文字）",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "title": "Reclaiming the commons at Ess-soo peat mine: (mis)leading questions for restoration",
+    "journal": "Fennia – International Journal of Geography",
+    "url": "https://doi.org/10.11143/fennia.186606",
+    "doi": "10.11143/fennia.186606",
+    "authors": [
+      "Kärg Kama",
+      "Roosa Rytkönen"
+    ],
+    "published": "2026-12-16",
+    "volume": "204",
+    "issue": "2",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-18T01:06:10+00:00",
+    "issue_published": "2026-12-16",
+    "journal_id": "fennia",
+    "id": "doi:10.11143/fennia.186606",
+    "latest_issue": true,
+    "summary_ja": "エストニアの泥炭採掘跡地における大規模な湿地再湿潤化実験「Ess-soo」を対象に、文書分析と民族誌的フィールドワークを用いて、修復科学の課題やコモンズの搾取アプローチへの懸念を検証した。その結果、復元実験が科学者や一般市民による多様な社会生態学的実験を通じてどのように拡散・増殖するのかという問題を提起している。（149字）",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "title": "Staying, leaving or returning? Gendered youth mobility in rural Europe",
+    "journal": "Fennia – International Journal of Geography",
+    "url": "https://doi.org/10.11143/fennia.186137",
+    "doi": "10.11143/fennia.186137",
+    "authors": [
+      "María Egea-Hernández",
+      "Aida Pinos-Navarrete",
+      "Juan Carlos Maroto-Martos"
+    ],
+    "published": "2026-12-16",
+    "volume": "204",
+    "issue": "2",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-18T01:06:10+00:00",
+    "issue_published": "2026-12-16",
+    "journal_id": "fennia",
+    "id": "doi:10.11143/fennia.186137",
+    "latest_issue": true,
+    "summary_ja": "本研究は、過去25年間の欧州の農村地域における若者の移動研究において、ジェンダーが どのように扱われてきたかを系統的文献レビューにより検証した。その結果、分析の焦点が、移動のジェンダー差の検証から、残留・流出・帰還の選択肢を形作る条件の理解へと移行していることが明らかになった。（137文字）",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "title": "Planetary Urbanism in Parallax: commentary to Yigit Turan",
+    "journal": "Fennia – International Journal of Geography",
+    "url": "https://doi.org/10.11143/fennia.185870",
+    "doi": "10.11143/fennia.185870",
+    "authors": [
+      "William Kutz"
+    ],
+    "published": "2026-12-16",
+    "volume": "204",
+    "issue": "2",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-18T01:06:10+00:00",
+    "issue_published": "2026-12-16",
+    "journal_id": "fennia",
+    "id": "doi:10.11143/fennia.185870",
+    "latest_issue": true,
+    "summary_ja": "本論文は、Yigit Turanの論文に対する論評として、Turanの計画論における認識論的色盲の概念とルフェーヴルのフランス計画論批判という2つの視点を相互に読み解く transcriticalな手法を用いる。そして、現代社会の都市化が孕む矛盾に対処する上での計画専門職の永続的な意義と限界を浮き彫りにし、計画言説の近視眼性に立ち向かいつつも、都市の生活体験を具体的に形作る計画機関の社会・空間的技法に注目し続ける必要性を主張する。（199字）",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "title": "‘Mandatory volunteering’ – Managing everyday security in northern European rural areas",
+    "journal": "Fennia – International Journal of Geography",
+    "url": "https://doi.org/10.11143/fennia.184887",
+    "doi": "10.11143/fennia.184887",
+    "authors": [
+      "Veera Juntunen"
+    ],
+    "published": "2026-12-16",
+    "volume": "204",
+    "issue": "2",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-18T01:06:10+00:00",
+    "issue_published": "2026-12-16",
+    "journal_id": "fennia",
+    "id": "doi:10.11143/fennia.184887",
+    "latest_issue": true
+  },
+  {
+    "title": "Border between North and South of Europe: A view based on cognitive mapping and corpus analysis",
+    "journal": "Fennia – International Journal of Geography",
+    "url": "https://doi.org/10.11143/fennia.180202",
+    "doi": "10.11143/fennia.180202",
+    "authors": [
+      "Aleš Nováček",
+      "Jan Bláha",
+      "Martin Štemberk"
+    ],
+    "published": "2026-12-16",
+    "volume": "204",
+    "issue": "2",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-18T01:06:10+00:00",
+    "issue_published": "2026-12-16",
+    "journal_id": "fennia",
+    "id": "doi:10.11143/fennia.180202",
+    "latest_issue": true,
+    "summary_ja": "ヨーロッパの南北分割を主題とし、北部と南部の境界を特定するため、欧州の大学生364人を対象に認知マッピングを実施してGISで分析した。さらに言語コーパス分析を用いて認識の妥当性を検証した。主な成果として認知上の境界を定義し、フランスやスイスなどで分類の大きな不一致が見られ、国別の視点の違いも明らかになった。（147文字）",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "title": "Expansive planning of shrinking mid-sized municipalities in Finland",
+    "journal": "Fennia – International Journal of Geography",
+    "url": "https://doi.org/10.11143/fennia.162792",
+    "doi": "10.11143/fennia.162792",
+    "authors": [
+      "Janne Oittinen",
+      "Sofia Ala-Ketola",
+      "Raine Mäntysalo"
+    ],
+    "published": "2026-12-16",
+    "volume": "204",
+    "issue": "2",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-18T01:06:10+00:00",
+    "issue_published": "2026-12-16",
+    "journal_id": "fennia",
+    "id": "doi:10.11143/fennia.162792",
+    "latest_issue": true
+  },
+  {
     "title": "The finance-energy-carbon trading nexus: from physical to financial assets",
     "journal": "Socio-Economic Review",
     "url": "https://doi.org/10.1093/ser/mwag083",
@@ -12657,83 +12976,6 @@
     "id": "doi:10.1016/j.respol.2026.105629",
     "latest_issue": false,
     "abstract_checked_at": "2026-10-28"
-  },
-  {
-    "title": "Does High‐speed rail influence the location decisions of knowledge‐intensive firms in Germany?",
-    "journal": "Tijdschrift voor Economische en Sociale Geografie",
-    "url": "https://doi.org/10.1111/tesg.70106",
-    "doi": "10.1111/tesg.70106",
-    "authors": [
-      "Manuel Weiß",
-      "Angelika Münter",
-      "Johannes Moser",
-      "Fabian Wenner",
-      "Alain Thierstein"
-    ],
-    "published": "2026-09-18",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "tesg",
-    "id": "doi:10.1111/tesg.70106",
-    "latest_issue": false,
-    "summary_ja": "本研究は、ドイツの8つの高速鉄道（HSR）駅周辺において49社の知識集約型企業（KIF）を対象としたインタビューを実施し、HSRによるアクセシビリティの向上がKIFの立地決定に与える影響を検証した。結果として、KIFはHSRアクセス単独で立地を決定することは稀であり、マルチモーダルなアクセスや都市アメニティ等が重要であることが示された。",
-    "summary_model": "gemini-3.5-flash-lite"
-  },
-  {
-    "title": "Studying Physical–Virtual Hybridisation in Everyday Life Through the Time‐Geographic Project Concept",
-    "journal": "Tijdschrift voor Economische en Sociale Geografie",
-    "url": "https://doi.org/10.1111/tesg.70110",
-    "doi": "10.1111/tesg.70110",
-    "authors": [
-      "Chunjiang Li",
-      "Kajsa Ellegård",
-      "Yanwei Chai",
-      "Eva Thulin"
-    ],
-    "published": "2026-09-18",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "tesg",
-    "id": "doi:10.1111/tesg.70110",
-    "latest_issue": false,
-    "summary_ja": "本研究は、日常活動の物理的・仮想的ハイブリッド化を定量的・操作的に定義・測定する時間地理学的アプローチを提案する。時間地理学のプロジェクト概念に基づく分析枠組みと、ICTと非ICTのエピソードを統合した専用の活動・ICT調査票を開発した。北京の事例研究により、育児を含むあらゆる日常プロジェクトでハイブリッド化が生じており、空間や活動の連鎖が複雑化していることが明らかになった。（147字）",
-    "summary_model": "gemini-3.5-flash-lite"
-  },
-  {
-    "title": "Slow Infrastructural Violence: The Lived Experiences of Urban Essential Workers",
-    "journal": "Tijdschrift voor Economische en Sociale Geografie",
-    "url": "https://doi.org/10.1111/tesg.70113",
-    "doi": "10.1111/tesg.70113",
-    "authors": [
-      "Carole Ammann",
-      "Sarah Schilliger"
-    ],
-    "published": "2026-09-18",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "tesg",
-    "id": "doi:10.1111/tesg.70113",
-    "latest_issue": false,
-    "summary_ja": "本研究は、スイスの非医療分野の都市エッセンシャルワーカー37名へのインタビューを通じ、彼らの生活実態を明らかにした。ジェンダーや階級、人種、移民等に基づく都市の不平等がもたらす影響を、「不可視性」「身体的負担」「経済的不安定性」「都市ケアインフラからの排除」という4つの相互に関連する次元から分析し、周縁化を永続させる不利の構造を示した。（149文字）",
-    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "title": "The Role of Regional Recombination Capacity in Shaping the Technological Space",
