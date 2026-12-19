@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-18T01:06:10+00:00",
+  "updated_at": "2026-12-19T00:58:16+00:00",
   "sources": {
     "crossref:regional-studies": {
       "ok": true,
-      "count": 497
+      "count": 519
     },
     "crossref:journal-economic-geography": {
       "ok": true,
-      "count": 300
+      "count": 299
     },
     "crossref:economic-geography": {
       "ok": true,
-      "count": 250
+      "count": 252
     },
     "crossref:cambridge-regions": {
       "ok": true,
-      "count": 263
+      "count": 265
     },
     "crossref:european-planning": {
       "ok": true,
-      "count": 332
+      "count": 350
     },
     "jstage:jaeg": {
       "ok": true,
@@ -39,7 +39,7 @@
     },
     "crossref:research-policy": {
       "ok": false,
-      "error": "https://api.crossref.org/journals/1873-7625/works: 404 Client Error: Not Found for url: https://api.crossref.org/journals/1873-7625/works?filter=from-pub-date%3A2026-09-19%2Ctype%3Ajournal-article&rows=300&cursor=%2A&select=DOI%2Ctitle%2Cty"
+      "error": "https://api.crossref.org/journals/1873-7625/works: 404 Client Error: Not Found for url: https://api.crossref.org/journals/1873-7625/works?filter=from-pub-date%3A2026-09-20%2Ctype%3Ajournal-article&rows=300&cursor=%2A&select=DOI%2Ctitle%2Cty"
     },
     "crossref:fennia": {
       "ok": true,
@@ -47,15 +47,15 @@
     },
     "crossref:geoforum": {
       "ok": false,
-      "error": "https://api.crossref.org/journals/1872-9398/works: 404 Client Error: Not Found for url: https://api.crossref.org/journals/1872-9398/works?filter=from-pub-date%3A2026-09-19%2Ctype%3Ajournal-article&rows=300&cursor=%2A&select=DOI%2Ctitle%2Cty"
+      "error": "https://api.crossref.org/journals/1872-9398/works: 404 Client Error: Not Found for url: https://api.crossref.org/journals/1872-9398/works?filter=from-pub-date%3A2026-09-20%2Ctype%3Ajournal-article&rows=300&cursor=%2A&select=DOI%2Ctitle%2Cty"
     },
     "crossref:tesg": {
       "ok": true,
-      "count": 238
+      "count": 246
     },
     "crossref:industry-innovation": {
       "ok": true,
-      "count": 255
+      "count": 264
     },
     "crossref:zfw": {
       "ok": true,
@@ -63,37 +63,37 @@
     },
     "crossref:growth-change": {
       "ok": true,
-      "count": 266
+      "count": 275
     },
     "crossref:rural-studies": {
       "ok": false,
-      "error": "https://api.crossref.org/journals/1873-1392/works: 404 Client Error: Not Found for url: https://api.crossref.org/journals/1873-1392/works?filter=from-pub-date%3A2026-09-19%2Ctype%3Ajournal-article&rows=300&cursor=%2A&select=DOI%2Ctitle%2Cty"
+      "error": "https://api.crossref.org/journals/1873-1392/works: 404 Client Error: Not Found for url: https://api.crossref.org/journals/1873-1392/works?filter=from-pub-date%3A2026-09-20%2Ctype%3Ajournal-article&rows=300&cursor=%2A&select=DOI%2Ctitle%2Cty"
     },
     "crossref:environment-planning-a": {
       "ok": true,
-      "count": 470
+      "count": 496
     },
     "crossref:socio-economic-review": {
       "ok": true,
-      "count": 260
+      "count": 262
     },
     "repec:peeg": {
       "ok": true,
       "count": 120
     }
   },
-  "total_before": 578,
+  "total_before": 588,
   "removed_keyword_only": 0,
   "retention_days": 90,
-  "removed_out_of_window": 3333,
+  "removed_out_of_window": 3404,
   "latest_issues_observed": 12,
   "online_first_top": 30,
   "latest_issue_top": 30,
   "summaries": {
     "enabled": true,
-    "generated": 11,
+    "generated": 2,
     "abstract_not_found": 0,
-    "failed": 2,
+    "failed": 0,
     "model": "gemini-3.5-flash-lite",
     "max_per_run": 30,
     "per_feed_limit": 30,
@@ -101,10 +101,9 @@
     "online_first_top": 30,
     "latest_issue_top": 30,
     "eligible_new_top_papers": 45,
-    "pending": 2,
-    "paused_reason": "Gemini free-tier rate limit reached (429)",
-    "attempted": 13
+    "pending": 0,
+    "attempted": 2
   },
   "total_after": 588,
-  "new_papers": 13
+  "new_papers": 11
 }
