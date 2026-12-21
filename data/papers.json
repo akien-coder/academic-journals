@@ -1,5 +1,30 @@
 [
   {
+    "title": "From Agglomeration to Wage Premiums: Intra‐Urban Spatial Structure and Labor Market Returns in China",
+    "journal": "Growth and Change",
+    "url": "https://doi.org/10.1111/grow.70168",
+    "doi": "10.1111/grow.70168",
+    "authors": [
+      "Meixia Meng",
+      "Yuping Shang",
+      "Beijia Xiong",
+      "Zhe Huo"
+    ],
+    "published": "2026-12-19",
+    "volume": "57",
+    "issue": "4",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-21T00:51:09+00:00",
+    "issue_published": "2026-12",
+    "journal_id": "growth-change",
+    "id": "doi:10.1111/grow.70168",
+    "latest_issue": false
+  },
+  {
     "title": "Better a neighbour close by: regional partnerships and Vietnamese firm trade during the US–China trade war",
     "journal": "Regional Studies",
     "url": "https://doi.org/10.1080/00343404.2026.2750386",
@@ -12927,57 +12952,6 @@
     "latest_issue": true,
     "abstract_checked_at": "2026-10-28",
     "issue_published": "2026-11-26"
-  },
-  {
-    "title": "Cities and regions in transformation: subnational frontiers of transformative innovation policy",
-    "journal": "Regional Studies",
-    "url": "https://doi.org/10.1080/00343404.2026.2721342",
-    "doi": "10.1080/00343404.2026.2721342",
-    "authors": [
-      "Iryna Fil Kristensen",
-      "Lasse Bundgaard",
-      "Mart Laatsit",
-      "Björn Asheim",
-      "Mireille Matt"
-    ],
-    "published": "2026-09-21",
-    "volume": "60",
-    "issue": "1",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "regional-studies",
-    "id": "doi:10.1080/00343404.2026.2721342",
-    "issue_published": "2026-12-31",
-    "latest_issue": false,
-    "abstract_checked_at": "2026-10-28"
-  },
-  {
-    "title": "Brewing the City: Informality, Chai and Symbiotic Care on Delhi's Footpaths",
-    "journal": "Tijdschrift voor Economische en Sociale Geografie",
-    "url": "https://doi.org/10.1111/tesg.70109",
-    "doi": "10.1111/tesg.70109",
-    "authors": [
-      "Vishavjeet Dhanda",
-      "Kiran Bhairannavar"
-    ],
-    "published": "2026-09-21",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "tesg",
-    "id": "doi:10.1111/tesg.70109",
-    "latest_issue": false,
-    "summary_ja": "デリーの歩道におけるチャイ店を対象に、民族誌的手法を用いて計画外の都市空間が社会的再生産の場として再調整される過程を解明した。その結果、合法性と非合法性の間隙に位置する屋台において、ステークホルダー間に信用供与や親密な交流などの「共生的なケア」が生まれ、都市形成プロセスに寄与していることが明らかになった。（147字）",
-    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "title": "The Role of Regional Recombination Capacity in Shaping the Technological Space",
