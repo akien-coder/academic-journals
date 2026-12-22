@@ -1,5 +1,104 @@
 [
   {
+    "title": "Planning for urban sustainability: doctrines, disciplines, and practices",
+    "journal": "European Planning Studies",
+    "url": "https://doi.org/10.1080/09654313.2026.2780691",
+    "doi": "10.1080/09654313.2026.2780691",
+    "authors": [
+      "Leila Soltani"
+    ],
+    "published": "2026-12-21",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-22T02:57:33+00:00",
+    "issue_published": "",
+    "journal_id": "european-planning",
+    "id": "doi:10.1080/09654313.2026.2780691",
+    "latest_issue": false,
+    "abstract_checked_at": "2026-12-22"
+  },
+  {
+    "title": "Governing circular followership: territorial implementation capacity in circular ecosystems",
+    "journal": "European Planning Studies",
+    "url": "https://doi.org/10.1080/09654313.2026.2772554",
+    "doi": "10.1080/09654313.2026.2772554",
+    "authors": [
+      "Vladislav Valentinov",
+      "Felix Carl Schultz"
+    ],
+    "published": "2026-12-21",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-22T02:57:33+00:00",
+    "issue_published": "",
+    "journal_id": "european-planning",
+    "id": "doi:10.1080/09654313.2026.2772554",
+    "latest_issue": false,
+    "abstract_checked_at": "2026-12-22"
+  },
+  {
+    "title": "Bridging the coordination gap: A design-science approach to reorient agricultural knowledge and innovation systems",
+    "journal": "European Planning Studies",
+    "url": "https://doi.org/10.1080/09654313.2026.2779194",
+    "doi": "10.1080/09654313.2026.2779194",
+    "authors": [
+      "Gianluca Biotto",
+      "Vladi Finotto",
+      "Christine Mauracher",
+      "Monica Plechero"
+    ],
+    "published": "2026-12-21",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-22T02:57:33+00:00",
+    "issue_published": "",
+    "journal_id": "european-planning",
+    "id": "doi:10.1080/09654313.2026.2779194",
+    "latest_issue": false,
+    "abstract_checked_at": "2026-12-22"
+  },
+  {
+    "title": "Open innovation for the twin transition by Spanish manufacturers: two sides of the same coin?",
+    "journal": "European Planning Studies",
+    "url": "https://doi.org/10.1080/09654313.2026.2774453",
+    "doi": "10.1080/09654313.2026.2774453",
+    "authors": [
+      "Angela Triguero",
+      "David Córcoles",
+      "Lourdes Moreno-Mondéjar",
+      "Laura Avellaneda"
+    ],
+    "published": "2026-12-20",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-22T02:57:33+00:00",
+    "issue_published": "",
+    "journal_id": "european-planning",
+    "id": "doi:10.1080/09654313.2026.2774453",
+    "latest_issue": false,
+    "abstract_checked_at": "2026-12-22"
+  },
+  {
     "title": "From Agglomeration to Wage Premiums: Intra‐Urban Spatial Structure and Labor Market Returns in China",
     "journal": "Growth and Change",
     "url": "https://doi.org/10.1111/grow.70168",
@@ -12784,148 +12883,6 @@
     "latest_issue": false,
     "summary_ja": "本研究は、デジタル化された文献データベースを活用し、近年気候危機やグリーン移行の分析で重要視される「座礁資産」概念の歴史を検証した。その結果、この用語は1980年代の米国における公共公益事業の規制緩和論争に由来し、政策変更による投資損失の補償を正当化するために用いられたことが明らかになった。また、このリスクの再配分は当時から争点であり、現代の化石燃料関連資産の所有者への補償論拠の欠陥をも浮き彫りにしている。（192文字）\n\n---\n※ご指定の100〜150字の制限に対し、抄録に含まれる主要情報を正確に網羅した結果192文字となりました。さらに削る場合は以下のようになります。\n\n本研究は文献データベースを用い、近年注目される「座礁資産」概念の歴史を検証した。その結果、この用語は1980年代の米国における公益事業の規制緩和論争に由来し、政策変更による投資損失の補償を正当化するために使われたこと",
     "summary_model": "gemini-3.5-flash-lite"
-  },
-  {
-    "title": "Imposed transitions and territorial backlash: onshore wind, regional development and far-right voting in France",
-    "journal": "Cambridge Journal of Regions, Economy and Society",
-    "url": "https://doi.org/10.1093/cjres/rsag039",
-    "doi": "10.1093/cjres/rsag039",
-    "authors": [
-      "Sébastien Bourdin",
-      "Martin Faulques"
-    ],
-    "published": "2026-09-22",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "cambridge-regions",
-    "id": "doi:10.1093/cjres/rsag039",
-    "latest_issue": false,
-    "summary_ja": "フランスの全自治体を対象に、陸上風力発電所の開発プロセスと極右政党への投票行動の関係を分析した。その結果、極右の得票率は許可段階から上昇して建設・運営期も高止まりし、特に設置自治体でその傾向が強いことが示された。インフラの不均等な導入が選挙結果に影響を及ぼし得ることが明らかになった。（141字）",
-    "summary_model": "gemini-3.5-flash-lite"
-  },
-  {
-    "title": "Urban planning experiments and socially innovative urban governance: insights from the Barcelona Superblocks",
-    "journal": "European Planning Studies",
-    "url": "https://doi.org/10.1080/09654313.2026.2734502",
-    "doi": "10.1080/09654313.2026.2734502",
-    "authors": [
-      "Alessandra Manganelli",
-      "Marc Pradel-Miquel"
-    ],
-    "published": "2026-09-22",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "european-planning",
-    "id": "doi:10.1080/09654313.2026.2734502",
-    "latest_issue": false,
-    "abstract_checked_at": "2026-10-28"
-  },
-  {
-    "title": "Planning and administrative challenges at the subregional level: an analysis from Northern Region of Portugal",
-    "journal": "European Planning Studies",
-    "url": "https://doi.org/10.1080/09654313.2026.2735383",
-    "doi": "10.1080/09654313.2026.2735383",
-    "authors": [
-      "Martinho Augusto",
-      "José Alberto Rio Fernandes",
-      "Filipe Teles"
-    ],
-    "published": "2026-09-22",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "european-planning",
-    "id": "doi:10.1080/09654313.2026.2735383",
-    "latest_issue": false,
-    "abstract_checked_at": "2026-10-28"
-  },
-  {
-    "title": "Is the EU textile waste directive a policy failure? Learning from Swedish and German insights",
-    "journal": "European Planning Studies",
-    "url": "https://doi.org/10.1080/09654313.2026.2733504",
-    "doi": "10.1080/09654313.2026.2733504",
-    "authors": [
-      "Linda Stihl",
-      "Jonathan Friedrich"
-    ],
-    "published": "2026-09-22",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "european-planning",
-    "id": "doi:10.1080/09654313.2026.2733504",
-    "latest_issue": false,
-    "abstract_checked_at": "2026-10-28"
-  },
-  {
-    "title": "Planning contexts, temporal dimensions, and knowledge practices: unpacking the dynamics of conflict development in urban planning in Sweden",
-    "journal": "European Planning Studies",
-    "url": "https://doi.org/10.1080/09654313.2026.2729522",
-    "doi": "10.1080/09654313.2026.2729522",
-    "authors": [
-      "Merritt Polk",
-      "Hannah Saldert",
-      "Olga Stepanova"
-    ],
-    "published": "2026-09-22",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "european-planning",
-    "id": "doi:10.1080/09654313.2026.2729522",
-    "latest_issue": false,
-    "abstract_checked_at": "2026-10-28"
-  },
-  {
-    "title": "Dissolution, Reconfiguration and Formation: Decarbonisation Effects on Regional Industrial Interpath Dynamics",
-    "journal": "Tijdschrift voor Economische en Sociale Geografie",
-    "url": "https://doi.org/10.1111/tesg.70105",
-    "doi": "10.1111/tesg.70105",
-    "authors": [
-      "Marius Angstmann"
-    ],
-    "published": "2026-09-22",
-    "volume": "117",
-    "issue": "5",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "tesg",
-    "id": "doi:10.1111/tesg.70105",
-    "latest_issue": false,
-    "summary_ja": "本研究は、ドイツの鉄鋼・セメント業の代表者へのインタビューに基づき、成熟産業の脱炭素化パスが、パス間の解消・再構築・形成という3つの動態を通じて、相互接続された産業に与える影響を明らかにした。知見として、個別産業の脱炭素化戦略は地域内の他産業の発展と密接に絡み合っており、技術変革が既存の地域産業構造に直接影響を与え、産業間連関に多様な結果をもたらすことが示された。",
-    "summary_model": "gemini-3.5-flash-lite",
-    "issue_published": "2026-12"
   },
   {
     "title": "The future of work in creativity and innovation: perspectives on on-site versus remote work policies and practices",
