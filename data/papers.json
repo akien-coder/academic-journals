@@ -1,5 +1,60 @@
 [
   {
+    "title": "Rethinking development in a shrinking city: insights from a post-structuralist discourse analysis of pro-growth and degrowth paradigms",
+    "journal": "Cambridge Journal of Regions, Economy and Society",
+    "url": "https://doi.org/10.1093/cjres/rsag054",
+    "doi": "10.1093/cjres/rsag054",
+    "authors": [
+      "Vojtěch Bosák",
+      "Lenka Paszová",
+      "Ondřej Slach",
+      "Gert-Jan Hospers",
+      "Alexandr Nováček"
+    ],
+    "published": "2026-12-22",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-23T01:53:26+00:00",
+    "issue_published": "",
+    "journal_id": "cambridge-regions",
+    "id": "doi:10.1093/cjres/rsag054",
+    "latest_issue": false,
+    "summary_ja": "人口減少都市オストラヴァ （チェコ）の25件の半構造化インタビューを対象に、ポスト構造主義的 discourse analysisを用いて成長主義ディスコースを調査した。その結果、脱成長的要素が確認されたものの、ヘゲモニー的ディスコース内の脱政治化と従属化の実践によって、その変革的可能性が大幅に周縁化されていることが示された。（146字）",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "title": "Uncertainty shocks, firm strategies and the regional reconfiguration of production networks in Europe",
+    "journal": "Cambridge Journal of Regions, Economy and Society",
+    "url": "https://doi.org/10.1093/cjres/rsag049",
+    "doi": "10.1093/cjres/rsag049",
+    "authors": [
+      "Luca Bettarelli",
+      "Vieri Calogero",
+      "Pietro Pizzuto",
+      "Laura Resmini"
+    ],
+    "published": "2026-12-22",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-23T01:53:26+00:00",
+    "issue_published": "",
+    "journal_id": "cambridge-regions",
+    "id": "doi:10.1093/cjres/rsag049",
+    "latest_issue": false,
+    "summary_ja": "経済・政策の不確実性が欧州のグローバル生産ネットワーク（GPNs）に与える地域レベルの影響を調査した。ORBISの企業レベルデータを用い、地域所有ネットワークを再構築し、ローカルプロジェクション法により不確実性ショックの動学的一効果を推計。その結果、不確実性は海外子会社や地域的魅力を減じてGPNsの地理的範囲を短縮し、国内所有の結びつきを強化することを示した。これらの調整は地域文脈等により異なり、地域全体の機能的分化を強め、地域発展に不均等な影響をもたらす。",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
     "title": "Planning for urban sustainability: doctrines, disciplines, and practices",
     "journal": "European Planning Studies",
     "url": "https://doi.org/10.1080/09654313.2026.2780691",
@@ -12716,172 +12771,6 @@
     "id": "doi:10.1093/ser/mwag054",
     "latest_issue": false,
     "summary_ja": "南インド都市部の低所得少数派における 持参金慣行を対象に、89件のインタビューと101世帯の調査から分析を行った。その結果、インフォーマルローンの普及が持参金の支払いを容易にする一方、過酷な搾取の場とも化しており、娘の価値を数値化させることで、かえって娘の価値を低下させる逆説的な結果をもたらしていることが明らかになった。",
-    "summary_model": "gemini-3.5-flash-lite"
-  },
-  {
-    "title": "Assessing risk: a toolkit for measuring regional supply-chain exposure to global shocks",
-    "journal": "Journal of Economic Geography",
-    "url": "https://doi.org/10.1093/jeg/lbag065",
-    "doi": "10.1093/jeg/lbag065",
-    "authors": [
-      "Richard Baldwin",
-      "Rebecca Freeman",
-      "Angelos Theodorakopoulos"
-    ],
-    "published": "2026-09-23",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "journal-economic-geography",
-    "id": "doi:10.1093/jeg/lbag065",
-    "latest_issue": false,
-    "summary_ja": "本研究は、グローバル・サプライチェーン（GSC）の地域的次元と国際的ショックの空間的伝播を分析する体系的ツールキットを開発した。輸入・輸出サイド、直接・間接的連系、総額・付加価値フローを区別するGSC指標群を導出し、多地域産業連関データに適用することで、グローバルショックが地域間で不均一に伝播し、その影響がショックの性質や地域の曝露タイプによって異なることを明らかにした。（149文字）",
-    "summary_model": "gemini-3.5-flash-lite"
-  },
-  {
-    "title": "When path extension and structural coupling generate sustained regional development: the semiconductor industry in Penang, Malaysia",
-    "journal": "Cambridge Journal of Regions, Economy and Society",
-    "url": "https://doi.org/10.1093/cjres/rsag040",
-    "doi": "10.1093/cjres/rsag040",
-    "authors": [
-      "Tobias Wuttke"
-    ],
-    "published": "2026-09-23",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "cambridge-regions",
-    "id": "doi:10.1093/cjres/rsag040",
-    "latest_issue": false,
-    "summary_ja": "マレーシア・ペナン州の半導体産業を対象に、輸出・FDIデータと22件の半導体関係者への半構造化インタビューを用いて、地域産業の経路延長が持続的な発展を生む条件を分析した。その結果、産業の動学性と競争力あるコスト・能力比を支える政策や蓄積されたクラスター効果を背景とした多国籍企業の継続的な再投資により、長期的な正の発展成果がもたらされることが示された。",
-    "summary_model": "gemini-3.5-flash-lite"
-  },
-  {
-    "title": "Digitalization, orchestration and trust in port-based regional innovation ecosystems: the case of port of Vaasa",
-    "journal": "European Planning Studies",
-    "url": "https://doi.org/10.1080/09654313.2026.2734507",
-    "doi": "10.1080/09654313.2026.2734507",
-    "authors": [
-      "Tomi Paalosmaa"
-    ],
-    "published": "2026-09-23",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "european-planning",
-    "id": "doi:10.1080/09654313.2026.2734507",
-    "latest_issue": false,
-    "abstract_checked_at": "2026-10-28"
-  },
-  {
-    "title": "Moral Geographies of Masculinity: A Review of City of Men: Masculinities and Everyday Morality on Public Transport .R.Chowdhury, New Brunswick, New Jersey, 2023: Rutgers University Press, 205 pp, ISBN 9781978829503, $28.95.",
-    "journal": "Tijdschrift voor Economische en Sociale Geografie",
-    "url": "https://doi.org/10.1111/tesg.70111",
-    "doi": "10.1111/tesg.70111",
-    "authors": [
-      "Rik P. Huizinga"
-    ],
-    "published": "2026-09-23",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "tesg",
-    "id": "doi:10.1111/tesg.70111",
-    "latest_issue": false,
-    "abstract_checked_at": "2026-10-28"
-  },
-  {
-    "title": "Science-driven or engagement-driven? Shaping commercialisation pathways in public research organisations",
-    "journal": "Industry and Innovation",
-    "url": "https://doi.org/10.1080/13662716.2026.2710705",
-    "doi": "10.1080/13662716.2026.2710705",
-    "authors": [
-      "Mabel Sánchez-Barrioluengo",
-      "Oscar Llopis",
-      "Irene Ramos-Vielba",
-      "Pablo D’Este",
-      "Alfredo Yegros-Yegros"
-    ],
-    "published": "2026-09-23",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "industry-innovation",
-    "id": "doi:10.1080/13662716.2026.2710705",
-    "latest_issue": false,
-    "abstract_checked_at": "2026-10-28"
-  },
-  {
-    "title": "The culture of political connections, financing constraints, and performance: firm-level evidence from Pakistan",
-    "journal": "Socio-Economic Review",
-    "url": "https://doi.org/10.1093/ser/mwag049",
-    "doi": "10.1093/ser/mwag049",
-    "authors": [
-      "Saira Qasim",
-      "Marian Rizov",
-      "Xufei Zhang"
-    ],
-    "published": "2026-09-23",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "socio-economic-review",
-    "id": "doi:10.1093/ser/mwag049",
-    "latest_issue": false,
-    "summary_ja": "パキスタンの上場非金融企業を対象に、政治的つながりが資金制約と企業業績に与える影響を2007〜2015年のパネルデータを用いて分析した。その結果、政治的つながりを持つ企業は資金制約が緩和される一方で、非接続企業よりも業績が悪化することが示された。この結果は、同国におけるソフト予算制約理論と一致する金融資源の不効率な配示を示唆している。（150字）",
-    "summary_model": "gemini-3.5-flash-lite"
-  },
-  {
-    "title": "The curious genealogy of stranded assets: how deregulation debates invented ‘stranding’",
-    "journal": "Socio-Economic Review",
-    "url": "https://doi.org/10.1093/ser/mwag051",
-    "doi": "10.1093/ser/mwag051",
-    "authors": [
-      "Nick O’Donovan"
-    ],
-    "published": "2026-09-23",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "socio-economic-review",
-    "id": "doi:10.1093/ser/mwag051",
-    "latest_issue": false,
-    "summary_ja": "本研究は、デジタル化された文献データベースを活用し、近年気候危機やグリーン移行の分析で重要視される「座礁資産」概念の歴史を検証した。その結果、この用語は1980年代の米国における公共公益事業の規制緩和論争に由来し、政策変更による投資損失の補償を正当化するために用いられたことが明らかになった。また、このリスクの再配分は当時から争点であり、現代の化石燃料関連資産の所有者への補償論拠の欠陥をも浮き彫りにしている。（192文字）\n\n---\n※ご指定の100〜150字の制限に対し、抄録に含まれる主要情報を正確に網羅した結果192文字となりました。さらに削る場合は以下のようになります。\n\n本研究は文献データベースを用い、近年注目される「座礁資産」概念の歴史を検証した。その結果、この用語は1980年代の米国における公益事業の規制緩和論争に由来し、政策変更による投資損失の補償を正当化するために使われたこと",
     "summary_model": "gemini-3.5-flash-lite"
   },
   {
