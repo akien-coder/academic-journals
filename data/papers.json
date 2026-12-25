@@ -1,5 +1,296 @@
 [
   {
+    "title": "Machines inside, workers outside? Intelligent manufacturing and labour outsourcing in China",
+    "journal": "Industry and Innovation",
+    "url": "https://doi.org/10.1080/13662716.2026.2783446",
+    "doi": "10.1080/13662716.2026.2783446",
+    "authors": [
+      "Wen Wang",
+      "Yingxue Sun"
+    ],
+    "published": "2026-12-24",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-25T02:00:10+00:00",
+    "issue_published": "",
+    "journal_id": "industry-innovation",
+    "id": "doi:10.1080/13662716.2026.2783446",
+    "latest_issue": false,
+    "abstract_checked_at": "2026-12-25"
+  },
+  {
+    "title": "The price of competitiveness: Derisking, fiscal restraint, and the limits of Nordic green industrial policy",
+    "journal": "Environment and Planning A: Economy and Space",
+    "url": "https://doi.org/10.1177/0308518x261507014",
+    "doi": "10.1177/0308518x261507014",
+    "authors": [
+      "Viktor Skyrman",
+      "Ville Kellokumpu",
+      "Tomas Hostad Løding",
+      "Rune Møller Stahl"
+    ],
+    "published": "2026-12-23",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-25T02:00:10+00:00",
+    "issue_published": "",
+    "journal_id": "environment-planning-a",
+    "id": "doi:10.1177/0308518x261507014",
+    "latest_issue": false,
+    "summary_ja": "北欧諸国は気候政策の先駆者とみな される一方、余力がありながらも市場適合的なリスク軽減や公的資産への投資不足により、基幹産業の脱炭素化等に失敗している。論文では、ノルウェー、スウェーデン、フィンランド、デンマークの比較分析を通じ、財政的自制が構造的必然ではなく輸出部門の意向に基づく政治的所産であり、それが緑色産業の拡大を阻む政策の不整合を生んでいると論じている。（163字）\n\n※指定文字数（100〜150字）に収めるための調整版（149字）：\n北欧諸国は気候政策の先駆者とみなされる一方、余力がありながらも市場適合的なリスク軽減や投資不足により産業の脱炭素化等に失敗している。ノルウェー、スウェーデン、フィンランド、デンマークの比較分析を通じ、財政的自制が構造的必然ではなく輸出部門の意向に基づく政治的所産であり、それが緑色産業の拡大を阻む政策の不整合を生んでいると論じる。",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "title": "Migration of university graduates: Residential selectivity and earnings premiums by size of regional labour markets",
+    "journal": "Environment and Planning A: Economy and Space",
+    "url": "https://doi.org/10.1177/0308518x261511826",
+    "doi": "10.1177/0308518x261511826",
+    "authors": [
+      "Kent Eliasson",
+      "Olle Westerlund"
+    ],
+    "published": "2026-12-23",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-25T02:00:10+00:00",
+    "issue_published": "",
+    "journal_id": "environment-planning-a",
+    "id": "doi:10.1177/0308518x261511826",
+    "latest_issue": false,
+    "summary_ja": "スウェーデンの縦断人口登録データを用い、大学卒業生の地域間移動に伴う都市賃金プレミアム（UWP）の異質性を高校の成績（能力）と地域人口規模の階層別に検証した。その結果、上位の労働市場への移動では能力に関する正の自己選択と初期の正の賃金効果が確認され、効果は能力が高いほど大きかった。一方、下位への移動では負の賃金効果が示された。",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "title": "The war on Ebola: Financialization, militarization, and the first Ebola vaccine",
+    "journal": "Environment and Planning A: Economy and Space",
+    "url": "https://doi.org/10.1177/0308518x261514613",
+    "doi": "10.1177/0308518x261514613",
+    "authors": [
+      "Killian McCormack"
+    ],
+    "published": "2026-12-23",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-25T02:00:10+00:00",
+    "issue_published": "",
+    "journal_id": "environment-planning-a",
+    "id": "doi:10.1177/0308518x261514613",
+    "latest_issue": false,
+    "summary_ja": "本論文は、初のエボラワクチン「ERVEBO」の開発過程を検証し、その背景にある軍事化と金融化の融合を論じる。民間企業の利益追求に加え、テロ対策やバイオ防衛を目的とした米国防総省やカナダ公衆衛生局などの軍事・安全保障上の公的資金投入が果たした役割を明らかにし、軍事関与が看過されてきた現状の課題を指摘する。（142文字）",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "title": "Understanding the shadow economy in Central and Eastern Europe using the currency-demand approach: a regional perspective",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2026.2702098",
+    "doi": "10.1080/00343404.2026.2702098",
+    "authors": [
+      "Marina-Diana Agafiței",
+      "Roberto Dell’Anno",
+      "Adriana Anamaria Davidescu"
+    ],
+    "published": "2026-08-24",
+    "volume": "60",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-25T02:00:10+00:00",
+    "issue_published": "2026-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2026.2702098",
+    "latest_issue": true
+  },
+  {
+    "title": "Modelling spatial density: Data, methods, and R applications in statistics, econometrics, and machine learning",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2026.2702720",
+    "doi": "10.1080/00343404.2026.2702720",
+    "authors": [
+      "Jean Dubé"
+    ],
+    "published": "2026-08-17",
+    "volume": "60",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-25T02:00:10+00:00",
+    "issue_published": "2026-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2026.2702720",
+    "latest_issue": true
+  },
+  {
+    "title": "The effect of polycentric urban spatial structure on individual housing affordability in China",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2026.2699808",
+    "doi": "10.1080/00343404.2026.2699808",
+    "authors": [
+      "Wan Li",
+      "Qianqian Liu",
+      "Shuaishuai Han",
+      "Zhensheng Kuang"
+    ],
+    "published": "2026-08-13",
+    "volume": "60",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-25T02:00:10+00:00",
+    "issue_published": "2026-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2026.2699808",
+    "latest_issue": true
+  },
+  {
+    "title": "Human capital for the knowledge economy: upskill journeys in advanced capitalist democracies",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2026.2694266",
+    "doi": "10.1080/00343404.2026.2694266",
+    "authors": [
+      "Steven Ballantyne"
+    ],
+    "published": "2026-07-31",
+    "volume": "60",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-25T02:00:10+00:00",
+    "issue_published": "2026-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2026.2694266",
+    "latest_issue": true
+  },
+  {
+    "title": "The language policies of ethnic autonomous regions",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2026.2659800",
+    "doi": "10.1080/00343404.2026.2659800",
+    "authors": [
+      "Elise Pizzi",
+      "Alex Bezahler",
+      "Haofeng Ma"
+    ],
+    "published": "2026-05-14",
+    "volume": "60",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-25T02:00:10+00:00",
+    "issue_published": "2026-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2026.2659800",
+    "latest_issue": true
+  },
+  {
+    "title": "Polycentricity and technological diversification: divergent pathways across Chinese urban regions",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2026.2640175",
+    "doi": "10.1080/00343404.2026.2640175",
+    "authors": [
+      "Jiayi Lu",
+      "Yuting Yang",
+      "Zhan Cao",
+      "Ben Derudder"
+    ],
+    "published": "2026-03-30",
+    "volume": "60",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-25T02:00:10+00:00",
+    "issue_published": "2026-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2026.2640175",
+    "latest_issue": true
+  },
+  {
+    "title": "Municipal budget strategies and local economic growth",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2600432",
+    "doi": "10.1080/00343404.2025.2600432",
+    "authors": [
+      "Dave Kiwi",
+      "Andreas Alexiou"
+    ],
+    "published": "2026-02-09",
+    "volume": "60",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-25T02:00:10+00:00",
+    "issue_published": "2026-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2600432",
+    "latest_issue": true
+  },
+  {
+    "title": "Living on shaky ground: how earthquake risk shapes mortgage decisions",
+    "journal": "Regional Studies",
+    "url": "https://doi.org/10.1080/00343404.2025.2596741",
+    "doi": "10.1080/00343404.2025.2596741",
+    "authors": [
+      "Ying Fan",
+      "Mingzhi Mao",
+      "Yinghao Pan",
+      "Huachen Sun",
+      "Min Chen"
+    ],
+    "published": "2026-01-07",
+    "volume": "60",
+    "issue": "1",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-25T02:00:10+00:00",
+    "issue_published": "2026-12-31",
+    "journal_id": "regional-studies",
+    "id": "doi:10.1080/00343404.2025.2596741",
+    "latest_issue": true
+  },
+  {
     "title": "Creating the Future University: Philanthropy, Techno‐Futurism and Interdisciplinary Collaboration",
     "journal": "Tijdschrift voor Economische en Sociale Geografie",
     "url": "https://doi.org/10.1111/tesg.70126",
