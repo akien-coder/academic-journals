@@ -9788,54 +9788,6 @@
     "summary_model": "gemini-3.5-flash-lite"
   },
   {
-    "title": "The role of social connections in the racial segregation of US cities",
-    "journal": "Journal of Economic Geography",
-    "url": "https://doi.org/10.1093/jeg/lbag060",
-    "doi": "10.1093/jeg/lbag060",
-    "authors": [
-      "Andreas Diemer",
-      "Tanner Regan",
-      "Cheng Keat Tang"
-    ],
-    "published": "2026-09-26",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "journal-economic-geography",
-    "id": "doi:10.1093/jeg/lbag060",
-    "latest_issue": false,
-    "summary_ja": "アメリカの75の大都市圏を対象に、近隣間の実際の個人間接続に基づく社会的隔離を測定・比較した。その結果、従来の居住隔離度と順位が異なる都市が存在し、社会的結束を促す機関が多い都市ほど社会的隔離が低いことが示された。また、地理的に幅広いネットワークが居住隔離を部分的に相殺し、人種少数派間でも社会的孤立の度合いに違いがみられることが明らかになった。",
-    "summary_model": "gemini-3.5-flash-lite"
-  },
-  {
-    "title": "Behavioral responses to spatial tax notches in the retail gasoline market",
-    "journal": "Journal of Economic Geography",
-    "url": "https://doi.org/10.1093/jeg/lbag069",
-    "doi": "10.1093/jeg/lbag069",
-    "authors": [
-      "Carlos Hurtado"
-    ],
-    "published": "2026-09-26",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "journal-economic-geography",
-    "id": "doi:10.1093/jeg/lbag069",
-    "latest_issue": false,
-    "summary_ja": "米国ガソリン小売市場の州境における地理的回帰不連続デザインと固定効果分析を用い、税率が不連続に変化する境界付近の長期的空間歪みを調査した。その結果、高税側の小売業者密度は17%低く、価格の税金に対する転嫁率は低税側が1-to-1であるのに対し、高税側は63%–77%であり、これらの格差は内陸15マイル以内に収まることが示された。（146文字）",
-    "summary_model": "gemini-3.5-flash-lite"
-  },
-  {
     "title": "The future of work in creativity and innovation: perspectives on on-site versus remote work policies and practices",
     "journal": "Industry and Innovation",
     "url": "https://doi.org/10.1080/13662716.2026.2737194",
