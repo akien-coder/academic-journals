@@ -9741,53 +9741,6 @@
     "abstract_checked_at": "2026-10-28"
   },
   {
-    "title": "Class-monopoly rent and contested retail spaces under financialization: Small businesses, landlord power, and policy interventions in Singapore and Hong Kong",
-    "journal": "Environment and Planning A: Economy and Space",
-    "url": "https://doi.org/10.1177/0308518x261480524",
-    "doi": "10.1177/0308518x261480524",
-    "authors": [
-      "Mingze Bai",
-      "Shenjing He"
-    ],
-    "published": "2026-09-27",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "environment-planning-a",
-    "id": "doi:10.1177/0308518x261480524",
-    "latest_issue": false,
-    "summary_ja": "金融化が進む香港とシンガポールを対象に、大規模不動産投資信託（REIT）と小規模小売業者の間の商業空間を巡る対立を調査した。階級独占地代の概念を用い、大規模地主の過度な独占力や構造的に不平等な交渉過程を解明した。さらに、香港における公共市場の整備やシンガポールにおける借地権ガバナンス枠組みの構築など、小規模小売業者を保護するための政策介入の重要性を強調している。（167字）\n※字数調整のため少し削ります。\n\n金融化が進む香港とシンガポールを対象に、大型REITと小規模小売業者の間の商業空間を巡る対立を調査した。階級独占地代の概念を用い、大型地主の独占力や構造的に不平等な交渉過程を解明した。その上で、香港における公共市場の整備やシンガポールにおける借地権ガバナンス枠組みの構築など、小規模小売業者の利益を守る政策介入の重要性を強調している。（154字）\n※さらに削ります。\n\n金融化が進む香港と",
-    "summary_model": "gemini-3.5-flash-lite"
-  },
-  {
-    "title": "The spatial lives of a failed idea: US industrial policy after Fordism",
-    "journal": "Environment and Planning A: Economy and Space",
-    "url": "https://doi.org/10.1177/0308518x261479918",
-    "doi": "10.1177/0308518x261479918",
-    "authors": [
-      "Chris Meulbroek"
-    ],
-    "published": "2026-09-27",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "environment-planning-a",
-    "id": "doi:10.1177/0308518x261479918",
-    "latest_issue": false,
-    "summary_ja": "1970〜80年代の米国産業政策論争がなぜ政治経済に刻印を残したのかを問う。地域化とスケールのブリコラージュという2つの視点を用い、同政策が全国レベルでの定着に失敗しつつも、地域連合やスカラー構造において変形されながら根付いた過程を解明し、失敗の空間性がその後の政策形成や国家変容の軌道を条件付けることを示す。（149字）",
-    "summary_model": "gemini-3.5-flash-lite"
-  },
-  {
     "title": "The future of work in creativity and innovation: perspectives on on-site versus remote work policies and practices",
     "journal": "Industry and Innovation",
     "url": "https://doi.org/10.1080/13662716.2026.2737194",
