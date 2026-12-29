@@ -1,5 +1,130 @@
 [
   {
+    "title": "Localization and bottlenecks in global production networks: pharmaceutical manufacturing in Africa",
+    "journal": "Journal of Economic Geography",
+    "url": "https://doi.org/10.1093/jeg/lbag090",
+    "doi": "10.1093/jeg/lbag090",
+    "authors": [
+      "Rory Horner"
+    ],
+    "published": "2026-12-28",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-29T04:04:49+00:00",
+    "issue_published": "",
+    "journal_id": "journal-economic-geography",
+    "id": "doi:10.1093/jeg/lbag090",
+    "latest_issue": false,
+    "summary_ja": "サハリカ以南の6カ国における製薬業を事例に、国境内の生産局所化がグローバル生産ネットワーク（GPN）の各結節点における参入障壁や市場競争ダイナミクスによってどう形成されるかを検証した。製剤の現地生産はGPNとの結合様式を変えつつ進展した一方、原薬製造が主要なボトルネックとなっていることを明らかにした。（146字）",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "title": "Rethinking the economic geographies of resilience in crisis-ridden times",
+    "journal": "Journal of Economic Geography",
+    "url": "https://doi.org/10.1093/jeg/lbag091",
+    "doi": "10.1093/jeg/lbag091",
+    "authors": [
+      "Robert Hassink",
+      "Annekatrin Niebuhr"
+    ],
+    "published": "2026-12-28",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-29T04:04:49+00:00",
+    "issue_published": "",
+    "journal_id": "journal-economic-geography",
+    "id": "doi:10.1093/jeg/lbag091",
+    "latest_issue": false,
+    "summary_ja": "経済地理学と地域経済学におけるレジリエンスの概念を再検討する。従来の単一の危機や地域に偏った研究の限界を踏まえ、最近の概念的文献等の検討に基づき、変革的レジリエンスの概念化や、価値連鎖・クラスター・経路のレジリエンス、社会的レジリエンスを多重危機（ポリカシス）の視点から分析することを主張する。（146字）",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "title": "Multi-scalar and non-synchronous state-firm coupling: friendshoring TSMC fabs in Arizona",
+    "journal": "Cambridge Journal of Regions, Economy and Society",
+    "url": "https://doi.org/10.1093/cjres/rsag056",
+    "doi": "10.1093/cjres/rsag056",
+    "authors": [
+      "Hantao Sun",
+      "Ding Fei",
+      "Haoyu Yue"
+    ],
+    "published": "2026-12-28",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-29T04:04:49+00:00",
+    "issue_published": "",
+    "journal_id": "cambridge-regions",
+    "id": "doi:10.1093/cjres/rsag056",
+    "latest_issue": false,
+    "summary_ja": "地政学的リスクの高まりを背景に、本論文はTSMCのアリゾナ工場建設を事例とし、同盟国への半導体移転（フレンドショアリング）が複数の政府レベルでどのように実行・定着するかを定性的に調査した。連邦から地方までの制度的配置や地政学的言説を分析し、国家から地域への投資が単線的ではなく、スケールや時間軸によって異なる形で展開されることを示した。（146字）",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "title": "Systems of Inertia: Why Mobility Transitions do not Start with Mobility",
+    "journal": "Tijdschrift voor Economische en Sociale Geografie",
+    "url": "https://doi.org/10.1111/tesg.70125",
+    "doi": "10.1111/tesg.70125",
+    "authors": [
+      "Meredith Glaser"
+    ],
+    "published": "2026-12-27",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-29T04:04:49+00:00",
+    "issue_published": "",
+    "journal_id": "tesg",
+    "id": "doi:10.1111/tesg.70125",
+    "latest_issue": false,
+    "summary_ja": "持続可能な交通への移行において、自転車を境界対象として再想像のプロセスを探究した。社会生態学的視点から組織や個人の摩擦を分析する「慣性のシステム」という概念枠組みを提示し、持続可能性への抵抗を政治的反対ではなく、官僚制内部の制度的作業として可視化する。交通研究の本質的な政治性を指摘し、空間的権力ダイナミクスに介入するアクション・リサーチを求めている。（148字）",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "title": "From Demographic Dividend to Security Dilemma? Unpacking the Youth Bulge in Kenya",
+    "journal": "Tijdschrift voor Economische en Sociale Geografie",
+    "url": "https://doi.org/10.1111/tesg.70129",
+    "doi": "10.1111/tesg.70129",
+    "authors": [
+      "Catherine Jepchirchir Kipngok",
+      "Israel Nyaburi Nyadera",
+      "Raphael Ziro Mwatela"
+    ],
+    "published": "2026-12-27",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-29T04:04:49+00:00",
+    "issue_published": "",
+    "journal_id": "tesg",
+    "id": "doi:10.1111/tesg.70129",
+    "latest_issue": false,
+    "summary_ja": "本研究はケニアのバリンゴ郡を対象に、青年層の急増（ユース・バルジ）と人間の安全保障の関係を、混合研究法を用いて分析した。その結果、ユース・バルジは特に環境ストレスが高く資源が偏在する地域において、資源紛争と関連していることが示された。また、安全保障上の影響は地域ごとに異なり、空間的・制度的要因に依存することが明らかにされた。（147字）",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
     "title": "Machines inside, workers outside? Intelligent manufacturing and labour outsourcing in China",
     "journal": "Industry and Innovation",
     "url": "https://doi.org/10.1080/13662716.2026.2783446",
@@ -9405,125 +9530,6 @@
     "latest_issue": true
   },
   {
-    "title": "Time use and city size",
-    "journal": "Journal of Economic Geography",
-    "url": "https://doi.org/10.1093/jeg/lbag067",
-    "doi": "10.1093/jeg/lbag067",
-    "authors": [
-      "Seongmoon Cho",
-      "Andrii Parkhomenko"
-    ],
-    "published": "2026-09-29",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "journal-economic-geography",
-    "id": "doi:10.1093/jeg/lbag067",
-    "latest_issue": false,
-    "summary_ja": "都市規模と時間の使い方の関係を調査した結果、大都市の居住者は移動に多くの時間を費やし、余暇や家事の時間が少ないことが判明した。これらの違いは属性のソソルティングではなく都市規模によるものであり、性別や所得等で異質性がみられる。また、時間配分の違いは主観的ウェルビーイングに関連し、賃金プレミアムの4分の1の減少を意味するほか、COVID-19パンデミック初期に縮小した差は2022年までに再浮上した。（178字）\n\n※文字数制限（100〜150字）に合わせるため、以下に短縮版を記載します。\n\n都市規模と時間の使い方の関係を調査し、大都市の居住者は移動時間が多く、余暇や家事が少ないことを明らかにした。この違いは属性の選別ではなく都市規模に起因し、性別や所得等で異質性がある。また、時間配分の差異はウェルビーイングに関連し、都市規模による賃金プレミアムの4分の1の減少を意味する。さらに、パンデミック",
-    "summary_model": "gemini-3.5-flash-lite"
-  },
-  {
-    "title": "Subnational policy and sustainability in southern-led global value chains: a comparative study of sugarcane and cosmetics in Brazil",
-    "journal": "Journal of Economic Geography",
-    "url": "https://doi.org/10.1093/jeg/lbag068",
-    "doi": "10.1093/jeg/lbag068",
-    "authors": [
-      "John James Loomis",
-      "Khalid Nadvi",
-      "José Antônio Puppim de Oliveira"
-    ],
-    "published": "2026-09-29",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "journal-economic-geography",
-    "id": "doi:10.1093/jeg/lbag068",
-    "latest_issue": false,
-    "summary_ja": "グローバル・バリュー・チェーンにおける環境・社会の持続可能性への影響を検討するため、ブラジルのサトウキビ産業と化粧品産業を対象に比較分析を実施した。その結果、サンパウロ州の強力な制度的枠組みは技術的・循環型イノベーションを支える一方、アマゾナス州の制度的空白は断片的で不均一な結果をもたらすことが示され、持続可能性の成果は複数スケールの制度的能力とセクター特有の動態の相互作用に左右されることが明らかになった。",
-    "summary_model": "gemini-3.5-flash-lite"
-  },
-  {
-    "title": "Coastal built-up dispersion on a Mediterranean tourism island: a multi-criteria classification of Rhodes, Greece (2006–2018)",
-    "journal": "European Planning Studies",
-    "url": "https://doi.org/10.1080/09654313.2026.2736712",
-    "doi": "10.1080/09654313.2026.2736712",
-    "authors": [
-      "Efstratia Chatzi",
-      "Gourgiotis Anestis",
-      "Georgios Tsilimigkas"
-    ],
-    "published": "2026-09-29",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "european-planning",
-    "id": "doi:10.1080/09654313.2026.2736712",
-    "latest_issue": false,
-    "abstract_checked_at": "2026-10-28"
-  },
-  {
-    "title": "Recovery and resilience of public transportation in Istanbul after COVID-19",
-    "journal": "European Planning Studies",
-    "url": "https://doi.org/10.1080/09654313.2026.2736717",
-    "doi": "10.1080/09654313.2026.2736717",
-    "authors": [
-      "Bersu Aktaş Taban"
-    ],
-    "published": "2026-09-29",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "european-planning",
-    "id": "doi:10.1080/09654313.2026.2736717",
-    "latest_issue": false,
-    "abstract_checked_at": "2026-10-28"
-  },
-  {
-    "title": "Discretion in land-use planning: how regulations and planning culture shape efficient and equitable urban environments",
-    "journal": "European Planning Studies",
-    "url": "https://doi.org/10.1080/09654313.2026.2736716",
-    "doi": "10.1080/09654313.2026.2736716",
-    "authors": [
-      "Daniels Saakjans",
-      "David Kaufmann",
-      "Anna M. Hersperger"
-    ],
-    "published": "2026-09-29",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "european-planning",
-    "id": "doi:10.1080/09654313.2026.2736716",
-    "latest_issue": false,
-    "abstract_checked_at": "2026-10-28"
-  },
-  {
     "title": "Reversing the gaze in livelihoods research: what can we learn from applying the Sustainable Livelihoods Framework to farming households in the Global North?",
     "journal": "Fennia – International Journal of Geography",
     "url": "https://doi.org/10.11143/fennia.163347",
@@ -9572,75 +9578,6 @@
     "summary_ja": "ブラジルのナタル都市圏におけるアフロ・ブラジル系宗教の空間分布を、121の礼拝所のジオコーディングや国勢調査データ等を用いて調査した。空間分析の結果、テレイロは低所得かつ黒人や混血の多い周縁部に集中し、経済的価値の高い中心部では限定的であることが判明した。このことは、宗教的空間の立地が社会空間的不平等のダイナミクスと深く関連していることを示している。（150字）",
     "summary_model": "gemini-3.5-flash-lite",
     "issue_published": "2026-12-16"
-  },
-  {
-    "title": "Natural disasters and the two dimensions of redistributive demands: evidence from a major earthquake",
-    "journal": "Socio-Economic Review",
-    "url": "https://doi.org/10.1093/ser/mwag046",
-    "doi": "10.1093/ser/mwag046",
-    "authors": [
-      "Irene Pañeda-Fernández"
-    ],
-    "published": "2026-09-29",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "socio-economic-review",
-    "id": "doi:10.1093/ser/mwag046",
-    "latest_issue": false,
-    "summary_ja": "自然災害が再分配要求に与える影響を富裕層からの徴収と貧困層への給付の二面性から検証するため、2011年の東日本大震災の被災状況と代表的パネルデータを組み合わせて分析した。その結果、被災地では富裕層からの再分配要求が減少し、貧困層への再分配要求は増加したことが示された。（135文字）",
-    "summary_model": "gemini-3.5-flash-lite"
-  },
-  {
-    "title": "A name too big or too small: status-quality discrepancy and aspirational pricing",
-    "journal": "Socio-Economic Review",
-    "url": "https://doi.org/10.1093/ser/mwag057",
-    "doi": "10.1093/ser/mwag057",
-    "authors": [
-      "Pengfei Wang"
-    ],
-    "published": "2026-09-29",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "socio-economic-review",
-    "id": "doi:10.1093/ser/mwag057",
-    "latest_issue": false,
-    "summary_ja": "経済社会学における地位と品質の緩やかな結合に着目し、地位と品質の乖離がアクターの行動に与える影響を検討した。地位が品質に対して不当に低い「ディフレート」状態の行為者は、市場での認知を求めて野心的な価格設定を行う一方、「インフレート」状態の行為者は監視や損失を恐れてそれを避ける傾向にあることを、ボルドーの高級ワイナリーの調査から示した。",
-    "summary_model": "gemini-3.5-flash-lite"
-  },
-  {
-    "title": "Rising wealth concentration and democratic backsliding across U.S. states",
-    "journal": "Socio-Economic Review",
-    "url": "https://doi.org/10.1093/ser/mwag058",
-    "doi": "10.1093/ser/mwag058",
-    "authors": [
-      "Manuel Schechtl"
-    ],
-    "published": "2026-09-29",
-    "volume": "",
-    "issue": "",
-    "kind": "article",
-    "sources": [
-      "Crossref"
-    ],
-    "tags": [],
-    "first_seen": "2026-10-27T13:36:19+00:00",
-    "journal_id": "socio-economic-review",
-    "id": "doi:10.1093/ser/mwag058",
-    "latest_issue": false,
-    "summary_ja": "米国の富の集中が民主主義に与える影響を検証するため、50州のデータとミリオネアの富の割合に関するシフトシェア操作変数を用いて分析を行った。結果、富の集中は州の民主主義のパフォーマンスに負の因果効果をもたらすことが示された。この影響は州議会における共和党の議席割合によって媒介されており、党派を通じたエリートの影響力が民主主義の衰退を招いていることが明らかになった。（147字）",
-    "summary_model": "gemini-3.5-flash-lite"
   },
   {
     "title": "Dual geographical and institutional boundary effects on intercity disparity in public services",
