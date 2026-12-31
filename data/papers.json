@@ -1,5 +1,79 @@
 [
   {
+    "title": "How global are local value chains?",
+    "journal": "Journal of Economic Geography",
+    "url": "https://doi.org/10.1093/jeg/lbag094",
+    "doi": "10.1093/jeg/lbag094",
+    "authors": [
+      "Alessandro Borin",
+      "Francesco Paolo Conteduca",
+      "Fabrizio Leone",
+      "Michele Mancini",
+      "Patrick Zoi"
+    ],
+    "published": "2026-12-30",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-31T02:03:32+00:00",
+    "issue_published": "",
+    "journal_id": "journal-economic-geography",
+    "id": "doi:10.1093/jeg/lbag094",
+    "latest_issue": false,
+    "summary_ja": "本研究は、企業間取引データを用い、外国の輸入コストショックが国内サプライチェーンを介して地域経済の脆弱性に与える影響を分析した。その結果、イタリアの労働市場における中国等からの輸入への直接・間接的エク スポージャーを定量化し、卸売業者や主要輸入企業が果たす重要な役割を明らかにした。また、地域ごとの顕著な格差から、集計された輸入統計が不均一な地域的脆弱性を隠蔽していることを示した。（147字）",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "title": "What motivates academics to collaborate with industry in rural regions? The case of Germany",
+    "journal": "European Planning Studies",
+    "url": "https://doi.org/10.1080/09654313.2026.2758887",
+    "doi": "10.1080/09654313.2026.2758887",
+    "authors": [
+      "Valeria Maruseva"
+    ],
+    "published": "2026-12-29",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-31T02:03:32+00:00",
+    "issue_published": "",
+    "journal_id": "european-planning",
+    "id": "doi:10.1080/09654313.2026.2758887",
+    "latest_issue": false,
+    "abstract_checked_at": "2026-12-31"
+  },
+  {
+    "title": "Selective reconnection and post-conflict interstitiality: Belfast 25 years after the Good Friday Agreement",
+    "journal": "European Planning Studies",
+    "url": "https://doi.org/10.1080/09654313.2026.2770025",
+    "doi": "10.1080/09654313.2026.2770025",
+    "authors": [
+      "Alia'a Amr"
+    ],
+    "published": "2026-12-29",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2026-12-31T02:03:32+00:00",
+    "issue_published": "",
+    "journal_id": "european-planning",
+    "id": "doi:10.1080/09654313.2026.2770025",
+    "latest_issue": false,
+    "abstract_checked_at": "2026-12-31"
+  },
+  {
     "title": "Aligning coastal tourism regeneration plans with sustainable development goals: the case of the Canary Islands",
     "journal": "European Planning Studies",
     "url": "https://doi.org/10.1080/09654313.2026.2783325",
