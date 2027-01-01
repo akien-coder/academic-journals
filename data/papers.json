@@ -1,5 +1,31 @@
 [
   {
+    "title": "Trading e-waste in the Global South: Rethinking circulation through three market devices",
+    "journal": "Environment and Planning A: Economy and Space",
+    "url": "https://doi.org/10.1177/0308518x261514615",
+    "doi": "10.1177/0308518x261514615",
+    "authors": [
+      "Miao Lu",
+      "Yifan Wang",
+      "Changwen Chen"
+    ],
+    "published": "2026-12-31",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2027-01-01T02:20:02+00:00",
+    "issue_published": "",
+    "journal_id": "environment-planning-a",
+    "id": "doi:10.1177/0308518x261514615",
+    "latest_issue": false,
+    "summary_ja": "深圳、ドバイ、アクラでの調査に基づき、中古iPhoneの流通と市場化を分類、価格、修理という3つの「市場装置」から明らかにした。修理を市場装置と捉えることで、電子廃棄物地理学における構造的不平等と日常的な市場化プロセスを浮き彫りにし、循環が電子廃棄物削減の万能薬であるという通念に疑問を呈する。",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
     "title": "How global are local value chains?",
     "journal": "Journal of Economic Geography",
     "url": "https://doi.org/10.1093/jeg/lbag094",
