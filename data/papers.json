@@ -1,5 +1,29 @@
 [
   {
+    "title": "GPN 2.1: the geographies of firm dynamics in an era of intensified geopolitical uncertainty and geoeconomic competition",
+    "journal": "Cambridge Journal of Regions, Economy and Society",
+    "url": "https://doi.org/10.1093/cjres/rsag052",
+    "doi": "10.1093/cjres/rsag052",
+    "authors": [
+      "Henry Wai-chung Yeung"
+    ],
+    "published": "2027-01-01",
+    "volume": "",
+    "issue": "",
+    "kind": "article",
+    "sources": [
+      "Crossref"
+    ],
+    "tags": [],
+    "first_seen": "2027-01-02T02:21:03+00:00",
+    "issue_published": "",
+    "journal_id": "cambridge-regions",
+    "id": "doi:10.1093/cjres/rsag052",
+    "latest_issue": false,
+    "summary_ja": "本論文は、米中間の地政学的・地経学的対立の高まりが企業戦略と地域発展に与える影響を検討する。グローバル生産ネットワーク（GPN）理論における4つの競争力学と企業の戦略的活動を非均衡・非市場適応的アプローチで再概念化し、「GPN 2.1」として提示した。不確実性の中でもGPNの再編成を通じて新たな立地機会とパス開発が可能であり、事例を通じて地域発展との関連を論じている。（150字）",
+    "summary_model": "gemini-3.5-flash-lite"
+  },
+  {
     "title": "Trading e-waste in the Global South: Rethinking circulation through three market devices",
     "journal": "Environment and Planning A: Economy and Space",
     "url": "https://doi.org/10.1177/0308518x261514615",
